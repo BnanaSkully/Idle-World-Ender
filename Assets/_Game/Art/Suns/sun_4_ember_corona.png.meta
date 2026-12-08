@@ -1,0 +1,1289 @@
+fileFormatVersion: 2
+guid: 3c8a173ba37c8e94881f53ae6f4b4ee7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1127765237263952380
+    second: sun_4_ember_corona_0
+  - first:
+      213: -7636544286625613927
+    second: sun_4_ember_corona_1
+  - first:
+      213: 145967168089656960
+    second: sun_4_ember_corona_2
+  - first:
+      213: 7069006530579986582
+    second: sun_4_ember_corona_3
+  - first:
+      213: -7979129366098411604
+    second: sun_4_ember_corona_4
+  - first:
+      213: 3638511564473152906
+    second: sun_4_ember_corona_5
+  - first:
+      213: -9207770645433947642
+    second: sun_4_ember_corona_6
+  - first:
+      213: 1747086287910806906
+    second: sun_4_ember_corona_7
+  - first:
+      213: -5947406724686535545
+    second: sun_4_ember_corona_8
+  - first:
+      213: 1160192949796391650
+    second: sun_4_ember_corona_9
+  - first:
+      213: -4121903438862730186
+    second: sun_4_ember_corona_10
+  - first:
+      213: 7379909300917387922
+    second: sun_4_ember_corona_11
+  - first:
+      213: -8210364884396642321
+    second: sun_4_ember_corona_12
+  - first:
+      213: -1387914934983940
+    second: sun_4_ember_corona_13
+  - first:
+      213: 1154268597689877968
+    second: sun_4_ember_corona_14
+  - first:
+      213: 9005737177642440263
+    second: sun_4_ember_corona_15
+  - first:
+      213: -5433007826358704941
+    second: sun_4_ember_corona_16
+  - first:
+      213: -6382870308395785432
+    second: sun_4_ember_corona_17
+  - first:
+      213: 8898704843740360283
+    second: sun_4_ember_corona_18
+  - first:
+      213: 8910650018693449773
+    second: sun_4_ember_corona_19
+  - first:
+      213: -7848712205436924427
+    second: sun_4_ember_corona_20
+  - first:
+      213: 638634107603291599
+    second: sun_4_ember_corona_21
+  - first:
+      213: 901416670612342273
+    second: sun_4_ember_corona_22
+  - first:
+      213: -1914449599105838071
+    second: sun_4_ember_corona_23
+  - first:
+      213: -7576722768604242406
+    second: sun_4_ember_corona_24
+  - first:
+      213: -37559946280497588
+    second: sun_4_ember_corona_25
+  - first:
+      213: 3081750736205513625
+    second: sun_4_ember_corona_26
+  - first:
+      213: 7651038467077676467
+    second: sun_4_ember_corona_27
+  - first:
+      213: 4303105693554400689
+    second: sun_4_ember_corona_28
+  - first:
+      213: -7096640889492669669
+    second: sun_4_ember_corona_29
+  - first:
+      213: 3569384653982911245
+    second: sun_4_ember_corona_30
+  - first:
+      213: 3151681624429373817
+    second: sun_4_ember_corona_31
+  - first:
+      213: 4768134603968168176
+    second: sun_4_ember_corona_32
+  - first:
+      213: -9165873092884847505
+    second: sun_4_ember_corona_33
+  - first:
+      213: -5584145291387907458
+    second: sun_4_ember_corona_34
+  - first:
+      213: 4718529287863157187
+    second: sun_4_ember_corona_35
+  - first:
+      213: 652057709738819907
+    second: sun_4_ember_corona_36
+  - first:
+      213: 5164010322844244879
+    second: sun_4_ember_corona_37
+  - first:
+      213: 577507290206621130
+    second: sun_4_ember_corona_38
+  - first:
+      213: -7512161030140556402
+    second: sun_4_ember_corona_39
+  - first:
+      213: -7206664792805435257
+    second: sun_4_ember_corona_40
+  - first:
+      213: -4305524956996497051
+    second: sun_4_ember_corona_41
+  - first:
+      213: 8330271528278127454
+    second: sun_4_ember_corona_42
+  - first:
+      213: 4779421138399712348
+    second: sun_4_ember_corona_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sun_4_ember_corona_0
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 129
+        width: 969
+        height: 969
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf9e6251280a6af00800000000000000
+      internalID: 1127765237263952380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_1
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 1074
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99734247e6b850690800000000000000
+      internalID: -7636544286625613927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_2
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 1087
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08e8ad2bd54960200800000000000000
+      internalID: 145967168089656960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_3
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 1090
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 698f2228cf72a1260800000000000000
+      internalID: 7069006530579986582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_4
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 1082
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caff0d4ed10744190800000000000000
+      internalID: -7979129366098411604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_5
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 1081
+        width: 30
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a85b29f7df69e7230800000000000000
+      internalID: 3638511564473152906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_6
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 1071
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60ae3a1026d673080800000000000000
+      internalID: -9207770645433947642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_7
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 1053
+        width: 51
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7521eee8b5ee3810800000000000000
+      internalID: 1747086287910806906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_8
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 959
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7842a483811967da0800000000000000
+      internalID: -5947406724686535545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_9
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 986
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eac6834755d91010800000000000000
+      internalID: 1160192949796391650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_10
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 923
+        width: 71
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63c302049ae0cc6c0800000000000000
+      internalID: -4121903438862730186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_11
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 973
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29248c3a864ba6660800000000000000
+      internalID: 7379909300917387922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_12
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 847
+        width: 56
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fef623553acee0e80800000000000000
+      internalID: -8210364884396642321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_13
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 960
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf2625fd2b11bfff0800000000000000
+      internalID: -1387914934983940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_14
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 940
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d581bc8c29c40010800000000000000
+      internalID: 1154268597689877968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_15
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 904
+        width: 26
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74618e5af3ecafc70800000000000000
+      internalID: 9005737177642440263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_16
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 915
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d4e8ffca241a94b0800000000000000
+      internalID: -5433007826358704941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_17
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 890
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8236eacb54d7b67a0800000000000000
+      internalID: -6382870308395785432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_18
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 833
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5e213478ec8e7b70800000000000000
+      internalID: 8898704843740360283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_19
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 776
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d280d0a3bfcf8ab70800000000000000
+      internalID: 8910650018693449773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_20
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 778
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fdc8aa55d5c31390800000000000000
+      internalID: -7848712205436924427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_21
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 456
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcd84255652ecd800800000000000000
+      internalID: 638634107603291599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_22
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 476
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 106c67e9fa9728c00800000000000000
+      internalID: 901416670612342273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_23
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 451
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90458e89b328e65e0800000000000000
+      internalID: -1914449599105838071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_24
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 425
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1edabff8c21ad690800000000000000
+      internalID: -7576722768604242406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_25
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 425
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4e0b288d6f8a7ff0800000000000000
+      internalID: -37559946280497588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_26
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 377
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99304dd77f394ca20800000000000000
+      internalID: 3081750736205513625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_27
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 401
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bd9309e2f2fd2a60800000000000000
+      internalID: 7651038467077676467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_28
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 396
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd554754d3b7bb30800000000000000
+      internalID: 4303105693554400689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_29
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 348
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1bf64be5baa38d90800000000000000
+      internalID: -7096640889492669669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_30
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 338
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0bc16f6e60098130800000000000000
+      internalID: 3569384653982911245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_31
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 364
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9792d353db50dbb20800000000000000
+      internalID: 3151681624429373817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_32
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 353
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f045ced821db2240800000000000000
+      internalID: 4768134603968168176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_33
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 293
+        width: 36
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f64a9422cf64cc080800000000000000
+      internalID: -9165873092884847505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_34
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 336
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7257ac81712182b0800000000000000
+      internalID: -5584145291387907458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_35
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 267
+        width: 43
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c14c5133659b7140800000000000000
+      internalID: 4718529287863157187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_36
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 310
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 341890248039c0900800000000000000
+      internalID: 652057709738819907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_37
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 296
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8bd49d47004aa740800000000000000
+      internalID: 5164010322844244879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_38
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 298
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acdc6f712d7b30800800000000000000
+      internalID: 577507290206621130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_39
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 270
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8b80fe18517fb790800000000000000
+      internalID: -7512161030140556402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_40
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 233
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7889481bd88ccfb90800000000000000
+      internalID: -7206664792805435257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_41
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 185
+        width: 6
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56115aefcd3bf34c0800000000000000
+      internalID: -4305524956996497051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_42
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 191
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e53719db1d11b9370800000000000000
+      internalID: 8330271528278127454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_4_ember_corona_43
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 166
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c54de42f33ae35240800000000000000
+      internalID: 4779421138399712348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sun_4_ember_corona_0: 1127765237263952380
+      sun_4_ember_corona_1: -7636544286625613927
+      sun_4_ember_corona_10: -4121903438862730186
+      sun_4_ember_corona_11: 7379909300917387922
+      sun_4_ember_corona_12: -8210364884396642321
+      sun_4_ember_corona_13: -1387914934983940
+      sun_4_ember_corona_14: 1154268597689877968
+      sun_4_ember_corona_15: 9005737177642440263
+      sun_4_ember_corona_16: -5433007826358704941
+      sun_4_ember_corona_17: -6382870308395785432
+      sun_4_ember_corona_18: 8898704843740360283
+      sun_4_ember_corona_19: 8910650018693449773
+      sun_4_ember_corona_2: 145967168089656960
+      sun_4_ember_corona_20: -7848712205436924427
+      sun_4_ember_corona_21: 638634107603291599
+      sun_4_ember_corona_22: 901416670612342273
+      sun_4_ember_corona_23: -1914449599105838071
+      sun_4_ember_corona_24: -7576722768604242406
+      sun_4_ember_corona_25: -37559946280497588
+      sun_4_ember_corona_26: 3081750736205513625
+      sun_4_ember_corona_27: 7651038467077676467
+      sun_4_ember_corona_28: 4303105693554400689
+      sun_4_ember_corona_29: -7096640889492669669
+      sun_4_ember_corona_3: 7069006530579986582
+      sun_4_ember_corona_30: 3569384653982911245
+      sun_4_ember_corona_31: 3151681624429373817
+      sun_4_ember_corona_32: 4768134603968168176
+      sun_4_ember_corona_33: -9165873092884847505
+      sun_4_ember_corona_34: -5584145291387907458
+      sun_4_ember_corona_35: 4718529287863157187
+      sun_4_ember_corona_36: 652057709738819907
+      sun_4_ember_corona_37: 5164010322844244879
+      sun_4_ember_corona_38: 577507290206621130
+      sun_4_ember_corona_39: -7512161030140556402
+      sun_4_ember_corona_4: -7979129366098411604
+      sun_4_ember_corona_40: -7206664792805435257
+      sun_4_ember_corona_41: -4305524956996497051
+      sun_4_ember_corona_42: 8330271528278127454
+      sun_4_ember_corona_43: 4779421138399712348
+      sun_4_ember_corona_5: 3638511564473152906
+      sun_4_ember_corona_6: -9207770645433947642
+      sun_4_ember_corona_7: 1747086287910806906
+      sun_4_ember_corona_8: -5947406724686535545
+      sun_4_ember_corona_9: 1160192949796391650
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

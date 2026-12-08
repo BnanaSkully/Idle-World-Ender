@@ -1,0 +1,1575 @@
+fileFormatVersion: 2
+guid: de60838596eafb74f8b470657a450476
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 295325548469094439
+    second: sun_2_orange_corona_0
+  - first:
+      213: -5978526594097749320
+    second: sun_2_orange_corona_1
+  - first:
+      213: 4670070123996987679
+    second: sun_2_orange_corona_2
+  - first:
+      213: 702225934320069084
+    second: sun_2_orange_corona_3
+  - first:
+      213: -8420702189728661145
+    second: sun_2_orange_corona_4
+  - first:
+      213: -5460554559733999807
+    second: sun_2_orange_corona_5
+  - first:
+      213: -8139175804871629491
+    second: sun_2_orange_corona_6
+  - first:
+      213: 2354904383454367338
+    second: sun_2_orange_corona_7
+  - first:
+      213: 6190104644395937315
+    second: sun_2_orange_corona_8
+  - first:
+      213: -8176592632911731888
+    second: sun_2_orange_corona_9
+  - first:
+      213: -1747307213309131216
+    second: sun_2_orange_corona_10
+  - first:
+      213: 2364508678335363243
+    second: sun_2_orange_corona_11
+  - first:
+      213: 4843752856231140508
+    second: sun_2_orange_corona_12
+  - first:
+      213: -613147717330212916
+    second: sun_2_orange_corona_13
+  - first:
+      213: 118029447743115384
+    second: sun_2_orange_corona_14
+  - first:
+      213: 561916276134271049
+    second: sun_2_orange_corona_15
+  - first:
+      213: -1228568428845531059
+    second: sun_2_orange_corona_16
+  - first:
+      213: -4756098894682895439
+    second: sun_2_orange_corona_17
+  - first:
+      213: -6507013912293058978
+    second: sun_2_orange_corona_18
+  - first:
+      213: 324272946022215418
+    second: sun_2_orange_corona_19
+  - first:
+      213: 6636978540957497979
+    second: sun_2_orange_corona_20
+  - first:
+      213: 3462393817347092921
+    second: sun_2_orange_corona_21
+  - first:
+      213: -3384208079821526416
+    second: sun_2_orange_corona_22
+  - first:
+      213: -3159503509690692871
+    second: sun_2_orange_corona_23
+  - first:
+      213: 3625757409841653206
+    second: sun_2_orange_corona_24
+  - first:
+      213: 5866294799632307534
+    second: sun_2_orange_corona_25
+  - first:
+      213: -2271897692696589500
+    second: sun_2_orange_corona_26
+  - first:
+      213: 3832504121270260507
+    second: sun_2_orange_corona_27
+  - first:
+      213: 2659777575980213838
+    second: sun_2_orange_corona_28
+  - first:
+      213: -2151084320382272600
+    second: sun_2_orange_corona_29
+  - first:
+      213: 3261606655021641366
+    second: sun_2_orange_corona_30
+  - first:
+      213: -1402629222917732020
+    second: sun_2_orange_corona_31
+  - first:
+      213: -7755593862937222574
+    second: sun_2_orange_corona_32
+  - first:
+      213: -897018141783992891
+    second: sun_2_orange_corona_33
+  - first:
+      213: 753819210989906464
+    second: sun_2_orange_corona_34
+  - first:
+      213: 8672143626417354668
+    second: sun_2_orange_corona_35
+  - first:
+      213: -4133859427998755282
+    second: sun_2_orange_corona_36
+  - first:
+      213: 6671366346481193331
+    second: sun_2_orange_corona_37
+  - first:
+      213: -7276949928410210318
+    second: sun_2_orange_corona_38
+  - first:
+      213: -1955161344363975224
+    second: sun_2_orange_corona_39
+  - first:
+      213: 7637945312158168974
+    second: sun_2_orange_corona_40
+  - first:
+      213: 5550864471911650630
+    second: sun_2_orange_corona_41
+  - first:
+      213: -5216280242512757114
+    second: sun_2_orange_corona_42
+  - first:
+      213: 541383825925522067
+    second: sun_2_orange_corona_43
+  - first:
+      213: 4836022233457224937
+    second: sun_2_orange_corona_44
+  - first:
+      213: -639747708842323234
+    second: sun_2_orange_corona_45
+  - first:
+      213: 4587402278197152587
+    second: sun_2_orange_corona_46
+  - first:
+      213: 1183108251593144291
+    second: sun_2_orange_corona_47
+  - first:
+      213: -3937785402787788013
+    second: sun_2_orange_corona_48
+  - first:
+      213: -1388890763923124741
+    second: sun_2_orange_corona_49
+  - first:
+      213: 8118351811794555272
+    second: sun_2_orange_corona_50
+  - first:
+      213: -4773947637662424978
+    second: sun_2_orange_corona_51
+  - first:
+      213: 8896406340216175181
+    second: sun_2_orange_corona_52
+  - first:
+      213: 6675775074201565602
+    second: sun_2_orange_corona_53
+  - first:
+      213: 1272575293957308664
+    second: sun_2_orange_corona_54
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sun_2_orange_corona_0
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 40
+        width: 1155
+        height: 1170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72809998505391400800000000000000
+      internalID: 295325548469094439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_1
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 1180
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b2e39efcb1080da0800000000000000
+      internalID: -5978526594097749320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_2
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 1186
+        width: 10
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f114101e80c6fc040800000000000000
+      internalID: 4670070123996987679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_3
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 1198
+        width: 36
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd9e63744ceceb900800000000000000
+      internalID: 702225934320069084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_4
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 1199
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7618ed529f7a32b80800000000000000
+      internalID: -8420702189728661145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_5
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 1204
+        width: 20
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1475a662f863834b0800000000000000
+      internalID: -5460554559733999807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_6
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 1197
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d452c2a8ab6db0f80800000000000000
+      internalID: -8139175804871629491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_7
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1198
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6ecec75f0d4ea020800000000000000
+      internalID: 2354904383454367338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_8
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 1198
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32e27b3a06ba7e550800000000000000
+      internalID: 6190104644395937315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_9
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 1186
+        width: 33
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05368326258e68e80800000000000000
+      internalID: -8176592632911731888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_10
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 1196
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0364b3dd85150c7e0800000000000000
+      internalID: -1747307213309131216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_11
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 1168
+        width: 46
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba8f1808d1c60d020800000000000000
+      internalID: 2364508678335363243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_12
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 1184
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9cd0773f87783340800000000000000
+      internalID: 4843752856231140508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_13
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 1088
+        width: 182
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc7e0b15669ad77f0800000000000000
+      internalID: -613147717330212916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_14
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 1186
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87093c9482353a100800000000000000
+      internalID: 118029447743115384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_15
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 1180
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9485e7040e35cc700800000000000000
+      internalID: 561916276134271049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_16
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 1186
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d400760f58f33fee0800000000000000
+      internalID: -1228568428845531059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_17
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 1178
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bb4cc11141fefdb0800000000000000
+      internalID: -4756098894682895439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_18
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 1180
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e565f39825172b5a0800000000000000
+      internalID: -6507013912293058978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_19
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 1178
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afe6cedb68c008400800000000000000
+      internalID: 324272946022215418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_20
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 1181
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7a79ab91d84b1c50800000000000000
+      internalID: 6636978540957497979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_21
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 1180
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b17b7315d4ec0030800000000000000
+      internalID: 3462393817347092921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_22
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 1171
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07a2b348ea0e801d0800000000000000
+      internalID: -3384208079821526416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_23
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 1167
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fa49463c403724d0800000000000000
+      internalID: -3159503509690692871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_24
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 1161
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d52a577727415230800000000000000
+      internalID: 3625757409841653206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_25
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 1177
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e451ecf0a04496150800000000000000
+      internalID: 5866294799632307534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_26
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 1158
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44b4ac4e5199870e0800000000000000
+      internalID: -2271897692696589500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_27
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 1161
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b13d88c513acf2530800000000000000
+      internalID: 3832504121270260507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_28
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 1119
+        width: 6
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e46a9ddfc9d69e420800000000000000
+      internalID: 2659777575980213838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_29
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 1120
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8abb3b12530d522e0800000000000000
+      internalID: -2151084320382272600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_30
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 888
+        width: 179
+        height: 247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e6d95d8fd834d20800000000000000
+      internalID: 3261606655021641366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_31
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 1117
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c490868372cd88ce0800000000000000
+      internalID: -1402629222917732020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_32
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 1058
+        width: 20
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2526d69f8789e5490800000000000000
+      internalID: -7755593862937222574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_33
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 998
+        width: 97
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c552eda0c62d83f0800000000000000
+      internalID: -897018141783992891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_34
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 920
+        width: 26
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02a2be7149a167a00800000000000000
+      internalID: 753819210989906464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_35
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 886
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca736c56ea4a95870800000000000000
+      internalID: 8672143626417354668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_36
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 861
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e261cba90c491a6c0800000000000000
+      internalID: -4133859427998755282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_37
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 863
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 371d1808854759c50800000000000000
+      internalID: 6671366346481193331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_38
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 839
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ff1ec45894130b90800000000000000
+      internalID: -7276949928410210318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_39
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 820
+        width: 31
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd2c9ebd1fddd4e0800000000000000
+      internalID: -1955161344363975224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_40
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 744
+        width: 29
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e873c093bce6ff960800000000000000
+      internalID: 7637945312158168974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_41
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 794
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64551a4d3d1a80d40800000000000000
+      internalID: 5550864471911650630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_42
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 719
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68e7328a1cc0c97b0800000000000000
+      internalID: -5216280242512757114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_43
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 702
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 392ce67a8b1638700800000000000000
+      internalID: 541383825925522067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_44
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 575
+        width: 6
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eceb1759900d1340800000000000000
+      internalID: 4836022233457224937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_45
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 617
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed2559c29d82f17f0800000000000000
+      internalID: -639747708842323234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_46
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 570
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4b42c1211ab9af30800000000000000
+      internalID: 4587402278197152587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_47
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 454
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e7fa0bbfae3b6010800000000000000
+      internalID: 1183108251593144291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_48
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 422
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31b8d191a0d2a59c0800000000000000
+      internalID: -3937785402787788013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_49
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 412
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfd8a88753ba9bce0800000000000000
+      internalID: -1388890763923124741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_50
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 40
+        width: 319
+        height: 354
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 881d9afb5fd2aa070800000000000000
+      internalID: 8118351811794555272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_51
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 394
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e60e0d0cae78fbdb0800000000000000
+      internalID: -4773947637662424978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_52
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 142
+        width: 139
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4a3e166e62667b70800000000000000
+      internalID: 8896406340216175181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_53
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 272
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a9f03a6f0e15ac50800000000000000
+      internalID: 6675775074201565602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_2_orange_corona_54
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 40
+        width: 93
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f0834acc7819a110800000000000000
+      internalID: 1272575293957308664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sun_2_orange_corona_0: 295325548469094439
+      sun_2_orange_corona_1: -5978526594097749320
+      sun_2_orange_corona_10: -1747307213309131216
+      sun_2_orange_corona_11: 2364508678335363243
+      sun_2_orange_corona_12: 4843752856231140508
+      sun_2_orange_corona_13: -613147717330212916
+      sun_2_orange_corona_14: 118029447743115384
+      sun_2_orange_corona_15: 561916276134271049
+      sun_2_orange_corona_16: -1228568428845531059
+      sun_2_orange_corona_17: -4756098894682895439
+      sun_2_orange_corona_18: -6507013912293058978
+      sun_2_orange_corona_19: 324272946022215418
+      sun_2_orange_corona_2: 4670070123996987679
+      sun_2_orange_corona_20: 6636978540957497979
+      sun_2_orange_corona_21: 3462393817347092921
+      sun_2_orange_corona_22: -3384208079821526416
+      sun_2_orange_corona_23: -3159503509690692871
+      sun_2_orange_corona_24: 3625757409841653206
+      sun_2_orange_corona_25: 5866294799632307534
+      sun_2_orange_corona_26: -2271897692696589500
+      sun_2_orange_corona_27: 3832504121270260507
+      sun_2_orange_corona_28: 2659777575980213838
+      sun_2_orange_corona_29: -2151084320382272600
+      sun_2_orange_corona_3: 702225934320069084
+      sun_2_orange_corona_30: 3261606655021641366
+      sun_2_orange_corona_31: -1402629222917732020
+      sun_2_orange_corona_32: -7755593862937222574
+      sun_2_orange_corona_33: -897018141783992891
+      sun_2_orange_corona_34: 753819210989906464
+      sun_2_orange_corona_35: 8672143626417354668
+      sun_2_orange_corona_36: -4133859427998755282
+      sun_2_orange_corona_37: 6671366346481193331
+      sun_2_orange_corona_38: -7276949928410210318
+      sun_2_orange_corona_39: -1955161344363975224
+      sun_2_orange_corona_4: -8420702189728661145
+      sun_2_orange_corona_40: 7637945312158168974
+      sun_2_orange_corona_41: 5550864471911650630
+      sun_2_orange_corona_42: -5216280242512757114
+      sun_2_orange_corona_43: 541383825925522067
+      sun_2_orange_corona_44: 4836022233457224937
+      sun_2_orange_corona_45: -639747708842323234
+      sun_2_orange_corona_46: 4587402278197152587
+      sun_2_orange_corona_47: 1183108251593144291
+      sun_2_orange_corona_48: -3937785402787788013
+      sun_2_orange_corona_49: -1388890763923124741
+      sun_2_orange_corona_5: -5460554559733999807
+      sun_2_orange_corona_50: 8118351811794555272
+      sun_2_orange_corona_51: -4773947637662424978
+      sun_2_orange_corona_52: 8896406340216175181
+      sun_2_orange_corona_53: 6675775074201565602
+      sun_2_orange_corona_54: 1272575293957308664
+      sun_2_orange_corona_6: -8139175804871629491
+      sun_2_orange_corona_7: 2354904383454367338
+      sun_2_orange_corona_8: 6190104644395937315
+      sun_2_orange_corona_9: -8176592632911731888
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

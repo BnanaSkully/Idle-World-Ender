@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28e15a2f90e546645b1911c5c5b55aaf, type: 3}
+  m_Name: 04_RootDrakes
+  m_EditorClassIdentifier: Assembly-CSharp::WorldEnder.TroopData
+  displayName: Nidhogg's Brood
+  flavourText: They gnaw the roots and hoard the Light while you sleep. x2 idle Light.
+  icon: {fileID: 21300000, guid: 86f3ac13779617b4ba2db5aee0022ee3, type: 3}
+  element: 0
+  role: 2
+  unlockAfterSuns: 21
+  baseCost: 120000
+  costGrowth: 1.14
+  baseProduction: 1400
+  supportBonusPerUnit: 0.03
+  offlineIncomeMultiplier: 2
+  offlineCapHoursPerUnit: 0

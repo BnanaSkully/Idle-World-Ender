@@ -1,0 +1,4227 @@
+fileFormatVersion: 2
+guid: 269629338d7cca9439b3281c2fc5dac5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1525730512614236001
+    second: sun_1_gold_corona_0
+  - first:
+      213: -4706646968257507864
+    second: sun_1_gold_corona_1
+  - first:
+      213: 5805717536506079683
+    second: sun_1_gold_corona_2
+  - first:
+      213: 7465063325954290703
+    second: sun_1_gold_corona_3
+  - first:
+      213: 2207445006587790997
+    second: sun_1_gold_corona_4
+  - first:
+      213: -5407745262790617539
+    second: sun_1_gold_corona_5
+  - first:
+      213: -5987130027853129392
+    second: sun_1_gold_corona_6
+  - first:
+      213: -1930291778355577382
+    second: sun_1_gold_corona_7
+  - first:
+      213: 7706596018374877310
+    second: sun_1_gold_corona_8
+  - first:
+      213: 8712379065967513716
+    second: sun_1_gold_corona_9
+  - first:
+      213: -1426179636543909447
+    second: sun_1_gold_corona_10
+  - first:
+      213: 7308781775487107283
+    second: sun_1_gold_corona_11
+  - first:
+      213: 4486886931150497615
+    second: sun_1_gold_corona_12
+  - first:
+      213: -7979853318038438102
+    second: sun_1_gold_corona_13
+  - first:
+      213: -4376316221084329577
+    second: sun_1_gold_corona_14
+  - first:
+      213: 7673232102419859741
+    second: sun_1_gold_corona_15
+  - first:
+      213: -6196322493014445262
+    second: sun_1_gold_corona_16
+  - first:
+      213: -8626851369680113578
+    second: sun_1_gold_corona_17
+  - first:
+      213: 8551171277821323762
+    second: sun_1_gold_corona_18
+  - first:
+      213: 7366498011350249084
+    second: sun_1_gold_corona_19
+  - first:
+      213: 8993060093778120139
+    second: sun_1_gold_corona_20
+  - first:
+      213: 4229349485874546830
+    second: sun_1_gold_corona_21
+  - first:
+      213: -8468783162310886743
+    second: sun_1_gold_corona_22
+  - first:
+      213: -2672274314448818376
+    second: sun_1_gold_corona_23
+  - first:
+      213: -4154113786551801024
+    second: sun_1_gold_corona_24
+  - first:
+      213: 8720838989527473561
+    second: sun_1_gold_corona_25
+  - first:
+      213: 261943264575766515
+    second: sun_1_gold_corona_26
+  - first:
+      213: -46558172856771812
+    second: sun_1_gold_corona_27
+  - first:
+      213: -2649437961107105992
+    second: sun_1_gold_corona_28
+  - first:
+      213: 6810814775128266112
+    second: sun_1_gold_corona_29
+  - first:
+      213: -4347914756289163524
+    second: sun_1_gold_corona_30
+  - first:
+      213: -5505486204156931443
+    second: sun_1_gold_corona_31
+  - first:
+      213: -657827698268637845
+    second: sun_1_gold_corona_32
+  - first:
+      213: -858005386373231489
+    second: sun_1_gold_corona_33
+  - first:
+      213: -8907567139178279885
+    second: sun_1_gold_corona_34
+  - first:
+      213: 2994667790279998757
+    second: sun_1_gold_corona_35
+  - first:
+      213: -7459677215850530590
+    second: sun_1_gold_corona_36
+  - first:
+      213: 7265121800715754704
+    second: sun_1_gold_corona_37
+  - first:
+      213: 4001791663863773871
+    second: sun_1_gold_corona_38
+  - first:
+      213: 6370245171608931522
+    second: sun_1_gold_corona_39
+  - first:
+      213: -4730705052798760054
+    second: sun_1_gold_corona_40
+  - first:
+      213: 3192287691532546803
+    second: sun_1_gold_corona_41
+  - first:
+      213: 400305512987179428
+    second: sun_1_gold_corona_42
+  - first:
+      213: 9149178307669734546
+    second: sun_1_gold_corona_43
+  - first:
+      213: -5425293187695621834
+    second: sun_1_gold_corona_44
+  - first:
+      213: 6712045933368955446
+    second: sun_1_gold_corona_45
+  - first:
+      213: 694940066117535301
+    second: sun_1_gold_corona_46
+  - first:
+      213: -1821505667918932646
+    second: sun_1_gold_corona_47
+  - first:
+      213: -6483646987920095754
+    second: sun_1_gold_corona_48
+  - first:
+      213: -1024115397421535161
+    second: sun_1_gold_corona_49
+  - first:
+      213: -6780494570439651475
+    second: sun_1_gold_corona_50
+  - first:
+      213: 6404821233242801486
+    second: sun_1_gold_corona_51
+  - first:
+      213: 3252931121825093999
+    second: sun_1_gold_corona_52
+  - first:
+      213: 646065552197683657
+    second: sun_1_gold_corona_53
+  - first:
+      213: -651191377468632238
+    second: sun_1_gold_corona_54
+  - first:
+      213: 1981610026126663912
+    second: sun_1_gold_corona_55
+  - first:
+      213: 123065001935806071
+    second: sun_1_gold_corona_56
+  - first:
+      213: 1031299481875084086
+    second: sun_1_gold_corona_57
+  - first:
+      213: -1391763897938535379
+    second: sun_1_gold_corona_58
+  - first:
+      213: -5652807797854260468
+    second: sun_1_gold_corona_59
+  - first:
+      213: 6862346210507568556
+    second: sun_1_gold_corona_60
+  - first:
+      213: 5231873923103010502
+    second: sun_1_gold_corona_61
+  - first:
+      213: -1090606346459413149
+    second: sun_1_gold_corona_62
+  - first:
+      213: -7815663487401671229
+    second: sun_1_gold_corona_63
+  - first:
+      213: -1187461906012600030
+    second: sun_1_gold_corona_64
+  - first:
+      213: 6305740340925747870
+    second: sun_1_gold_corona_65
+  - first:
+      213: 1556643655324007180
+    second: sun_1_gold_corona_66
+  - first:
+      213: -7792203135205737609
+    second: sun_1_gold_corona_67
+  - first:
+      213: 6436247509757846783
+    second: sun_1_gold_corona_68
+  - first:
+      213: -8796782804446500005
+    second: sun_1_gold_corona_69
+  - first:
+      213: 5058541673857017805
+    second: sun_1_gold_corona_70
+  - first:
+      213: -4971963316989154240
+    second: sun_1_gold_corona_71
+  - first:
+      213: 4377297051945879538
+    second: sun_1_gold_corona_72
+  - first:
+      213: -8705528711832138557
+    second: sun_1_gold_corona_73
+  - first:
+      213: 496038406144740335
+    second: sun_1_gold_corona_74
+  - first:
+      213: -5381842778670766161
+    second: sun_1_gold_corona_75
+  - first:
+      213: 4015059815615443080
+    second: sun_1_gold_corona_76
+  - first:
+      213: 2111760844033637837
+    second: sun_1_gold_corona_77
+  - first:
+      213: -6114383249524075420
+    second: sun_1_gold_corona_78
+  - first:
+      213: 518348231347925904
+    second: sun_1_gold_corona_79
+  - first:
+      213: 8718523729972637319
+    second: sun_1_gold_corona_80
+  - first:
+      213: -3718389269914794810
+    second: sun_1_gold_corona_81
+  - first:
+      213: 1879128961682886068
+    second: sun_1_gold_corona_82
+  - first:
+      213: -3009753207288183475
+    second: sun_1_gold_corona_83
+  - first:
+      213: -2819229410822821512
+    second: sun_1_gold_corona_84
+  - first:
+      213: -2386182388739995325
+    second: sun_1_gold_corona_85
+  - first:
+      213: -905677414443113336
+    second: sun_1_gold_corona_86
+  - first:
+      213: -923576611424638982
+    second: sun_1_gold_corona_87
+  - first:
+      213: -7964891745614819076
+    second: sun_1_gold_corona_88
+  - first:
+      213: 5989978523167088778
+    second: sun_1_gold_corona_89
+  - first:
+      213: 3648825635958068863
+    second: sun_1_gold_corona_90
+  - first:
+      213: 6969808173348748671
+    second: sun_1_gold_corona_91
+  - first:
+      213: 6528267966369165601
+    second: sun_1_gold_corona_92
+  - first:
+      213: -5952667551803213125
+    second: sun_1_gold_corona_93
+  - first:
+      213: -2095998158504856222
+    second: sun_1_gold_corona_94
+  - first:
+      213: -2248400995090282909
+    second: sun_1_gold_corona_95
+  - first:
+      213: 7549933979798929628
+    second: sun_1_gold_corona_96
+  - first:
+      213: -1424867788857741351
+    second: sun_1_gold_corona_97
+  - first:
+      213: -2792790997818587233
+    second: sun_1_gold_corona_98
+  - first:
+      213: -2672534716673564496
+    second: sun_1_gold_corona_99
+  - first:
+      213: -2052704241802492546
+    second: sun_1_gold_corona_100
+  - first:
+      213: 7015858494176398126
+    second: sun_1_gold_corona_101
+  - first:
+      213: 8665797120202791700
+    second: sun_1_gold_corona_102
+  - first:
+      213: -1988008460678322322
+    second: sun_1_gold_corona_103
+  - first:
+      213: 7343289024694333768
+    second: sun_1_gold_corona_104
+  - first:
+      213: -2354753714705787794
+    second: sun_1_gold_corona_105
+  - first:
+      213: -6874033982858166469
+    second: sun_1_gold_corona_106
+  - first:
+      213: 5595103165562342710
+    second: sun_1_gold_corona_107
+  - first:
+      213: -2984270919235000649
+    second: sun_1_gold_corona_108
+  - first:
+      213: -2437714557080891492
+    second: sun_1_gold_corona_109
+  - first:
+      213: -9096076309800990029
+    second: sun_1_gold_corona_110
+  - first:
+      213: -5320319251765832218
+    second: sun_1_gold_corona_111
+  - first:
+      213: -4640072262634206970
+    second: sun_1_gold_corona_112
+  - first:
+      213: -7093266387496741304
+    second: sun_1_gold_corona_113
+  - first:
+      213: 3511389552521694954
+    second: sun_1_gold_corona_114
+  - first:
+      213: -8127762520756012799
+    second: sun_1_gold_corona_115
+  - first:
+      213: 3985815308591980404
+    second: sun_1_gold_corona_116
+  - first:
+      213: -13149636937597608
+    second: sun_1_gold_corona_117
+  - first:
+      213: 1186530383330680011
+    second: sun_1_gold_corona_118
+  - first:
+      213: 2910410585236385412
+    second: sun_1_gold_corona_119
+  - first:
+      213: 3970228917931921915
+    second: sun_1_gold_corona_120
+  - first:
+      213: 3246828146126372873
+    second: sun_1_gold_corona_121
+  - first:
+      213: 6149779804720268416
+    second: sun_1_gold_corona_122
+  - first:
+      213: -7449930599193385757
+    second: sun_1_gold_corona_123
+  - first:
+      213: -8327537214599575427
+    second: sun_1_gold_corona_124
+  - first:
+      213: -1640053324022069109
+    second: sun_1_gold_corona_125
+  - first:
+      213: -1426328551354173743
+    second: sun_1_gold_corona_126
+  - first:
+      213: -699400405615953696
+    second: sun_1_gold_corona_127
+  - first:
+      213: -3304501266847940374
+    second: sun_1_gold_corona_128
+  - first:
+      213: 4908183473480297682
+    second: sun_1_gold_corona_129
+  - first:
+      213: -3090819795801590298
+    second: sun_1_gold_corona_130
+  - first:
+      213: -6528976359538940267
+    second: sun_1_gold_corona_131
+  - first:
+      213: 685802693724630550
+    second: sun_1_gold_corona_132
+  - first:
+      213: 1659983342643656606
+    second: sun_1_gold_corona_133
+  - first:
+      213: -7440249402030887493
+    second: sun_1_gold_corona_134
+  - first:
+      213: 7412592885846700458
+    second: sun_1_gold_corona_135
+  - first:
+      213: 1268525221031191465
+    second: sun_1_gold_corona_136
+  - first:
+      213: -2200712311786918909
+    second: sun_1_gold_corona_137
+  - first:
+      213: -6566897537872717694
+    second: sun_1_gold_corona_138
+  - first:
+      213: -7810743984997813680
+    second: sun_1_gold_corona_139
+  - first:
+      213: -1162576959715437418
+    second: sun_1_gold_corona_140
+  - first:
+      213: -8982669544634701195
+    second: sun_1_gold_corona_141
+  - first:
+      213: 8961923985840088897
+    second: sun_1_gold_corona_142
+  - first:
+      213: -5224891187693826045
+    second: sun_1_gold_corona_143
+  - first:
+      213: -8412113245681308056
+    second: sun_1_gold_corona_144
+  - first:
+      213: 5049148804661950685
+    second: sun_1_gold_corona_145
+  - first:
+      213: 4196521402709372406
+    second: sun_1_gold_corona_146
+  - first:
+      213: -9104751472606858944
+    second: sun_1_gold_corona_147
+  - first:
+      213: 567279345174662787
+    second: sun_1_gold_corona_148
+  - first:
+      213: 6059997781528962302
+    second: sun_1_gold_corona_149
+  - first:
+      213: -2460432509418128955
+    second: sun_1_gold_corona_150
+  - first:
+      213: -4232156379775424508
+    second: sun_1_gold_corona_151
+  - first:
+      213: 5782600537051605765
+    second: sun_1_gold_corona_152
+  - first:
+      213: 4836147170473428492
+    second: sun_1_gold_corona_153
+  - first:
+      213: 2611766131748426033
+    second: sun_1_gold_corona_154
+  - first:
+      213: -2628658964230656360
+    second: sun_1_gold_corona_155
+  - first:
+      213: 8237143716214667565
+    second: sun_1_gold_corona_156
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sun_1_gold_corona_0
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 1179
+        width: 69
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9067a4be2483dae0800000000000000
+      internalID: -1525730512614236001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_1
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 1112
+        width: 73
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ed87dde481aeaeb0800000000000000
+      internalID: -4706646968257507864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_2
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 1233
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c963b5e65d029050800000000000000
+      internalID: 5805717536506079683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_3
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 1223
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f043d491b8b399760800000000000000
+      internalID: 7465063325954290703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_4
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 1217
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59600e6b98b62ae10800000000000000
+      internalID: 2207445006587790997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_5
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 1176
+        width: 35
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d36509fb554d3f4b0800000000000000
+      internalID: -5407745262790617539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_6
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 1148
+        width: 152
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0595db9f5f079eca0800000000000000
+      internalID: -5987130027853129392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_7
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 1170
+        width: 81
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: add324ecad93635e0800000000000000
+      internalID: -1930291778355577382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_8
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 1227
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e70aca65f3453fa60800000000000000
+      internalID: 7706596018374877310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_9
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 1052
+        width: 365
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4701b8fa99698e870800000000000000
+      internalID: 8712379065967513716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_10
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 1193
+        width: 27
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b197e14d21353ce0800000000000000
+      internalID: -1426179636543909447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_11
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 1199
+        width: 89
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d002cc1d420e6560800000000000000
+      internalID: 7308781775487107283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_12
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 1183
+        width: 50
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f47619e24ef944e30800000000000000
+      internalID: 4486886931150497615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_13
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 1201
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2fb892bfadd14190800000000000000
+      internalID: -7979853318038438102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_14
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 1217
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7991d7965933443c0800000000000000
+      internalID: -4376316221084329577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_15
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1146
+        width: 40
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d190cdf41fbcc7a60800000000000000
+      internalID: 7673232102419859741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_16
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 1150
+        width: 35
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2337c1aa58d320aa0800000000000000
+      internalID: -6196322493014445262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_17
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 1177
+        width: 37
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 650ff14e264474880800000000000000
+      internalID: -8626851369680113578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_18
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 1165
+        width: 24
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9201c98fcdba670800000000000000
+      internalID: 8551171277821323762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_19
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 1112
+        width: 51
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e272579ee0b3660800000000000000
+      internalID: 7366498011350249084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_20
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 1192
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcdc26d0284cdcc70800000000000000
+      internalID: 8993060093778120139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_21
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 1176
+        width: 45
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e88888803faa1ba30800000000000000
+      internalID: 4229349485874546830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_22
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 1189
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aa76aa5596d87a80800000000000000
+      internalID: -8468783162310886743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_23
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 1185
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83fa0e85bac2aead0800000000000000
+      internalID: -2672274314448818376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_24
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 1072
+        width: 49
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04be604458f9956c0800000000000000
+      internalID: -4154113786551801024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_25
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 1183
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99d59222bd4a60970800000000000000
+      internalID: 8720838989527473561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_26
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 1146
+        width: 18
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ff3854e20c92a300800000000000000
+      internalID: 261943264575766515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_27
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 1166
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1b1b75a6979a5ff0800000000000000
+      internalID: -46558172856771812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_28
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 1146
+        width: 28
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83796c1363e4b3bd0800000000000000
+      internalID: -2649437961107105992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_29
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 1076
+        width: 82
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0859086e3ffd48e50800000000000000
+      internalID: 6810814775128266112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_30
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 1162
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe84bdb09a19a3c0800000000000000
+      internalID: -4347914756289163524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_31
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 1171
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d82996577759893b0800000000000000
+      internalID: -5505486204156931443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_32
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 1164
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b65f849913deed6f0800000000000000
+      internalID: -657827698268637845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_33
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 1144
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7c0ad1a5a0c714f0800000000000000
+      internalID: -858005386373231489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_34
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 1134
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c065891e6f16480800000000000000
+      internalID: -8907567139178279885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_35
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 1142
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52d71f32d723f8920800000000000000
+      internalID: 2994667790279998757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_36
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 1134
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e877226817e97890800000000000000
+      internalID: -7459677215850530590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_37
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 1150
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dcdb9519c5e2d460800000000000000
+      internalID: 7265121800715754704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_38
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 1120
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faa38bdd058398730800000000000000
+      internalID: 4001791663863773871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_39
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 1130
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ccc5e98b38a76850800000000000000
+      internalID: 6370245171608931522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_40
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 1125
+        width: 34
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8bc8ce91d8295eb0800000000000000
+      internalID: -4730705052798760054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_41
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 1130
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f236a2fdb84d4c20800000000000000
+      internalID: 3192287691532546803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_42
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 1110
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a93b3f3ebb2e8500800000000000000
+      internalID: 400305512987179428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_43
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 1118
+        width: 35
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2943d57423968fe70800000000000000
+      internalID: 9149178307669734546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_44
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 1086
+        width: 28
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6394e09179c75b4b0800000000000000
+      internalID: -5425293187695621834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_45
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 1078
+        width: 37
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 632df86e63af52d50800000000000000
+      internalID: 6712045933368955446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_46
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 1096
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5464f15ee4ce4a900800000000000000
+      internalID: 694940066117535301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_47
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 1096
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a55d45bee36b8b6e0800000000000000
+      internalID: -1821505667918932646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_48
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 1100
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f5cdf39a657506a0800000000000000
+      internalID: -6483646987920095754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_49
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 1094
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7407ea7d87c99c1f0800000000000000
+      internalID: -1024115397421535161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_50
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 1100
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6fca7fdc18d6e1a0800000000000000
+      internalID: -6780494570439651475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_51
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 1084
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4501593afe72e850800000000000000
+      internalID: 6404821233242801486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_52
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 1088
+        width: 13
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f69923bde9bb42d20800000000000000
+      internalID: 3252931121825093999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_53
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1056
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c90c5c523947f800800000000000000
+      internalID: 646065552197683657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_54
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 3
+        width: 1075
+        height: 1072
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2535f2174e086f6f0800000000000000
+      internalID: -651191377468632238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_55
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 1048
+        width: 52
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e0e1aad1d7108b10800000000000000
+      internalID: 1981610026126663912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_56
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 1028
+        width: 29
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77e9aac97f635b100800000000000000
+      internalID: 123065001935806071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_57
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 387
+        width: 238
+        height: 686
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 633753a2a69ef4e00800000000000000
+      internalID: 1031299481875084086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_58
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 1056
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2c1924db167face0800000000000000
+      internalID: -1391763897938535379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_59
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1017
+        width: 44
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c03b659f1413d81b0800000000000000
+      internalID: -5652807797854260468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_60
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 1018
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca53d0b2583fb3f50800000000000000
+      internalID: 6862346210507568556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_61
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 1006
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ce2f280d995b9840800000000000000
+      internalID: 5231873923103010502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_62
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 945
+        width: 72
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36500816e436dd0f0800000000000000
+      internalID: -1090606346459413149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_63
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 1018
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c5ce65a77f298390800000000000000
+      internalID: -7815663487401671229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_64
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 1032
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2298fcb10b9458fe0800000000000000
+      internalID: -1187461906012600030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_65
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 991
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e92daba4e6d728750800000000000000
+      internalID: 6305740340925747870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_66
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 984
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0bf375382f4a9510800000000000000
+      internalID: 1556643655324007180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_67
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 915
+        width: 37
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77b706c88888cd390800000000000000
+      internalID: -7792203135205737609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_68
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 859
+        width: 84
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff4eb996205225950800000000000000
+      internalID: 6436247509757846783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_69
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 952
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5ba3be85ac8be580800000000000000
+      internalID: -8796782804446500005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_70
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 957
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc7e1cfd9dc833640800000000000000
+      internalID: 5058541673857017805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_71
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 925
+        width: 30
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ca69ea4b9000bb0800000000000000
+      internalID: -4971963316989154240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_72
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 941
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f749911a784fbc30800000000000000
+      internalID: 4377297051945879538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_73
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 921
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cc084da2cfbf2780800000000000000
+      internalID: -8705528711832138557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_74
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 957
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feb45316d4842e600800000000000000
+      internalID: 496038406144740335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_75
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 865
+        width: 8
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa7e35cc18adf45b0800000000000000
+      internalID: -5381842778670766161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_76
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 873
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88034bd21ab58b730800000000000000
+      internalID: 4015059815615443080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_77
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 875
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcd343f8c4b7e4d10800000000000000
+      internalID: 2111760844033637837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_78
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 629
+        width: 95
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 464d48774d8552ba0800000000000000
+      internalID: -6114383249524075420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_79
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 846
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 093f17758fa813700800000000000000
+      internalID: 518348231347925904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_80
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 392
+        width: 62
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78e25d2c32b6ef870800000000000000
+      internalID: 8718523729972637319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_81
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 461
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c4ca1ee8a0a56cc0800000000000000
+      internalID: -3718389269914794810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_82
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 427
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bdc148a5d1041a10800000000000000
+      internalID: 1879128961682886068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_83
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 244
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d45cef187653b36d0800000000000000
+      internalID: -3009753207288183475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_84
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 301
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 879629ba9c510e8d0800000000000000
+      internalID: -2819229410822821512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_85
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 306
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3490cdd82c392eed0800000000000000
+      internalID: -2386182388739995325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_86
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 308
+        width: 44
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8842607a0336e63f0800000000000000
+      internalID: -905677414443113336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_87
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 276
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af7ec2917fbce23f0800000000000000
+      internalID: -923576611424638982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_88
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 314
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf0103c3825077190800000000000000
+      internalID: -7964891745614819076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_89
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 241
+        width: 56
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a80e7950bbda02350800000000000000
+      internalID: 5989978523167088778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_90
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 268
+        width: 11
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f769e96659b33a230800000000000000
+      internalID: 3648825635958068863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_91
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 244
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7df0152b9bb9b060800000000000000
+      internalID: 6969808173348748671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_92
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 297
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 121fefd8021199a50800000000000000
+      internalID: 6528267966369165601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_93
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 268
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bba76c47660e36da0800000000000000
+      internalID: -5952667551803213125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_94
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 123
+        width: 165
+        height: 287
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 265f178a7c489e2e0800000000000000
+      internalID: -2095998158504856222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_95
+      rect:
+        serializedVersion: 2
+        x: 1217
+        y: 256
+        width: 29
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 366420f15331cc0e0800000000000000
+      internalID: -2248400995090282909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_96
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 228
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd0019f04f0c6c860800000000000000
+      internalID: 7549933979798929628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_97
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 221
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dfec399b4ad93ce0800000000000000
+      internalID: -1424867788857741351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_98
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 177
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f974d1362630e39d0800000000000000
+      internalID: -2792790997818587233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_99
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 87
+        width: 148
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b0e5cab5df39ead0800000000000000
+      internalID: -2672534716673564496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_100
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 178
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e75cc662e545383e0800000000000000
+      internalID: -2052704241802492546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_101
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 177
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2b8acbf0265d5160800000000000000
+      internalID: 7015858494176398126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_102
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 156
+        width: 100
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41b5a454198134870800000000000000
+      internalID: 8665797120202791700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_103
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 181
+        width: 19
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e672cc286dc2964e0800000000000000
+      internalID: -1988008460678322322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_104
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 177
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8413ee7267a98e560800000000000000
+      internalID: 7343289024694333768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_105
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 140
+        width: 41
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e641e65f8fb325fd0800000000000000
+      internalID: -2354753714705787794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_106
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 67
+        width: 140
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3f76c543868a90a0800000000000000
+      internalID: -6874033982858166469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_107
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 158
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63dc1095facc5ad40800000000000000
+      internalID: 5595103165562342710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_108
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 138
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b62879096db596d0800000000000000
+      internalID: -2984270919235000649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_109
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 138
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9f0561a68f7b2ed0800000000000000
+      internalID: -2437714557080891492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_110
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 140
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba47701ace34c180800000000000000
+      internalID: -9096076309800990029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_111
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 147
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e553da24dd6a26b0800000000000000
+      internalID: -5320319251765832218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_112
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 115
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6098b8d7cd62b9fb0800000000000000
+      internalID: -4640072262634206970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_113
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 106
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 846d9046dc7af8d90800000000000000
+      internalID: -7093266387496741304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_114
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 123
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeec212a136fab030800000000000000
+      internalID: 3511389552521694954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_115
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 116
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 109ba93dc03643f80800000000000000
+      internalID: -8127762520756012799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_116
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 111
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f50f8c7e5705730800000000000000
+      internalID: 3985815308591980404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_117
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 119
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85db861997841dff0800000000000000
+      internalID: -13149636937597608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_118
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 103
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcc12add817677010800000000000000
+      internalID: 1186530383330680011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_119
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 113
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48e2d8bd10bd36820800000000000000
+      internalID: 2910410585236385412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_120
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 89
+        width: 12
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf1d05a6a26191730800000000000000
+      internalID: 3970228917931921915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_121
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 96
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9004a981ffc0f0d20800000000000000
+      internalID: 3246828146126372873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_122
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 39
+        width: 95
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08409334628685550800000000000000
+      internalID: 6149779804720268416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_123
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 84
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e4e3c967978c9890800000000000000
+      internalID: -7449930599193385757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_124
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 83
+        width: 7
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7842f54605ae6c80800000000000000
+      internalID: -8327537214599575427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_125
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 31
+        width: 63
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8847f0f03c5d39e0800000000000000
+      internalID: -1640053324022069109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_126
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 17
+        width: 122
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d679835db9a43ce0800000000000000
+      internalID: -1426328551354173743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_127
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 81
+        width: 40
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e83f73690b3b46f0800000000000000
+      internalID: -699400405615953696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_128
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 91
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae043b51b9d0422d0800000000000000
+      internalID: -3304501266847940374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_129
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 53
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dc6c3d4dde5d1440800000000000000
+      internalID: 4908183473480297682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_130
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 57
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e5308685c33b15d0800000000000000
+      internalID: -3090819795801590298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_131
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 51
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59622cec79a6465a0800000000000000
+      internalID: -6528976359538940267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_132
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 69
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61e66799ae5748900800000000000000
+      internalID: 685802693724630550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_133
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 47
+        width: 23
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e97375f1e02790710800000000000000
+      internalID: 1659983342643656606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_134
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 24
+        width: 27
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbde2a7c69ceeb890800000000000000
+      internalID: -7440249402030887493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_135
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 16
+        width: 66
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa1fa71c4f1ded660800000000000000
+      internalID: 7412592885846700458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_136
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 43
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a32034b7f4ba9110800000000000000
+      internalID: 1268525221031191465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_137
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 55
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30cac13ffcf7571e0800000000000000
+      internalID: -2200712311786918909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_138
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 35
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28895b27b71bdd4a0800000000000000
+      internalID: -6566897537872717694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_139
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 54
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 052bfae8ab9aa9390800000000000000
+      internalID: -7810743984997813680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_140
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 46
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6949b1c2a62bddfe0800000000000000
+      internalID: -1162576959715437418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_141
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 35
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57a245134a5275380800000000000000
+      internalID: -8982669544634701195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_142
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 3
+        width: 52
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1472d0002662f5c70800000000000000
+      internalID: 8961923985840088897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_143
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 43
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 300d07fb5257d77b0800000000000000
+      internalID: -5224891187693826045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_144
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 3
+        width: 29
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86eaec4829b224b80800000000000000
+      internalID: -8412113245681308056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_145
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 27
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd8b6f7161e221640800000000000000
+      internalID: 5049148804661950685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_146
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 26
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fde0dc4bf90d3a30800000000000000
+      internalID: 4196521402709372406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_147
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 32
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 041bd0356cc65a180800000000000000
+      internalID: -9104751472606858944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_148
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 33
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38e4d811f816fd700800000000000000
+      internalID: 567279345174662787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_149
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 33
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef460b300ef691450800000000000000
+      internalID: 6059997781528962302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_150
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 17
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c93f4a2ba9caddd0800000000000000
+      internalID: -2460432509418128955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_151
+      rect:
+        serializedVersion: 2
+        x: 728
+        y: 15
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408259d023c5445c0800000000000000
+      internalID: -4232156379775424508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_152
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 35
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50ba1f80d8cef3050800000000000000
+      internalID: 5782600537051605765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_153
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 13
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0644918a327d1340800000000000000
+      internalID: 4836147170473428492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_154
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 17
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 131d247857bde3420800000000000000
+      internalID: 2611766131748426033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_155
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 11
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89ea2696990258bd0800000000000000
+      internalID: -2628658964230656360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sun_1_gold_corona_156
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 11
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d29f0d05196305270800000000000000
+      internalID: 8237143716214667565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sun_1_gold_corona_0: -1525730512614236001
+      sun_1_gold_corona_1: -4706646968257507864
+      sun_1_gold_corona_10: -1426179636543909447
+      sun_1_gold_corona_100: -2052704241802492546
+      sun_1_gold_corona_101: 7015858494176398126
+      sun_1_gold_corona_102: 8665797120202791700
+      sun_1_gold_corona_103: -1988008460678322322
+      sun_1_gold_corona_104: 7343289024694333768
+      sun_1_gold_corona_105: -2354753714705787794
+      sun_1_gold_corona_106: -6874033982858166469
+      sun_1_gold_corona_107: 5595103165562342710
+      sun_1_gold_corona_108: -2984270919235000649
+      sun_1_gold_corona_109: -2437714557080891492
+      sun_1_gold_corona_11: 7308781775487107283
+      sun_1_gold_corona_110: -9096076309800990029
+      sun_1_gold_corona_111: -5320319251765832218
+      sun_1_gold_corona_112: -4640072262634206970
+      sun_1_gold_corona_113: -7093266387496741304
+      sun_1_gold_corona_114: 3511389552521694954
+      sun_1_gold_corona_115: -8127762520756012799
+      sun_1_gold_corona_116: 3985815308591980404
+      sun_1_gold_corona_117: -13149636937597608
+      sun_1_gold_corona_118: 1186530383330680011
+      sun_1_gold_corona_119: 2910410585236385412
+      sun_1_gold_corona_12: 4486886931150497615
+      sun_1_gold_corona_120: 3970228917931921915
+      sun_1_gold_corona_121: 3246828146126372873
+      sun_1_gold_corona_122: 6149779804720268416
+      sun_1_gold_corona_123: -7449930599193385757
+      sun_1_gold_corona_124: -8327537214599575427
+      sun_1_gold_corona_125: -1640053324022069109
+      sun_1_gold_corona_126: -1426328551354173743
+      sun_1_gold_corona_127: -699400405615953696
+      sun_1_gold_corona_128: -3304501266847940374
+      sun_1_gold_corona_129: 4908183473480297682
+      sun_1_gold_corona_13: -7979853318038438102
+      sun_1_gold_corona_130: -3090819795801590298
+      sun_1_gold_corona_131: -6528976359538940267
+      sun_1_gold_corona_132: 685802693724630550
+      sun_1_gold_corona_133: 1659983342643656606
+      sun_1_gold_corona_134: -7440249402030887493
+      sun_1_gold_corona_135: 7412592885846700458
+      sun_1_gold_corona_136: 1268525221031191465
+      sun_1_gold_corona_137: -2200712311786918909
+      sun_1_gold_corona_138: -6566897537872717694
+      sun_1_gold_corona_139: -7810743984997813680
+      sun_1_gold_corona_14: -4376316221084329577
+      sun_1_gold_corona_140: -1162576959715437418
+      sun_1_gold_corona_141: -8982669544634701195
+      sun_1_gold_corona_142: 8961923985840088897
+      sun_1_gold_corona_143: -5224891187693826045
+      sun_1_gold_corona_144: -8412113245681308056
+      sun_1_gold_corona_145: 5049148804661950685
+      sun_1_gold_corona_146: 4196521402709372406
+      sun_1_gold_corona_147: -9104751472606858944
+      sun_1_gold_corona_148: 567279345174662787
+      sun_1_gold_corona_149: 6059997781528962302
+      sun_1_gold_corona_15: 7673232102419859741
+      sun_1_gold_corona_150: -2460432509418128955
+      sun_1_gold_corona_151: -4232156379775424508
+      sun_1_gold_corona_152: 5782600537051605765
+      sun_1_gold_corona_153: 4836147170473428492
+      sun_1_gold_corona_154: 2611766131748426033
+      sun_1_gold_corona_155: -2628658964230656360
+      sun_1_gold_corona_156: 8237143716214667565
+      sun_1_gold_corona_16: -6196322493014445262
+      sun_1_gold_corona_17: -8626851369680113578
+      sun_1_gold_corona_18: 8551171277821323762
+      sun_1_gold_corona_19: 7366498011350249084
+      sun_1_gold_corona_2: 5805717536506079683
+      sun_1_gold_corona_20: 8993060093778120139
+      sun_1_gold_corona_21: 4229349485874546830
+      sun_1_gold_corona_22: -8468783162310886743
+      sun_1_gold_corona_23: -2672274314448818376
+      sun_1_gold_corona_24: -4154113786551801024
+      sun_1_gold_corona_25: 8720838989527473561
+      sun_1_gold_corona_26: 261943264575766515
+      sun_1_gold_corona_27: -46558172856771812
+      sun_1_gold_corona_28: -2649437961107105992
+      sun_1_gold_corona_29: 6810814775128266112
+      sun_1_gold_corona_3: 7465063325954290703
+      sun_1_gold_corona_30: -4347914756289163524
+      sun_1_gold_corona_31: -5505486204156931443
+      sun_1_gold_corona_32: -657827698268637845
+      sun_1_gold_corona_33: -858005386373231489
+      sun_1_gold_corona_34: -8907567139178279885
+      sun_1_gold_corona_35: 2994667790279998757
+      sun_1_gold_corona_36: -7459677215850530590
+      sun_1_gold_corona_37: 7265121800715754704
+      sun_1_gold_corona_38: 4001791663863773871
+      sun_1_gold_corona_39: 6370245171608931522
+      sun_1_gold_corona_4: 2207445006587790997
+      sun_1_gold_corona_40: -4730705052798760054
+      sun_1_gold_corona_41: 3192287691532546803
+      sun_1_gold_corona_42: 400305512987179428
+      sun_1_gold_corona_43: 9149178307669734546
+      sun_1_gold_corona_44: -5425293187695621834
+      sun_1_gold_corona_45: 6712045933368955446
+      sun_1_gold_corona_46: 694940066117535301
+      sun_1_gold_corona_47: -1821505667918932646
+      sun_1_gold_corona_48: -6483646987920095754
+      sun_1_gold_corona_49: -1024115397421535161
+      sun_1_gold_corona_5: -5407745262790617539
+      sun_1_gold_corona_50: -6780494570439651475
+      sun_1_gold_corona_51: 6404821233242801486
+      sun_1_gold_corona_52: 3252931121825093999
+      sun_1_gold_corona_53: 646065552197683657
+      sun_1_gold_corona_54: -651191377468632238
+      sun_1_gold_corona_55: 1981610026126663912
+      sun_1_gold_corona_56: 123065001935806071
+      sun_1_gold_corona_57: 1031299481875084086
+      sun_1_gold_corona_58: -1391763897938535379
+      sun_1_gold_corona_59: -5652807797854260468
+      sun_1_gold_corona_6: -5987130027853129392
+      sun_1_gold_corona_60: 6862346210507568556
+      sun_1_gold_corona_61: 5231873923103010502
+      sun_1_gold_corona_62: -1090606346459413149
+      sun_1_gold_corona_63: -7815663487401671229
+      sun_1_gold_corona_64: -1187461906012600030
+      sun_1_gold_corona_65: 6305740340925747870
+      sun_1_gold_corona_66: 1556643655324007180
+      sun_1_gold_corona_67: -7792203135205737609
+      sun_1_gold_corona_68: 6436247509757846783
+      sun_1_gold_corona_69: -8796782804446500005
+      sun_1_gold_corona_7: -1930291778355577382
+      sun_1_gold_corona_70: 5058541673857017805
+      sun_1_gold_corona_71: -4971963316989154240
+      sun_1_gold_corona_72: 4377297051945879538
+      sun_1_gold_corona_73: -8705528711832138557
+      sun_1_gold_corona_74: 496038406144740335
+      sun_1_gold_corona_75: -5381842778670766161
+      sun_1_gold_corona_76: 4015059815615443080
+      sun_1_gold_corona_77: 2111760844033637837
+      sun_1_gold_corona_78: -6114383249524075420
+      sun_1_gold_corona_79: 518348231347925904
+      sun_1_gold_corona_8: 7706596018374877310
+      sun_1_gold_corona_80: 8718523729972637319
+      sun_1_gold_corona_81: -3718389269914794810
+      sun_1_gold_corona_82: 1879128961682886068
+      sun_1_gold_corona_83: -3009753207288183475
+      sun_1_gold_corona_84: -2819229410822821512
+      sun_1_gold_corona_85: -2386182388739995325
+      sun_1_gold_corona_86: -905677414443113336
+      sun_1_gold_corona_87: -923576611424638982
+      sun_1_gold_corona_88: -7964891745614819076
+      sun_1_gold_corona_89: 5989978523167088778
+      sun_1_gold_corona_9: 8712379065967513716
+      sun_1_gold_corona_90: 3648825635958068863
+      sun_1_gold_corona_91: 6969808173348748671
+      sun_1_gold_corona_92: 6528267966369165601
+      sun_1_gold_corona_93: -5952667551803213125
+      sun_1_gold_corona_94: -2095998158504856222
+      sun_1_gold_corona_95: -2248400995090282909
+      sun_1_gold_corona_96: 7549933979798929628
+      sun_1_gold_corona_97: -1424867788857741351
+      sun_1_gold_corona_98: -2792790997818587233
+      sun_1_gold_corona_99: -2672534716673564496
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
