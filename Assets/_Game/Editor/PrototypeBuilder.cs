@@ -114,6 +114,8 @@ namespace WorldEnder.EditorTools
                 case "ui2_bar_frame.png": return new Vector4(30, 30, 30, 30);
                 case "ui2_bar_fill.png": return new Vector4(25, 25, 25, 25);
                 case "ui2_badge.png": return new Vector4(30, 30, 30, 30);
+                case "ui2_round.png": return new Vector4(34, 34, 34, 34);
+                case "ui2_pill.png": return new Vector4(23, 23, 23, 23);
             }
             return Vector4.zero;
         }
@@ -229,6 +231,7 @@ namespace WorldEnder.EditorTools
         // ------------------------------------------------------------------ UI helpers
 
         static Sprite panelSprite, buttonSprite, buttonDimSprite, chipSprite, barFrameSprite, barFillSprite, tabBarSprite;
+        static Sprite roundSprite, pillSprite;
         static Sprite bigPanelSprite, tabOnSprite, tabOffSprite, coinSprite, sunIconSprite, badgeSprite;
         static readonly Color Ink = new Color32(38, 20, 8, 255);
         static readonly Color Money = new Color(0.55f, 1f, 0.35f);
@@ -236,6 +239,44 @@ namespace WorldEnder.EditorTools
         static readonly Color Bone = new Color(0.93f, 0.89f, 0.82f);
         static readonly Color Dim = new Color(0.62f, 0.58f, 0.66f);
         static readonly Color Bronze = new Color(0.59f, 0.44f, 0.23f);
+
+        // ---- Minimal flat style helpers (direction A)
+        static readonly Color HudDark = new Color(0.07f, 0.04f, 0.13f, 0.7f);
+        static readonly Color PanelDark = new Color(0.06f, 0.04f, 0.11f, 0.94f);
+        static readonly Color FlatGold = new Color(1f, 0.78f, 0.25f);
+
+        static Image Round(RectTransform rt, Color c, bool raycast = false)
+        {
+            var img = SpriteImg(rt, roundSprite, c, true, raycast);
+            return img;
+        }
+
+        static TextMeshProUGUI Soft(TextMeshProUGUI t)
+        {
+            // Thin dark edge so plain white text reads on a bright sky, without the chunky cartoon outline
+            t.outlineWidth = 0.12f; t.outlineColor = new Color32(30, 14, 40, 200);
+            return t;
+        }
+
+        static TextMeshProUGUI ResLine(RectTransform box, string name, int line, string iconPath, Color tint)
+        {
+            float y = line == 0 ? -16 : -72;
+            var ic = UIRect(name + "Icon", box, new Vector2(0, 1), new Vector2(0, 1), new Vector2(0, 1), new Vector2(22, y), new Vector2(48, 48));
+            SpriteImg(ic, LoadSprite(iconPath), tint, false);
+            var t = Txt(UIRect(name + "Value", box, new Vector2(0, 1), new Vector2(1, 1), new Vector2(0, 1), new Vector2(84, y), new Vector2(-104, 48)), "0", 38, TextAlignmentOptions.Left, Color.white, true);
+            return t;
+        }
+
+        static Button FlatBtn(RectTransform rt, string label, float size, Color c, out TextMeshProUGUI labelText)
+        {
+            var img = SpriteImg(rt, pillSprite, c, true, true);
+            var b = rt.gameObject.AddComponent<Button>();
+            b.targetGraphic = img;
+            var cb = b.colors; cb.normalColor = Color.white; cb.highlightedColor = Color.white; cb.pressedColor = new Color(0.85f, 0.85f, 0.85f);
+            cb.disabledColor = new Color(0.45f, 0.42f, 0.5f, 1f); cb.fadeDuration = 0.08f; b.colors = cb;
+            labelText = TxtChild("Label", rt, label, size, TextAlignmentOptions.Center, new Color32(46, 24, 6, 255), true);
+            return b;
+        }
 
         static void LoadUISprites()
         {
@@ -253,6 +294,8 @@ namespace WorldEnder.EditorTools
             coinSprite = LoadSprite(ui + "ui2_icon_coin.png");
             sunIconSprite = LoadSprite(ui + "ui2_icon_sun.png");
             badgeSprite = LoadSprite(ui + "ui2_badge.png");
+            roundSprite = LoadSprite(ui + "ui2_round.png");
+            pillSprite = LoadSprite(ui + "ui2_pill.png");
         }
 
         static RectTransform UIRect(string name, Transform parent, Vector2 aMin, Vector2 aMax, Vector2 pivot, Vector2 pos, Vector2 size)
@@ -355,41 +398,40 @@ namespace WorldEnder.EditorTools
         static TroopRow MakeTroopRowPrefab()
         {
             var root = UIRect("TroopRow", null, new Vector2(0, 1), new Vector2(1, 1), new Vector2(0.5f, 1), Vector2.zero, new Vector2(0, RowH));
-            Img(root, Color.white);
+            Round(root, new Color(1, 1, 1, 0.07f));
             var group = root.gameObject.AddComponent<CanvasGroup>();
             var le = root.gameObject.AddComponent<LayoutElement>(); le.preferredHeight = RowH; le.minHeight = RowH;
 
-            // Portrait in a gold ring
-            var ring = UIRect("Ring", root, new Vector2(0, 0.5f), new Vector2(0, 0.5f), new Vector2(0, 0.5f), new Vector2(12, 0), new Vector2(128, 128));
-            SpriteImg(ring, coinSprite, Color.white, false);
-            var icon = UIRect("Icon", ring, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(106, 106));
+            // Portrait on a soft round
+            var ring = UIRect("Ring", root, new Vector2(0, 0.5f), new Vector2(0, 0.5f), new Vector2(0, 0.5f), new Vector2(14, 0), new Vector2(122, 122));
+            SpriteImg(ring, pillSprite, new Color(1, 1, 1, 0.1f));
+            var icon = UIRect("Icon", ring, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(110, 110));
             var iconImg = icon.gameObject.AddComponent<Image>(); iconImg.preserveAspect = true; iconImg.raycastTarget = false;
-            var starsT = Outline(Txt(UIRect("Stars", root, new Vector2(0, 0), new Vector2(0, 0), new Vector2(0, 0), new Vector2(14, 4), new Vector2(124, 36)), "\u26052", 28, TextAlignmentOptions.Center, Gold, true));
+            var starsT = Txt(UIRect("Stars", root, new Vector2(0, 0), new Vector2(0, 0), new Vector2(0, 0), new Vector2(14, 2), new Vector2(122, 34)), "★2", 26, TextAlignmentOptions.Center, FlatGold, true);
 
-            var nameT = Outline(Txt(UIRect("Name", root, new Vector2(0, 1), new Vector2(1, 1), new Vector2(0, 1), new Vector2(156, -22), new Vector2(-480, 50)), "Troop", 40, TextAlignmentOptions.TopLeft, Color.white, true));
-            var incomeT = Outline(Txt(UIRect("Income", root, new Vector2(0, 0), new Vector2(1, 0), new Vector2(0, 0), new Vector2(156, 22), new Vector2(-480, 44)), "0/s", 32, TextAlignmentOptions.BottomLeft, Money, true), 0.22f);
+            var nameT = Txt(UIRect("Name", root, new Vector2(0, 1), new Vector2(1, 1), new Vector2(0, 1), new Vector2(156, -24), new Vector2(-470, 48)), "Troop", 38, TextAlignmentOptions.TopLeft, Color.white, true);
+            var incomeT = Txt(UIRect("Income", root, new Vector2(0, 0), new Vector2(1, 0), new Vector2(0, 0), new Vector2(156, 24), new Vector2(-470, 42)), "0/s", 30, TextAlignmentOptions.BottomLeft, Money, true);
 
-            // Count pill
-            var pill = UIRect("CountPill", root, new Vector2(1, 0.5f), new Vector2(1, 0.5f), new Vector2(1, 0.5f), new Vector2(-306, 0), new Vector2(150, 62));
-            var pillImg = SpriteImg(pill, badgeSprite, Color.white); pillImg.pixelsPerUnitMultiplier = 1.4f;
-            var countT = Outline(TxtChild("Count", pill, "0/250", 26, TextAlignmentOptions.Center, Color.white, true), 0.2f);
+            // Count, plain text
+            var cnt = UIRect("CountPill", root, new Vector2(1, 0.5f), new Vector2(1, 0.5f), new Vector2(1, 0.5f), new Vector2(-292, 0), new Vector2(140, 56));
+            SpriteImg(cnt, pillSprite, new Color(1, 1, 1, 0.1f));
+            var countT = TxtChild("Count", cnt, "0/250", 26, TextAlignmentOptions.Center, new Color(0.86f, 0.82f, 0.96f), true);
 
-            // Gold coin button with the cost
-            var buy = UIRect("BuyButton", root, new Vector2(1, 0.5f), new Vector2(1, 0.5f), new Vector2(1, 0.5f), new Vector2(-12, 0), new Vector2(280, 118));
-            var buyB = Btn(buy, "", 38, out var costT);
-            var coin = UIRect("Coin", buy, new Vector2(0, 0.5f), new Vector2(0, 0.5f), new Vector2(0, 0.5f), new Vector2(20, 2), new Vector2(60, 60));
+            // Flat gold buy pill with the cost
+            var buy = UIRect("BuyButton", root, new Vector2(1, 0.5f), new Vector2(1, 0.5f), new Vector2(1, 0.5f), new Vector2(-14, 0), new Vector2(264, 96));
+            var buyB = FlatBtn(buy, "", 36, FlatGold, out var costT);
+            var coin = UIRect("Coin", buy, new Vector2(0, 0.5f), new Vector2(0, 0.5f), new Vector2(0, 0.5f), new Vector2(16, 0), new Vector2(58, 58));
             SpriteImg(coin, sunIconSprite, Color.white, false);
-            costT.rectTransform.offsetMin = new Vector2(84, 6); costT.rectTransform.offsetMax = new Vector2(-14, -6);
-            costT.alignment = TextAlignmentOptions.Center; costT.enableAutoSizing = true; costT.fontSizeMin = 22; costT.fontSizeMax = 38;
+            costT.rectTransform.offsetMin = new Vector2(78, 6); costT.rectTransform.offsetMax = new Vector2(-16, -6);
+            costT.enableAutoSizing = true; costT.fontSizeMin = 22; costT.fontSizeMax = 36;
 
-            // Awaken sits over the count pill (the count is 250/250 when it shows)
-            var awaken = UIRect("AwakenButton", root, new Vector2(1, 0.5f), new Vector2(1, 0.5f), new Vector2(1, 0.5f), new Vector2(-300, 0), new Vector2(170, 104));
-            var awakenB = Btn(awaken, "AWAKEN", 26, out _);
-            awaken.GetComponent<Image>().color = new Color(0.78f, 0.6f, 1f);
+            // Awaken sits over the count (the count is 250/250 when it shows)
+            var awaken = UIRect("AwakenButton", root, new Vector2(1, 0.5f), new Vector2(1, 0.5f), new Vector2(1, 0.5f), new Vector2(-290, 0), new Vector2(170, 90));
+            var awakenB = FlatBtn(awaken, "AWAKEN", 26, new Color(0.75f, 0.58f, 1f), out _);
 
             var cover = Stretch("LockedCover", root);
-            var coverImg = Img(cover, new Color(0.42f, 0.38f, 0.46f, 1f), true, true);
-            var lockedT = Outline(TxtChild("LockedText", cover, "Locked", 30, TextAlignmentOptions.Center, new Color(0.85f, 0.8f, 0.9f), true), 0.2f);
+            Round(cover, new Color(0.09f, 0.07f, 0.13f, 0.95f), true);
+            var lockedT = TxtChild("LockedText", cover, "Locked", 30, TextAlignmentOptions.Center, new Color(0.7f, 0.66f, 0.78f), true);
 
             var row = root.gameObject.AddComponent<TroopRow>();
             Set(row, "icon", iconImg); Set(row, "nameText", nameT); Set(row, "countText", countT); Set(row, "costText", costT);
@@ -801,7 +843,7 @@ namespace WorldEnder.EditorTools
 
         // ------------------------------------------------------------------ UI
 
-        const float TabBarH = 176, ShopH = 880, DetailH = 400;
+        const float TabBarH = 150, ShopH = 880, DetailH = 290;
 
         static void BuildUI(TroopRow rowPrefab, Flare gold, Flare wrath, TMP_Text tapPopup, Transform sun)
         {
@@ -829,52 +871,55 @@ namespace WorldEnder.EditorTools
 
             var popups = Stretch("TapPopups", root);
 
-            // ---- Top-left: Light and income in one pill
-            var top = UIRect("TopBar", root, new Vector2(0, 1), new Vector2(0, 1), new Vector2(0, 1), new Vector2(20, -26), new Vector2(660, 116));
-            SpriteImg(top, chipSprite, Color.white);
-            var sunIc = UIRect("SunIcon", top, new Vector2(0, 0.5f), new Vector2(0, 0.5f), new Vector2(0.5f, 0.5f), new Vector2(40, 0), new Vector2(120, 120));
-            SpriteImg(sunIc, sunIconSprite, Color.white, false);
-            Outline(Txt(UIRect("LightLabel", top, new Vector2(0, 1), new Vector2(0, 1), new Vector2(0, 1), new Vector2(112, -12), new Vector2(200, 30)), "LIGHT", 22, TextAlignmentOptions.TopLeft, new Color(1f, 0.9f, 0.7f), true), 0.2f);
-            var lightT = Outline(Txt(UIRect("LightText", top, new Vector2(0, 0), new Vector2(0, 0), new Vector2(0, 0), new Vector2(112, 10), new Vector2(300, 64)), "0", 50, TextAlignmentOptions.BottomLeft, Color.white, true));
-            var div = UIRect("Divider", top, new Vector2(0, 0.5f), new Vector2(0, 0.5f), new Vector2(0.5f, 0.5f), new Vector2(424, 0), new Vector2(4, 70));
-            div.gameObject.AddComponent<Image>().color = new Color(1f, 0.8f, 0.35f, 0.6f);
-            var incomeT = Outline(Txt(UIRect("IncomeText", top, new Vector2(1, 0.5f), new Vector2(1, 0.5f), new Vector2(1, 0.5f), new Vector2(-26, 0), new Vector2(210, 60)), "+0/s", 36, TextAlignmentOptions.Right, Money, true));
-            incomeT.enableAutoSizing = true; incomeT.fontSizeMin = 20; incomeT.fontSizeMax = 36;
-
-            // ---- Top-right: Embers and element points
-            var embersT = Chip(root, "Embers", new Vector2(1, 1), new Vector2(-20, -26), icons + "tab_elements.png", new Color(1f, 0.55f, 0.2f));
-            var elemT = Chip(root, "ElementPts", new Vector2(1, 1), new Vector2(-20, -116), icons + "tab_shop.png", new Color(0.55f, 0.85f, 1f));
-
-            // ---- Sun name + slim health bar across the bottom of the sun
-            // ---- Small sun box on the left under the Light bar (like Space Clicker's "Singularity" panel):
-            // which sun, and a slim health bar. The shrinking sun shows the rest.
-            var sunBox = UIRect("SunBox", root, new Vector2(0, 1), new Vector2(0, 1), new Vector2(0, 1), new Vector2(20, -152), new Vector2(300, 96));
-            var sbBg = SpriteImg(sunBox, badgeSprite, Color.white); sbBg.pixelsPerUnitMultiplier = 1.2f;
-            var sunT = Outline(Txt(UIRect("SunText", sunBox, new Vector2(0, 1), new Vector2(1, 1), new Vector2(0, 1), new Vector2(22, -10), new Vector2(-44, 40)), "RAGNARÖK", 30, TextAlignmentOptions.TopLeft, Gold, true), 0.25f);
-            sunT.characterSpacing = 4;
-            var sbar = UIRect("Bar", sunBox, new Vector2(0, 0), new Vector2(1, 0), new Vector2(0.5f, 0), new Vector2(0, 16), new Vector2(-40, 26));
-            var sbFrame = SpriteImg(sbar, barFrameSprite, Color.white); sbFrame.pixelsPerUnitMultiplier = 2.4f;
-            var sbFill = SpriteImg(Stretch("Fill", sbar, 4, 4, 4, 4), barFillSprite, Color.white);
+            // ---- Minimal flat HUD (Nathan picked direction A, 9 Dec): translucent dark rounded boxes, plain white text.
+            // Top-left: RAGNARÖK box with a slim health bar (like Space Clicker's Singularity panel)
+            var sunBox = UIRect("SunBox", root, new Vector2(0, 1), new Vector2(0, 1), new Vector2(0, 1), new Vector2(24, -30), new Vector2(300, 112));
+            Round(sunBox, HudDark);
+            var sunT = Txt(UIRect("SunText", sunBox, new Vector2(0, 1), new Vector2(1, 1), new Vector2(0, 1), new Vector2(24, -16), new Vector2(-48, 44)), "RAGNARÖK", 34, TextAlignmentOptions.TopLeft, Color.white, true);
+            sunT.characterSpacing = 2;
+            var sbar = UIRect("Bar", sunBox, new Vector2(0, 0), new Vector2(1, 0), new Vector2(0.5f, 0), new Vector2(0, 24), new Vector2(-48, 18));
+            SpriteImg(sbar, pillSprite, new Color(1, 1, 1, 0.16f));
+            var sbFill = SpriteImg(Stretch("Fill", sbar), pillSprite, new Color(0.95f, 0.18f, 0.3f));
             sbFill.type = Image.Type.Filled; sbFill.fillMethod = Image.FillMethod.Horizontal; sbFill.fillOrigin = 0; sbFill.fillAmount = 1;
 
-            // ---- Bottom tab bar
-            var tabs = UIRect("TabBar", root, new Vector2(0, 0), new Vector2(1, 0), new Vector2(0.5f, 0), Vector2.zero, new Vector2(0, TabBarH));
-            var tabBg = tabs.gameObject.AddComponent<Image>(); tabBg.color = new Color32(28, 22, 34, 255); tabBg.raycastTarget = true;
+            // Top-centre: sun icon + Light, income underneath. No box.
+            var lightRow = UIRect("LightRow", root, new Vector2(0.5f, 1), new Vector2(0.5f, 1), new Vector2(0.5f, 1), new Vector2(0, -26), new Vector2(0, 104));
+            var lrh = lightRow.gameObject.AddComponent<HorizontalLayoutGroup>();
+            lrh.childControlWidth = true; lrh.childControlHeight = true; lrh.childForceExpandWidth = false; lrh.childForceExpandHeight = false;
+            lrh.childAlignment = TextAnchor.MiddleCenter; lrh.spacing = 14;
+            lightRow.gameObject.AddComponent<ContentSizeFitter>().horizontalFit = ContentSizeFitter.FitMode.PreferredSize;
+            var sunIc = UIRect("SunIcon", lightRow, Vector2.zero, Vector2.zero, new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(92, 92));
+            SpriteImg(sunIc, sunIconSprite, Color.white, false);
+            var sle = sunIc.gameObject.AddComponent<LayoutElement>(); sle.preferredWidth = 92; sle.preferredHeight = 92;
+            var lightT = Txt(UIRect("LightText", lightRow, Vector2.zero, Vector2.zero, new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(200, 104)), "0", 80, TextAlignmentOptions.Left, Color.white, true);
+            Soft(lightT);
+            var incomeT = Txt(UIRect("IncomeText", root, new Vector2(0.5f, 1), new Vector2(0.5f, 1), new Vector2(0.5f, 1), new Vector2(0, -128), new Vector2(400, 50)), "0/s", 40, TextAlignmentOptions.Center, new Color(0.86f, 0.82f, 0.96f), true);
+            Soft(incomeT);
+
+            // Top-right: Embers and element points stacked in one dark box
+            var res = UIRect("Resources", root, new Vector2(1, 1), new Vector2(1, 1), new Vector2(1, 1), new Vector2(-24, -30), new Vector2(230, 136));
+            Round(res, HudDark);
+            var embersT = ResLine(res, "Embers", 0, icons + "tab_elements.png", new Color(1f, 0.5f, 0.2f));
+            var elemT = ResLine(res, "ElementPts", 1, icons + "tab_shop.png", new Color(0.5f, 0.85f, 1f));
+
+            // ---- Bottom bar: slim dark strip, white icons, gold underline on the open tab. No labels, no SOON tags.
+            var tabs = UIRect("TabBar", root, new Vector2(0, 0), new Vector2(1, 0), new Vector2(0.5f, 0), new Vector2(0, -40), new Vector2(0, TabBarH + 40));
+            var tabBg = Round(tabs, new Color(0.05f, 0.04f, 0.08f, 0.96f), true);
             var hl = tabs.gameObject.AddComponent<HorizontalLayoutGroup>();
             hl.childControlWidth = true; hl.childControlHeight = true; hl.childForceExpandWidth = true; hl.childForceExpandHeight = true;
-            hl.padding = new RectOffset(12, 12, 12, 14); hl.spacing = 10;
+            hl.padding = new RectOffset(20, 20, 14, 50); hl.spacing = 0;
             var armyTab = Tab(tabs, "ARMY", icons + "tab_troops.png", true);
             Tab(tabs, "TALENTS", icons + "tab_talents.png", false);
             Tab(tabs, "ELEMENTS", icons + "tab_elements.png", false);
             Tab(tabs, "SKÖLL", icons + "tab_skoll.png", false);
             Tab(tabs, "RAGNARÖK", icons + "tab_ragnarok.png", false);
 
-            // ---- Army panel above the tab bar: carved stone with gold knot corners and a title plate
-            var shop = UIRect("ShopPanel", root, new Vector2(0, 0), new Vector2(1, 0), new Vector2(0.5f, 0), new Vector2(0, TabBarH - 14), new Vector2(0, ShopH));
-            var shopBg = SpriteImg(shop, bigPanelSprite, Color.white, true, true);
-            var title = Outline(Txt(UIRect("Title", shop, new Vector2(0.5f, 1), new Vector2(0.5f, 1), new Vector2(0.5f, 1), new Vector2(0, -18), new Vector2(420, 70)), "THE HUNT", 44, TextAlignmentOptions.Center, Gold, true), 0.3f);
+            // ---- Army list above the tab bar: the same dark glass
+            var shop = UIRect("ShopPanel", root, new Vector2(0, 0), new Vector2(1, 0), new Vector2(0.5f, 0), new Vector2(0, TabBarH + 12), new Vector2(-32, ShopH));
+            Round(shop, PanelDark, true);
+            var title = Txt(UIRect("Title", shop, new Vector2(0.5f, 1), new Vector2(0.5f, 1), new Vector2(0.5f, 1), new Vector2(0, -20), new Vector2(420, 60)), "ARMY", 40, TextAlignmentOptions.Center, Color.white, true);
             title.characterSpacing = 6;
-            var scrollRt = Stretch("Scroll", shop, 34, 34, 112, 46);
+            var scrollRt = Stretch("Scroll", shop, 20, 20, 96, 20);
             var scroll = scrollRt.gameObject.AddComponent<ScrollRect>();
             scroll.horizontal = false; scroll.movementType = ScrollRect.MovementType.Clamped; scroll.scrollSensitivity = 30;
             var viewport = Stretch("Viewport", scrollRt);
@@ -890,13 +935,13 @@ namespace WorldEnder.EditorTools
             Set(shopComp, "rowPrefab", rowPrefab);
 
             // ---- Upgrade panel for one troop: opens when you tap that troop, hides when you tap away
-            var detail = UIRect("TroopPanel", root, new Vector2(0, 0), new Vector2(1, 0), new Vector2(0.5f, 0), new Vector2(0, TabBarH - 14), new Vector2(0, DetailH));
-            SpriteImg(detail, bigPanelSprite, Color.white, true, true);
+            var detail = UIRect("TroopPanel", root, new Vector2(0, 0), new Vector2(1, 0), new Vector2(0.5f, 0), new Vector2(0, TabBarH + 12), new Vector2(-32, DetailH));
+            Round(detail, PanelDark, true);
             var dRowGo = (GameObject)PrefabUtility.InstantiatePrefab(rowPrefab.gameObject, detail);
             var dRowRt = (RectTransform)dRowGo.transform;
             dRowRt.anchorMin = new Vector2(0, 1); dRowRt.anchorMax = new Vector2(1, 1); dRowRt.pivot = new Vector2(0.5f, 1);
-            dRowRt.offsetMin = new Vector2(34, -60 - RowH); dRowRt.offsetMax = new Vector2(-34, -60);
-            var flavour = Outline(Txt(UIRect("Flavour", detail, new Vector2(0, 0), new Vector2(1, 0), new Vector2(0.5f, 0), new Vector2(0, 50), new Vector2(-120, 110)), "", 30, TextAlignmentOptions.Center, new Color(1f, 0.9f, 0.75f), false), 0.15f);
+            dRowRt.offsetMin = new Vector2(20, -20 - RowH); dRowRt.offsetMax = new Vector2(-20, -20);
+            var flavour = Txt(UIRect("Flavour", detail, new Vector2(0, 0), new Vector2(1, 0), new Vector2(0.5f, 0), new Vector2(0, 24), new Vector2(-80, 90)), "", 30, TextAlignmentOptions.Center, new Color(0.86f, 0.82f, 0.96f), false);
             flavour.textWrappingMode = TextWrappingModes.Normal; flavour.fontStyle = FontStyles.Italic;
 
             var panels = canvasGo.AddComponent<ArmyPanels>();
@@ -936,18 +981,15 @@ namespace WorldEnder.EditorTools
 
         static RectTransform Tab(Transform bar, string label, string iconPath, bool active)
         {
+            // Icon only, white; the open tab gets a gold underline. Not-yet-built tabs are a touch dimmer.
             var t = UIRect(label, bar, Vector2.zero, Vector2.one, new Vector2(0.5f, 0.5f), Vector2.zero, Vector2.zero);
-            var bg = SpriteImg(t, active ? tabOnSprite : tabOffSprite, Color.white, true, true);
-            bg.pixelsPerUnitMultiplier = 1.3f;
-            var col = active ? Color.white : new Color(0.75f, 0.7f, 0.8f);
-            var ic = UIRect("Icon", t, new Vector2(0.5f, 1), new Vector2(0.5f, 1), new Vector2(0.5f, 1), new Vector2(0, -6), new Vector2(96, 96));
-            var icImg = SpriteImg(ic, LoadSprite(iconPath), active ? Color.white : col, false);
-            var sh = ic.gameObject.AddComponent<Shadow>(); sh.effectColor = Ink; sh.effectDistance = new Vector2(3, -3);
-            var lt = Outline(Txt(UIRect("Label", t, new Vector2(0, 0), new Vector2(1, 0), new Vector2(0.5f, 0), new Vector2(0, 12), new Vector2(-8, 34)), label, 24, TextAlignmentOptions.Center, col, true), 0.25f);
-            lt.enableAutoSizing = true; lt.fontSizeMin = 14; lt.fontSizeMax = 24;
-            if (!active)
+            var hit = t.gameObject.AddComponent<Image>(); hit.color = new Color(0, 0, 0, 0); hit.raycastTarget = true;
+            var ic = UIRect("Icon", t, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), new Vector2(0, 8), new Vector2(92, 92));
+            SpriteImg(ic, LoadSprite(iconPath), active ? Color.white : new Color(1, 1, 1, 0.72f), false);
+            if (active)
             {
-                var soon = Outline(Txt(UIRect("Soon", t, new Vector2(1, 1), new Vector2(1, 1), new Vector2(1, 1), new Vector2(-6, -4), new Vector2(80, 24)), "SOON", 16, TextAlignmentOptions.Right, new Color(1f, 0.6f, 0.3f), true), 0.2f);
+                var ul = UIRect("Underline", t, new Vector2(0.5f, 0), new Vector2(0.5f, 0), new Vector2(0.5f, 0), new Vector2(0, 6), new Vector2(104, 10));
+                SpriteImg(ul, pillSprite, FlatGold);
             }
             return t;
         }
