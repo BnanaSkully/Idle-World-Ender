@@ -231,7 +231,7 @@ namespace WorldEnder.EditorTools
         // ------------------------------------------------------------------ UI helpers
 
         static Sprite panelSprite, buttonSprite, buttonDimSprite, chipSprite, barFrameSprite, barFillSprite, tabBarSprite;
-        static Sprite roundSprite, pillSprite;
+        static Sprite roundSprite, pillSprite, bubbleSprite, bubbleOnSprite;
         static Sprite bigPanelSprite, tabOnSprite, tabOffSprite, coinSprite, sunIconSprite, badgeSprite;
         static readonly Color Ink = new Color32(38, 20, 8, 255);
         static readonly Color Money = new Color(0.55f, 1f, 0.35f);
@@ -296,6 +296,8 @@ namespace WorldEnder.EditorTools
             badgeSprite = LoadSprite(ui + "ui2_badge.png");
             roundSprite = LoadSprite(ui + "ui2_round.png");
             pillSprite = LoadSprite(ui + "ui2_pill.png");
+            bubbleSprite = LoadSprite(ui + "ui2_bubble.png");
+            bubbleOnSprite = LoadSprite(ui + "ui2_bubble_on.png");
         }
 
         static RectTransform UIRect(string name, Transform parent, Vector2 aMin, Vector2 aMax, Vector2 pivot, Vector2 pos, Vector2 size)
@@ -843,7 +845,7 @@ namespace WorldEnder.EditorTools
 
         // ------------------------------------------------------------------ UI
 
-        const float TabBarH = 150, ShopH = 880, DetailH = 290;
+        const float TabBarH = 200, ShopH = 880, DetailH = 290;
 
         static void BuildUI(TroopRow rowPrefab, Flare gold, Flare wrath, TMP_Text tapPopup, Transform sun)
         {
@@ -903,16 +905,16 @@ namespace WorldEnder.EditorTools
             var elemT = ResLine(res, "ElementPts", 1, icons + "tab_shop.png", new Color(0.5f, 0.85f, 1f));
 
             // ---- Bottom bar: slim dark strip, white icons, gold underline on the open tab. No labels, no SOON tags.
-            var tabs = UIRect("TabBar", root, new Vector2(0, 0), new Vector2(1, 0), new Vector2(0.5f, 0), new Vector2(0, -40), new Vector2(0, TabBarH + 40));
-            var tabBg = Round(tabs, new Color(0.05f, 0.04f, 0.08f, 0.96f), true);
+            var tabs = UIRect("TabBar", root, new Vector2(0, 0), new Vector2(1, 0), new Vector2(0.5f, 0), Vector2.zero, new Vector2(0, TabBarH));
+            var tabBg = tabs.gameObject.AddComponent<Image>(); tabBg.color = new Color(0, 0, 0, 0); tabBg.raycastTarget = true; // no strip: bubbles float on the world
             var hl = tabs.gameObject.AddComponent<HorizontalLayoutGroup>();
             hl.childControlWidth = true; hl.childControlHeight = true; hl.childForceExpandWidth = true; hl.childForceExpandHeight = true;
-            hl.padding = new RectOffset(20, 20, 14, 50); hl.spacing = 0;
-            var armyTab = Tab(tabs, "ARMY", icons + "tab_troops.png", true);
-            Tab(tabs, "TALENTS", icons + "tab_talents.png", false);
-            Tab(tabs, "ELEMENTS", icons + "tab_elements.png", false);
-            Tab(tabs, "SKÖLL", icons + "tab_skoll.png", false);
-            Tab(tabs, "RAGNARÖK", icons + "tab_ragnarok.png", false);
+            hl.padding = new RectOffset(16, 16, 6, 22); hl.spacing = 0;
+            var armyTab = Tab(tabs, "ARMY", icons + "tab_troops.png", true, new Color(0.5f, 0.46f, 0.82f));
+            Tab(tabs, "TALENTS", icons + "tab_talents.png", false, new Color(0.88f, 0.5f, 0.16f));
+            Tab(tabs, "ELEMENTS", icons + "tab_elements.png", false, new Color(1f, 0.42f, 0.12f));
+            Tab(tabs, "SKÖLL", icons + "tab_skoll.png", false, new Color(0.46f, 0.42f, 0.72f));
+            Tab(tabs, "RAGNARÖK", icons + "tab_ragnarok.png", false, new Color(0.96f, 0.68f, 0.08f));
 
             // ---- Army list above the tab bar: the same dark glass
             var shop = UIRect("ShopPanel", root, new Vector2(0, 0), new Vector2(1, 0), new Vector2(0.5f, 0), new Vector2(0, TabBarH + 12), new Vector2(-32, ShopH));
@@ -979,19 +981,18 @@ namespace WorldEnder.EditorTools
             return t;
         }
 
-        static RectTransform Tab(Transform bar, string label, string iconPath, bool active)
+        static RectTransform Tab(Transform bar, string label, string iconPath, bool active, Color tint)
         {
-            // Icon only, white; the open tab gets a gold underline. Not-yet-built tabs are a touch dimmer.
-            var t = UIRect(label, bar, Vector2.zero, Vector2.one, new Vector2(0.5f, 0.5f), Vector2.zero, Vector2.zero);
-            var hit = t.gameObject.AddComponent<Image>(); hit.color = new Color(0, 0, 0, 0); hit.raycastTarget = true;
-            var ic = UIRect("Icon", t, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), new Vector2(0, 8), new Vector2(92, 92));
-            SpriteImg(ic, LoadSprite(iconPath), active ? Color.white : new Color(1, 1, 1, 0.72f), false);
-            if (active)
-            {
-                var ul = UIRect("Underline", t, new Vector2(0.5f, 0), new Vector2(0.5f, 0), new Vector2(0.5f, 0), new Vector2(0, 6), new Vector2(104, 10));
-                SpriteImg(ul, pillSprite, FlatGold);
-            }
-            return t;
+            // Bubble button from direction B (Nathan liked A + B): cream circle, dark outline, coloured icon; the open tab has a gold ring.
+            var cell = UIRect(label, bar, Vector2.zero, Vector2.one, new Vector2(0.5f, 0.5f), Vector2.zero, Vector2.zero);
+            var hit = cell.gameObject.AddComponent<Image>(); hit.color = new Color(0, 0, 0, 0); hit.raycastTarget = true;
+            float d = active ? 172 : 150;
+            var b = UIRect("Bubble", cell, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(d, d));
+            SpriteImg(b, active ? bubbleOnSprite : bubbleSprite, Color.white, false);
+            var sh = b.gameObject.AddComponent<Shadow>(); sh.effectColor = new Color(0.15f, 0.05f, 0.1f, 0.35f); sh.effectDistance = new Vector2(0, -6);
+            var ic = UIRect("Icon", b, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), new Vector2(0, 2), new Vector2(d * 0.95f, d * 0.95f));
+            SpriteImg(ic, LoadSprite(iconPath), tint, false);
+            return cell;
         }
 
         static GameObject Popup(Transform root, string name, HUD hud, string title, out TextMeshProUGUI text)
