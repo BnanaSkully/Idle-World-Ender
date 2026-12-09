@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WorldEnder.TroopData
   displayName: Nidhogg's Brood
   flavourText: They gnaw the roots and hoard the Light while you sleep. x2 idle Light.
-  icon: {fileID: 21300000, guid: 86f3ac13779617b4ba2db5aee0022ee3, type: 3}
+  icon: {fileID: 21300000, guid: 17aed780a8bff084cab76a13159ebf19, type: 3}
   element: 0
   role: 2
   unlockAfterSuns: 21

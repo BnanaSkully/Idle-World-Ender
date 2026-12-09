@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WorldEnder.TroopData
   displayName: Grave Walkers
   flavourText: Naglfar's crew, still hungry.
-  icon: {fileID: 21300000, guid: 8e53d06a5b2848f428ca05eade1d05c4, type: 3}
+  icon: {fileID: 21300000, guid: 520e620e87df20544a442a0c3ab4c2d5, type: 3}
   element: 4
   role: 0
   unlockAfterSuns: 42

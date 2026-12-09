@@ -176,13 +176,13 @@ namespace WorldEnder.EditorTools
             new TroopDef { file="00_Wolves", name="The Pack", flavour="Born in the Ironwood, raised on ash.", icon="portrait_wolf", el=Element.Bifrost, role=TroopRole.Damage, unlock=0, cost=15, growth=1.12f, prod=1 },
             new TroopDef { file="01_Trolls", name="Trolls", flavour="Slow, stupid, and they hit the sky with rocks.", icon="portrait_troll", el=Element.Frost, role=TroopRole.Damage, unlock=3, cost=120, growth=1.12f, prod=6 },
             new TroopDef { file="02_FireGiants", name="Fire Giants", flavour="Muspelheim sends its sons.", icon="portrait_giant", el=Element.Fire, role=TroopRole.Damage, unlock=7, cost=1500, growth=1.13f, prod=45 },
-            new TroopDef { file="03_FrostGiants", name="Frost Giants", flavour="Ice hurled at the burning eye.", icon="icon_frost_giants", el=Element.Frost, role=TroopRole.Damage, unlock=14, cost=20000, growth=1.13f, prod=380 },
-            new TroopDef { file="04_RootDrakes", name="Nidhogg's Brood", flavour="They gnaw the roots and hoard the Light while you sleep. x2 idle Light.", icon="icon_brood", el=Element.None, role=TroopRole.Economy, unlock=21, cost=120000, growth=1.14f, prod=1400 },
-            new TroopDef { file="05_Hellhounds", name="Hellhounds", flavour="Garm's litter, loosed from Gnipahellir.", icon="icon_hellhounds", el=Element.Fire, role=TroopRole.Damage, unlock=28, cost=600000, growth=1.14f, prod=9000 },
-            new TroopDef { file="06_ForgeElves", name="Svartalfar Smiths", flavour="Every hammer-blow sharpens the hunt. +3% to all.", icon="icon_svartalfar", el=Element.Fire, role=TroopRole.Support, unlock=35, cost=2e6, growth=1.15f, prod=0 },
-            new TroopDef { file="07_GraveWalkers", name="Grave Walkers", flavour="Naglfar's crew, still hungry.", icon="icon_grave_walkers", el=Element.Rot, role=TroopRole.Damage, unlock=42, cost=1e7, growth=1.14f, prod=1e5 },
-            new TroopDef { file="08_FireRiders", name="Fire Riders", flavour="Surtr's host crosses the bridge.", icon="icon_fire_riders", el=Element.Fire, role=TroopRole.Damage, unlock=49, cost=1.5e8, growth=1.15f, prod=1e6 },
-            new TroopDef { file="09_DarkValkyries", name="Dark Valkyries", flavour="They choose the sun.", icon="icon_dark_valkyries", el=Element.None, role=TroopRole.Damage, unlock=56, cost=3e9, growth=1.15f, prod=1.2e7 },
+            new TroopDef { file="03_FrostGiants", name="Frost Giants", flavour="Ice hurled at the burning eye.", icon="portrait_frost_giant", el=Element.Frost, role=TroopRole.Damage, unlock=14, cost=20000, growth=1.13f, prod=380 },
+            new TroopDef { file="04_RootDrakes", name="Nidhogg's Brood", flavour="They gnaw the roots and hoard the Light while you sleep. x2 idle Light.", icon="portrait_nidhogg_brood", el=Element.None, role=TroopRole.Economy, unlock=21, cost=120000, growth=1.14f, prod=1400 },
+            new TroopDef { file="05_Hellhounds", name="Hellhounds", flavour="Garm's litter, loosed from Gnipahellir.", icon="portrait_hellhound", el=Element.Fire, role=TroopRole.Damage, unlock=28, cost=600000, growth=1.14f, prod=9000 },
+            new TroopDef { file="06_ForgeElves", name="Svartalfar Smiths", flavour="Every hammer-blow sharpens the hunt. +3% to all.", icon="portrait_svartalfar", el=Element.Fire, role=TroopRole.Support, unlock=35, cost=2e6, growth=1.15f, prod=0 },
+            new TroopDef { file="07_GraveWalkers", name="Grave Walkers", flavour="Naglfar's crew, still hungry.", icon="portrait_grave_walker", el=Element.Rot, role=TroopRole.Damage, unlock=42, cost=1e7, growth=1.14f, prod=1e5 },
+            new TroopDef { file="08_FireRiders", name="Fire Riders", flavour="Surtr's host crosses the bridge.", icon="portrait_fire_rider", el=Element.Fire, role=TroopRole.Damage, unlock=49, cost=1.5e8, growth=1.15f, prod=1e6 },
+            new TroopDef { file="09_DarkValkyries", name="Dark Valkyries", flavour="They choose the sun.", icon="portrait_dark_valkyrie", el=Element.None, role=TroopRole.Damage, unlock=56, cost=3e9, growth=1.15f, prod=1.2e7 },
         };
 
         static TroopData[] CreateTroops()
@@ -640,6 +640,13 @@ namespace WorldEnder.EditorTools
                 { 0, ("char_wolf", 1.3f) },
                 { 1, ("char_troll", 1.8f) },
                 { 2, ("char_fire_giant", 1.85f) },
+                { 3, ("char_frost_giant", 1.95f) },
+                { 4, ("char_nidhogg_brood", 1.45f) },
+                { 5, ("char_hellhound", 1.5f) },
+                { 6, ("char_svartalfar", 1.6f) },
+                { 7, ("char_grave_walker", 1.85f) },
+                { 8, ("char_fire_rider", 2.0f) },
+                { 9, ("char_dark_valkyrie", 2.0f) },
             };
             var models = new Dictionary<int, (string folder, string clip, float height)>
             {

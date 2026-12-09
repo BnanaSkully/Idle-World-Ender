@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WorldEnder.TroopData
   displayName: Svartalfar Smiths
   flavourText: Every hammer-blow sharpens the hunt. +3% to all.
-  icon: {fileID: 21300000, guid: 4cef79de63baaf449aa96e5dc49699f0, type: 3}
+  icon: {fileID: 21300000, guid: 273a033e679e5a04b9d42764d4b7c332, type: 3}
   element: 2
   role: 1
   unlockAfterSuns: 35

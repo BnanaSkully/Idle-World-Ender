@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WorldEnder.TroopData
   displayName: Frost Giants
   flavourText: Ice hurled at the burning eye.
-  icon: {fileID: 21300000, guid: b5940c06503362649bd7a1af06a99c16, type: 3}
+  icon: {fileID: 21300000, guid: 8518d969d3e799743844ba07a47f0150, type: 3}
   element: 1
   role: 0
   unlockAfterSuns: 14
