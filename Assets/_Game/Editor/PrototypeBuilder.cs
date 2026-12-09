@@ -463,6 +463,8 @@ namespace WorldEnder.EditorTools
                 float sc = 11.2f / bg.sprite.bounds.size.x;
                 bg.transform.localScale = Vector3.one * sc;
                 bg.transform.localPosition = new Vector3(0, -9.7f - bg.sprite.bounds.min.y * sc, 60);
+                var bf = bg.gameObject.AddComponent<BackdropFollow>();
+                Set(bf, "cam", cam);
             }
 
             var sunCtl = BuildSun(world);
@@ -554,7 +556,7 @@ namespace WorldEnder.EditorTools
             var sc = sun.AddComponent<SunController>();
             Set(sc, "ballA", ballA); Set(sc, "ballB", ballB); Set(sc, "balls", balls);
             Set(sc, "coronas", new Object[0]);
-            Set(sc, "startScale", 0.42f); Set(sc, "maxScale", 0.15f); Set(sc, "glowExtraScale", -0.6f);
+            Set(sc, "startScale", 0.52f); Set(sc, "maxScale", 0.2f); Set(sc, "glowExtraScale", -0.6f);
             Set(sc, "sunGlow", glow);
             return sc;
         }
@@ -567,10 +569,10 @@ namespace WorldEnder.EditorTools
         const float ToonYaw = 115f;
 
         const bool Use2D = true;
-        const float SunY = 4.4f;
-        const float ColumnX = 3.25f;
+        const float SunY = 3.8f;
+        const float ColumnX = 3.0f;
         // Feet heights of the five rows, top to bottom.
-        static readonly float[] RowY = { 4.0f, 1.7f, -0.6f, -2.9f, -5.2f };
+        static readonly float[] RowY = { 4.6f, 1.5f, -1.0f, -3.5f, -6.0f };
 
         static List<KeyValuePair<int, List<GameObject>>> BuildArmy(Transform world)
         {
@@ -660,16 +662,16 @@ namespace WorldEnder.EditorTools
                 var plat = SpriteObj("Platform", isle, Art + "/UI2/platform.png", Vector3.zero, 9);
                 if (plat.sprite != null)
                 {
-                    float sc = PlatformW * 1.25f / plat.sprite.bounds.size.x, scY = sc * PlatformSquash;
+                    float sc = PlatformW * 1.1f / plat.sprite.bounds.size.x, scY = sc * PlatformSquash;
                     plat.transform.localScale = new Vector3(sc, scY, 1f);
                     plat.transform.localPosition = new Vector3(feet.x, feet.y - (plat.sprite.bounds.max.y - PlatformTopInset * plat.sprite.bounds.size.y) * scY, feet.z + 2f);
                 }
                 // Sköll leads (front, facing the sun); the wolves trail behind him so his face stays clear.
-                var wolfBehind = Body2D(isle, "char_wolf", 0.85f, feet + new Vector3(-0.95f, 0.14f, 0.5f), 10, false);
+                // Just one Pack wolf, in front of Sköll (Nathan: no crowd).
                 Body2D(isle, "char_skoll", 1.9f, feet + new Vector3(0.25f, 0, 0), 12, false);
                 var wolfFront = Body2D(isle, "char_wolf", 0.9f, feet + new Vector3(-0.55f, -0.16f, -0.5f), 14, false);
-                wolfBehind.SetActive(false); wolfFront.SetActive(false);
-                result.Add(new KeyValuePair<int, List<GameObject>>(0, new List<GameObject> { wolfBehind, wolfFront }));
+                wolfFront.SetActive(false);
+                result.Add(new KeyValuePair<int, List<GameObject>>(0, new List<GameObject> { wolfFront }));
                 var box = isle.gameObject.AddComponent<BoxCollider>();
                 box.center = feet + Vector3.up * 0.7f; box.size = new Vector3(PlatformW * 1.3f, 2.2f, 1f);
                 var unit = isle.gameObject.AddComponent<TroopUnit>();
@@ -806,6 +808,7 @@ namespace WorldEnder.EditorTools
             var canvasGo = new GameObject("UI", typeof(RectTransform), typeof(Canvas), typeof(CanvasScaler), typeof(GraphicRaycaster));
             canvasGo.layer = 5;
             var canvas = canvasGo.GetComponent<Canvas>(); canvas.renderMode = RenderMode.ScreenSpaceOverlay;
+            canvas.sortingOrder = 1000; // UI always draws over the world, whatever mode the canvas is in
             var scaler = canvasGo.GetComponent<CanvasScaler>();
             scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
             scaler.referenceResolution = new Vector2(1080, 1920);
@@ -843,7 +846,10 @@ namespace WorldEnder.EditorTools
             var elemT = Chip(root, "ElementPts", new Vector2(1, 1), new Vector2(-20, -116), icons + "tab_shop.png", new Color(0.55f, 0.85f, 1f));
 
             // ---- Sun name + slim health bar across the bottom of the sun
-            var sunBlock = UIRect("SunHealth", root, new Vector2(0.5f, 1), new Vector2(0.5f, 1), new Vector2(0.5f, 1), new Vector2(0, -150), new Vector2(560, 104));
+            // Boss-style: name + bar hang just under the sun and follow it.
+            var sunBlock = UIRect("SunHealth", root, new Vector2(0, 0), new Vector2(0, 0), new Vector2(0.5f, 1), Vector2.zero, new Vector2(440, 100));
+            var follow = sunBlock.gameObject.AddComponent<SunHealthFollow>();
+            Set(follow, "sun", sun);
             var sunT = Outline(Txt(UIRect("SunText", sunBlock, new Vector2(0, 1), new Vector2(1, 1), new Vector2(0.5f, 1), Vector2.zero, new Vector2(0, 50)), "Sun 1", 40, TextAlignmentOptions.Top, Color.white, true), 0.3f);
             var bar = UIRect("Bar", sunBlock, new Vector2(0, 1), new Vector2(1, 1), new Vector2(0.5f, 1), new Vector2(0, -52), new Vector2(0, 44));
             var frameImg = SpriteImg(bar, barFrameSprite, Color.white); frameImg.pixelsPerUnitMultiplier = 1.5f;

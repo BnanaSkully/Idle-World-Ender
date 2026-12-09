@@ -10,12 +10,12 @@ namespace WorldEnder
     [RequireComponent(typeof(Camera))]
     public class CameraZoom : MonoBehaviour
     {
-        [SerializeField] float minSize = 8.3f;
+        [SerializeField] float minSize = 7.4f;
         [SerializeField] float maxSize = 9.6f;
         [Tooltip("World height that stays pinned to the top of the play area.")]
         [SerializeField] float topY = 7.07f;
         [Tooltip("How far up the screen that point sits, as a fraction of the camera's size.")]
-        [SerializeField] float topFraction = 0.736f;
+        [SerializeField] float topFraction = 0.79f;
         [SerializeField] int rows = 5;
         [SerializeField] float zoomSpeed = 1.5f;
 
@@ -49,14 +49,18 @@ namespace WorldEnder
         public void Focus(Vector3 point) { focused = true; focusPoint = point; }
         public void ClearFocus() { focused = false; }
 
+        [Tooltip("Space kept under the lowest troop's focus point (its island and a little sky).")]
+        [SerializeField] float marginBelow = 2.0f;
+
+        // Frame only what's on screen: zoom out just far enough to show the lowest troop you own.
         float TargetSize()
         {
-            var gm = GameManager.Instance;
-            if (gm == null) return maxSize;
-            int unlocked = 0;
-            for (int i = 0; i < gm.Troops.Length; i++) if (gm.IsUnlocked(i)) unlocked++;
-            int r = Mathf.Clamp((unlocked + 1) / 2, 1, rows);
-            return Mathf.Lerp(minSize, maxSize, rows <= 1 ? 1f : (r - 1) / (float)(rows - 1));
+            float lowest = float.MaxValue;
+            foreach (var u in TroopUnit.Visible) if (u != null) lowest = Mathf.Min(lowest, u.focusPoint.y);
+            if (lowest == float.MaxValue) return minSize;
+            float needBottom = lowest - marginBelow;
+            float span = topFraction - bottomFraction; // play area height as a multiple of size
+            return Mathf.Clamp((topY - needBottom) / span, minSize, maxSize);
         }
 
         float BaseY(float size) => topY - topFraction * size;
