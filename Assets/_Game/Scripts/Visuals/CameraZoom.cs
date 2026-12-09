@@ -32,18 +32,41 @@ namespace WorldEnder
         [SerializeField] float worldHalfWidth = 5.4f;
         [SerializeField] float focusSmooth = 6f;
 
+        [Header("Screen shapes")]
+        [Tooltip("Width/height the layout was designed for (9:16). Taller phones (20:9) zoom out so the columns still fit; wider screens show extra sky at the sides.")]
+        [SerializeField] float designAspect = 0.5625f;
+
         Camera cam;
         float baseSize;
+
+        // >1 on screens narrower than 9:16: keep the same world width visible.
+        float AspectFix => cam == null ? 1f : Mathf.Max(1f, designAspect / Mathf.Max(0.1f, cam.aspect));
         bool focused;
         Vector3 focusPoint;
 
         void Start()
         {
             cam = GetComponent<Camera>();
+            Snap();
+        }
+
+        /// <summary>Jump straight to the resting view (also used by the screenshot tool after changing aspect).</summary>
+        public void Snap()
+        {
+            if (cam == null) cam = GetComponent<Camera>();
             baseSize = TargetSize();
-            cam.orthographicSize = baseSize;
-            transform.position = new Vector3(0, BaseY(baseSize), transform.position.z);
+            cam.orthographicSize = focused ? focusSize * AspectFix : baseSize;
+            transform.position = focused ? FocusPos(focusSize * AspectFix) : new Vector3(0, BaseY(baseSize), transform.position.z);
             PlaceAnchor();
+        }
+
+        Vector3 FocusPos(float size)
+        {
+            float halfW = size * cam.aspect;
+            float lim = Mathf.Max(0f, worldHalfWidth - halfW);
+            float x = Mathf.Clamp(focusPoint.x, -lim, lim);
+            float y = focusPoint.y - (2f * focusScreenY - 1f) * size;
+            return new Vector3(x, y, transform.position.z);
         }
 
         public void Focus(Vector3 point) { focused = true; focusPoint = point; }
@@ -57,10 +80,10 @@ namespace WorldEnder
         {
             float lowest = float.MaxValue;
             foreach (var u in TroopUnit.Visible) if (u != null) lowest = Mathf.Min(lowest, u.focusPoint.y);
-            if (lowest == float.MaxValue) return minSize;
+            if (lowest == float.MaxValue) return minSize * AspectFix;
             float needBottom = lowest - marginBelow;
             float span = topFraction - bottomFraction; // play area height as a multiple of size
-            return Mathf.Clamp((topY - needBottom) / span, minSize, maxSize);
+            return Mathf.Clamp((topY - needBottom) / span, minSize, maxSize) * AspectFix;
         }
 
         float BaseY(float size) => topY - topFraction * size;
@@ -72,11 +95,8 @@ namespace WorldEnder
             float size; Vector3 pos;
             if (focused)
             {
-                size = focusSize;
-                float halfW = size * Mathf.Min(cam.aspect, 0.6f); // portrait phone; editor windows can be any shape
-                float x = Mathf.Clamp(focusPoint.x, -(worldHalfWidth - halfW), worldHalfWidth - halfW);
-                float y = focusPoint.y - (2f * focusScreenY - 1f) * size;
-                pos = new Vector3(x, y, transform.position.z);
+                size = focusSize * AspectFix;
+                pos = FocusPos(size);
             }
             else
             {

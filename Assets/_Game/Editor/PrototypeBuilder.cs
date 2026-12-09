@@ -885,8 +885,7 @@ namespace WorldEnder.EditorTools
             var scaler = canvasGo.GetComponent<CanvasScaler>();
             scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
             scaler.referenceResolution = new Vector2(1080, 1920);
-            scaler.screenMatchMode = CanvasScaler.ScreenMatchMode.MatchWidthOrHeight;
-            scaler.matchWidthOrHeight = 0.5f;
+            scaler.screenMatchMode = CanvasScaler.ScreenMatchMode.Expand; // never smaller than 1080x1920: tall phones get extra height, tablets extra width
             var root = canvasGo.transform;
             string icons = Art + "/Icons/";
 
@@ -1011,6 +1010,16 @@ namespace WorldEnder.EditorTools
             UnityEventTools.AddVoidPersistentListener(armyBtn.onClick, panels.HideAll);
             Object.DestroyImmediate(shop.gameObject); detail.gameObject.SetActive(false); // no list: tap each unit (Nathan, like Space Clicker)
 
+
+            // ---- Keep the HUD inside the phone's safe area (notch / punch-hole camera / rounded corners)
+            var safe = Stretch("SafeArea", root);
+            safe.gameObject.AddComponent<SafeArea>();
+            safe.SetSiblingIndex(tap.GetSiblingIndex() + 3); // above taps/flares/popups, below the rest
+            foreach (var n in new[] { "SunBox", "LightRow", "IncomeText", "Resources", "TabBar", "TroopPanel" })
+            {
+                var c = root.Find(n);
+                if (c != null) c.SetParent(safe, false);
+            }
 
             // ---- Kill flash (on top, never blocks taps)
             var flashRt = Stretch("KillFlash", root);
