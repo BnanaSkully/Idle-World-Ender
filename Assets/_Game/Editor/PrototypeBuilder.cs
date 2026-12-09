@@ -595,6 +595,7 @@ namespace WorldEnder.EditorTools
             for (int i = 0; i < Defs.Length && i < RowY.Length * 2; i++)
             {
                 // No art for this troop yet: no island either. Nothing shows until it has a model.
+                if (Use2D && i == 0) continue; // The Pack lives on Sköll's island, built below.
                 if (Use2D ? !sprites.ContainsKey(i) : !models.ContainsKey(i)) continue;
                 bool left = i % 2 == 0;
                 var feet = new Vector3(left ? -ColumnX : ColumnX, RowY[i / 2], -(i / 2) * 1.5f); // lower rows stand in front
@@ -650,29 +651,56 @@ namespace WorldEnder.EditorTools
                 result.Add(new KeyValuePair<int, List<GameObject>>(i, new List<GameObject> { slot.gameObject }));
             }
 
-            // Sköll, always there, in the middle under the sun.
-            // CameraZoom keeps the Sköll holder standing on the top edge of the shop panel.
-            var skollHolder = new GameObject("Skoll").transform; skollHolder.SetParent(armyRoot, false);
             if (Use2D)
             {
-                var body = new GameObject("Body").transform; body.SetParent(skollHolder, false);
-                var sr = SpriteObj("char_skoll", body, Art + "/UI2/char_skoll.png", Vector3.zero, 30);
-                if (sr.sprite != null)
+                // Sköll's island: top-left, always there. The Pack (troop 0) gathers around him as you buy it:
+                // one wolf behind him, then one in front.
+                var feet = new Vector3(-ColumnX, RowY[0], 0);
+                var isle = new GameObject("Skoll Island").transform; isle.SetParent(armyRoot, false);
+                var plat = SpriteObj("Platform", isle, Art + "/UI2/platform.png", Vector3.zero, 9);
+                if (plat.sprite != null)
                 {
-                    float k = 2.3f / sr.sprite.bounds.size.y;
-                    sr.transform.localScale = Vector3.one * k;
-                    sr.transform.localPosition = new Vector3(0, -sr.sprite.bounds.min.y * k, 0);
+                    float sc = PlatformW * 1.25f / plat.sprite.bounds.size.x, scY = sc * PlatformSquash;
+                    plat.transform.localScale = new Vector3(sc, scY, 1f);
+                    plat.transform.localPosition = new Vector3(feet.x, feet.y - (plat.sprite.bounds.max.y - PlatformTopInset * plat.sprite.bounds.size.y) * scY, feet.z + 2f);
                 }
-                body.gameObject.AddComponent<IdleBob>();
+                // Sköll leads (front, facing the sun); the wolves trail behind him so his face stays clear.
+                var wolfBehind = Body2D(isle, "char_wolf", 0.85f, feet + new Vector3(-0.95f, 0.14f, 0.5f), 10, false);
+                Body2D(isle, "char_skoll", 1.9f, feet + new Vector3(0.25f, 0, 0), 12, false);
+                var wolfFront = Body2D(isle, "char_wolf", 0.9f, feet + new Vector3(-0.55f, -0.16f, -0.5f), 14, false);
+                wolfBehind.SetActive(false); wolfFront.SetActive(false);
+                result.Add(new KeyValuePair<int, List<GameObject>>(0, new List<GameObject> { wolfBehind, wolfFront }));
+                var box = isle.gameObject.AddComponent<BoxCollider>();
+                box.center = feet + Vector3.up * 0.7f; box.size = new Vector3(PlatformW * 1.3f, 2.2f, 1f);
+                var unit = isle.gameObject.AddComponent<TroopUnit>();
+                unit.troopIndex = 0; unit.focusPoint = feet + Vector3.up * 0.8f;
             }
             else
             {
+                var skollHolder = new GameObject("Skoll").transform; skollHolder.SetParent(armyRoot, false);
                 var skoll = SpawnToon("SkollToon", "skoll_toon_idle", skollHolder, 2.6f, Vector3.zero);
                 if (skoll != null) skoll.transform.localRotation = Quaternion.Euler(0, 150f, 0);
+                var cz = Object.FindAnyObjectByType<CameraZoom>();
+                if (cz != null) Set(cz, "bottomAnchor", skollHolder);
             }
-            var cz = Object.FindAnyObjectByType<CameraZoom>();
-            if (cz != null) Set(cz, "bottomAnchor", skollHolder);
             return result;
+        }
+
+        /// <summary>A drawn character standing with its feet at feetPos, breathing gently.</summary>
+        static GameObject Body2D(Transform parent, string file, float height, Vector3 feetPos, int order, bool flip)
+        {
+            var holder = new GameObject(file).transform; holder.SetParent(parent, false);
+            holder.localPosition = feetPos;
+            var sr = SpriteObj("Sprite", holder, Art + "/UI2/" + file + ".png", Vector3.zero, order);
+            if (sr.sprite != null)
+            {
+                float k = height / sr.sprite.bounds.size.y;
+                sr.transform.localScale = Vector3.one * k;
+                sr.transform.localPosition = new Vector3(0, -sr.sprite.bounds.min.y * k, 0);
+                sr.flipX = flip;
+            }
+            holder.gameObject.AddComponent<IdleBob>();
+            return holder.gameObject;
         }
 
         const float PlatformW = 2.1f;
