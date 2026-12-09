@@ -846,17 +846,16 @@ namespace WorldEnder.EditorTools
             var elemT = Chip(root, "ElementPts", new Vector2(1, 1), new Vector2(-20, -116), icons + "tab_shop.png", new Color(0.55f, 0.85f, 1f));
 
             // ---- Sun name + slim health bar across the bottom of the sun
-            // Boss-style: name + bar hang just under the sun and follow it.
-            var sunBlock = UIRect("SunHealth", root, new Vector2(0, 0), new Vector2(0, 0), new Vector2(0.5f, 1), Vector2.zero, new Vector2(440, 100));
-            var follow = sunBlock.gameObject.AddComponent<SunHealthFollow>();
-            Set(follow, "sun", sun);
-            var sunT = Outline(Txt(UIRect("SunText", sunBlock, new Vector2(0, 1), new Vector2(1, 1), new Vector2(0.5f, 1), Vector2.zero, new Vector2(0, 50)), "Sun 1", 40, TextAlignmentOptions.Top, Color.white, true), 0.3f);
-            var bar = UIRect("Bar", sunBlock, new Vector2(0, 1), new Vector2(1, 1), new Vector2(0.5f, 1), new Vector2(0, -52), new Vector2(0, 44));
-            var frameImg = SpriteImg(bar, barFrameSprite, Color.white); frameImg.pixelsPerUnitMultiplier = 1.5f;
-            var fillRt = Stretch("Fill", bar, 7, 7, 7, 7);
-            var fill = SpriteImg(fillRt, barFillSprite, Color.white);
-            fill.type = Image.Type.Filled; fill.fillMethod = Image.FillMethod.Horizontal; fill.fillOrigin = 0; fill.fillAmount = 1;
-            var healthT = Outline(TxtChild("HealthText", bar, "0", 24, TextAlignmentOptions.Center, Color.white, true), 0.3f);
+            // ---- Small sun box on the left under the Light bar (like Space Clicker's "Singularity" panel):
+            // which sun, and a slim health bar. The shrinking sun shows the rest.
+            var sunBox = UIRect("SunBox", root, new Vector2(0, 1), new Vector2(0, 1), new Vector2(0, 1), new Vector2(20, -152), new Vector2(300, 96));
+            var sbBg = SpriteImg(sunBox, badgeSprite, Color.white); sbBg.pixelsPerUnitMultiplier = 1.2f;
+            var sunT = Outline(Txt(UIRect("SunText", sunBox, new Vector2(0, 1), new Vector2(1, 1), new Vector2(0, 1), new Vector2(22, -10), new Vector2(-44, 40)), "RAGNARÖK", 30, TextAlignmentOptions.TopLeft, Gold, true), 0.25f);
+            sunT.characterSpacing = 4;
+            var sbar = UIRect("Bar", sunBox, new Vector2(0, 0), new Vector2(1, 0), new Vector2(0.5f, 0), new Vector2(0, 16), new Vector2(-40, 26));
+            var sbFrame = SpriteImg(sbar, barFrameSprite, Color.white); sbFrame.pixelsPerUnitMultiplier = 2.4f;
+            var sbFill = SpriteImg(Stretch("Fill", sbar, 4, 4, 4, 4), barFillSprite, Color.white);
+            sbFill.type = Image.Type.Filled; sbFill.fillMethod = Image.FillMethod.Horizontal; sbFill.fillOrigin = 0; sbFill.fillAmount = 1;
 
             // ---- Bottom tab bar
             var tabs = UIRect("TabBar", root, new Vector2(0, 0), new Vector2(1, 0), new Vector2(0.5f, 0), Vector2.zero, new Vector2(0, TabBarH));
@@ -917,8 +916,8 @@ namespace WorldEnder.EditorTools
             // ---- HUD + popups
             var hud = canvasGo.AddComponent<HUD>();
             // No popups or toasts: Nathan wants the screen clean. HUD skips them when unset.
+            Set(hud, "healthFill", sbFill); // label stays "RAGNARÖK" (Nathan), bar = this sun's health
             Set(hud, "lightText", lightT); Set(hud, "incomeText", incomeT); Set(hud, "embersText", embersT); Set(hud, "elementPointsText", elemT);
-            Set(hud, "sunText", sunT); Set(hud, "healthFill", fill); Set(hud, "healthText", healthT);
 
             var fb = canvasGo.AddComponent<TapFeedback>();
             Set(fb, "popupPrefab", tapPopup); Set(fb, "popupParent", popups); Set(fb, "sun", sun); Set(fb, "killFlash", flash);
