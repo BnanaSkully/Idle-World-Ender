@@ -24,6 +24,7 @@ namespace WorldEnder
         public int[] troopStrength = new int[0]; // +25% damage per level
         public int[] troopFury = new int[0];     // x2 damage per level
         public int[] troopSunbite = new int[0];  // taps deal +0.5% of this troop's damage per level
+        public int[] troopRevealed = new int[0]; // how many of the 5 upgrade rows the player has seen (they stay once shown)
 
         // Rewards from kills
         public int embers;                  // spendable Embers (talent web)
@@ -43,7 +44,7 @@ namespace WorldEnder
         public static SaveData NewGame(int troopTypeCount)
         {
             return new SaveData { troopCounts = new int[troopTypeCount], troopStars = new int[troopTypeCount],
-                troopStrength = new int[troopTypeCount], troopFury = new int[troopTypeCount], troopSunbite = new int[troopTypeCount] };
+                troopStrength = new int[troopTypeCount], troopFury = new int[troopTypeCount], troopSunbite = new int[troopTypeCount], troopRevealed = new int[troopTypeCount] };
         }
     }
 }

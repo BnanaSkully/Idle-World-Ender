@@ -112,6 +112,7 @@ namespace WorldEnder
             if (Data.troopStrength == null || Data.troopStrength.Length != troops.Length) Array.Resize(ref Data.troopStrength, troops.Length);
             if (Data.troopFury == null || Data.troopFury.Length != troops.Length) Array.Resize(ref Data.troopFury, troops.Length);
             if (Data.troopSunbite == null || Data.troopSunbite.Length != troops.Length) Array.Resize(ref Data.troopSunbite, troops.Length);
+            if (Data.troopRevealed == null || Data.troopRevealed.Length != troops.Length) Array.Resize(ref Data.troopRevealed, troops.Length);
             ApplyOfflineEarnings();
         }
 
@@ -305,6 +306,25 @@ namespace WorldEnder
             Levels(u)[troopIndex]++;
             Changed?.Invoke();
             return true;
+        }
+
+        // Upgrade rows in a troop's panel: 0 Recruit, 1 Strength, 2 Fury, 3 Sunbite, 4 Awaken.
+        // A row shows once the row above has been bought at least once AND you have half its price (Nathan). Shown rows stay.
+        public const int UpgradeRowCount = 5;
+        [SerializeField, Range(0f, 1f)] float revealAtShareOfPrice = 0.5f;
+
+        public double RowCost(int troopIndex, int row) =>
+            row == 0 ? Cost(troopIndex) : row == 4 ? AwakenCost(troopIndex) : UpgradeCost(troopIndex, (Upgrade)(row - 1));
+
+        bool RowBought(int troopIndex, int row) =>
+            row == 0 ? Count(troopIndex) > 0 || Stars(troopIndex) > 0 : row == 4 ? Stars(troopIndex) > 0 : UpgradeLevel(troopIndex, (Upgrade)(row - 1)) > 0;
+
+        public int RowsRevealed(int troopIndex)
+        {
+            int n = Math.Max(1, Data.troopRevealed[troopIndex]);
+            while (n < UpgradeRowCount && RowBought(troopIndex, n - 1) && Data.light >= revealAtShareOfPrice * RowCost(troopIndex, n)) n++;
+            Data.troopRevealed[troopIndex] = n;
+            return n;
         }
 
         /// <summary>Embers x elements x Forge Elves. Applies to every troop.</summary>
