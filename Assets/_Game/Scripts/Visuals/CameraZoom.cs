@@ -11,7 +11,7 @@ namespace WorldEnder
     public class CameraZoom : MonoBehaviour
     {
         [SerializeField] float minSize = 7.9f;
-        [SerializeField] float maxSize = 9.6f;
+        [SerializeField] float maxSize = 12.6f;
         [Tooltip("World height that stays pinned to the top of the play area.")]
         [SerializeField] float topY = 7.07f;
         [Tooltip("How far up the screen that point sits, as a fraction of the camera's size.")]

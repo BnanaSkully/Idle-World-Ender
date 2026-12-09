@@ -609,7 +609,7 @@ namespace WorldEnder.EditorTools
             var sc = sun.AddComponent<SunController>();
             Set(sc, "ballA", ballA); Set(sc, "ballB", ballB); Set(sc, "balls", balls);
             Set(sc, "coronas", new Object[0]);
-            Set(sc, "startScale", 0.4f); Set(sc, "maxScale", 0.17f); Set(sc, "glowExtraScale", -0.6f);
+            Set(sc, "startScale", 0.5f); Set(sc, "maxScale", 0.2f); Set(sc, "glowExtraScale", -0.6f);
             Set(sc, "sunGlow", glow);
             return sc;
         }
@@ -622,10 +622,10 @@ namespace WorldEnder.EditorTools
         const float ToonYaw = 115f;
 
         const bool Use2D = true;
-        const float SunY = 3.8f;
+        const float SunY = 3.7f; // the sun owns the top of the screen; troops stand in rows below it (Nathan)
         const float ColumnX = 3.3f; // wider so the full-size sun sits between the columns (Nathan)
         // Feet heights of the five rows, top to bottom.
-        static readonly float[] RowY = { 4.6f, 1.5f, -1.0f, -3.5f, -6.0f };
+        static readonly float[] RowY = { -0.8f, -3.4f, -6.0f, -8.6f, -11.2f };
 
         static List<KeyValuePair<int, List<GameObject>>> BuildArmy(Transform world)
         {
