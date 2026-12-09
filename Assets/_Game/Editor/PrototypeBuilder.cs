@@ -47,15 +47,20 @@ namespace WorldEnder.EditorTools
                 if (path.Contains("/Models/"))
                 {
                     // Model textures (cartoon 3D troops): plain textures, not sprites.
-                    if (ti.textureType != TextureImporterType.Default || ti.maxTextureSize != 2048)
-                    { ti.textureType = TextureImporterType.Default; ti.maxTextureSize = 2048; ti.mipmapEnabled = true; ti.SaveAndReimport(); }
+                    if (ti.textureType != TextureImporterType.Default || ti.maxTextureSize != 2048 || ti.textureCompression != TextureImporterCompression.CompressedHQ || ti.anisoLevel < 4)
+                    { ti.textureType = TextureImporterType.Default; ti.maxTextureSize = 2048; ti.mipmapEnabled = true; ti.filterMode = FilterMode.Trilinear; ti.anisoLevel = 4; ti.textureCompression = TextureImporterCompression.CompressedHQ; ti.SaveAndReimport(); }
                     continue;
                 }
-                bool changed = ti.textureType != TextureImporterType.Sprite || ti.spriteImportMode != SpriteImportMode.Single || ti.mipmapEnabled;
+                // Quality: art is drawn much bigger than it shows on screen, so keep it uncompressed and
+                // mip-mapped (trilinear) so it scales down clean instead of shimmering or going blotchy.
+                bool changed = ti.textureType != TextureImporterType.Sprite || ti.spriteImportMode != SpriteImportMode.Single || !ti.mipmapEnabled
+                               || ti.textureCompression != TextureImporterCompression.Uncompressed || ti.filterMode != FilterMode.Trilinear;
                 ti.textureType = TextureImporterType.Sprite;
                 ti.spriteImportMode = SpriteImportMode.Single;
                 ti.spritePixelsPerUnit = 100;
-                ti.mipmapEnabled = false;
+                ti.mipmapEnabled = true;
+                ti.filterMode = FilterMode.Trilinear;
+                ti.textureCompression = TextureImporterCompression.Uncompressed;
                 ti.alphaIsTransparency = true;
                 var fname = System.IO.Path.GetFileName(path);
                 if (fname.StartsWith("ui_") && fname != "ui_tabbar.png") { ti.spriteBorder = new Vector4(30, 30, 30, 30); changed = true; }
@@ -450,9 +455,15 @@ namespace WorldEnder.EditorTools
 
             // World: one painted backdrop (sky, mountains, ridge), the sun in front of it, the army on the ridge.
             var world = new GameObject("World").transform;
-            var bg = SpriteObj("Backdrop", world, Art + "/UI2/bg_cartoon.png", new Vector3(0, BackdropY, 60), -100);
-            float bgW = bg.sprite != null ? bg.sprite.bounds.size.x : 9.41f;
-            bg.transform.localScale = Vector3.one * (11.0f / bgW);
+            // Tall painted backdrop: fills the whole screen (no shop panel covers the bottom any more).
+            // Its bottom edge sits at the bottom of the fully zoomed-out view.
+            var bg = SpriteObj("Backdrop", world, Art + "/UI2/bg_tall.png", Vector3.zero, -100);
+            if (bg.sprite != null)
+            {
+                float sc = 11.2f / bg.sprite.bounds.size.x;
+                bg.transform.localScale = Vector3.one * sc;
+                bg.transform.localPosition = new Vector3(0, -9.7f - bg.sprite.bounds.min.y * sc, 60);
+            }
 
             var sunCtl = BuildSun(world);
 
@@ -543,7 +554,7 @@ namespace WorldEnder.EditorTools
             var sc = sun.AddComponent<SunController>();
             Set(sc, "ballA", ballA); Set(sc, "ballB", ballB); Set(sc, "balls", balls);
             Set(sc, "coronas", new Object[0]);
-            Set(sc, "startScale", 0.34f); Set(sc, "maxScale", 0.12f); Set(sc, "glowExtraScale", -0.6f);
+            Set(sc, "startScale", 0.42f); Set(sc, "maxScale", 0.15f); Set(sc, "glowExtraScale", -0.6f);
             Set(sc, "sunGlow", glow);
             return sc;
         }
@@ -555,10 +566,10 @@ namespace WorldEnder.EditorTools
         const float BackdropY = 0.43f;
         const float ToonYaw = 115f;
 
-        const float SunY = 5.3f;
-        const float ColumnX = 3.2f;
+        const float SunY = 4.4f;
+        const float ColumnX = 3.25f;
         // Feet heights of the five rows, top to bottom.
-        static readonly float[] RowY = { 5.8f, 4.7f, 3.6f, 2.5f, 1.4f };
+        static readonly float[] RowY = { 4.0f, 1.7f, -0.6f, -2.9f, -5.2f };
 
         static List<KeyValuePair<int, List<GameObject>>> BuildArmy(Transform world)
         {
@@ -569,9 +580,9 @@ namespace WorldEnder.EditorTools
             // Left column faces right, right column faces left, both towards the sun.
             var models = new Dictionary<int, (string folder, string clip, float height)>
             {
-                { 0, ("WolfToon", "wolf_toon_idle", 1.1f) },
-                { 1, ("TrollToon", "troll_toon_idle", 1.25f) },
-                { 2, ("GiantToon", "giant_toon_idle", 1.3f) },
+                { 0, ("WolfToon", "wolf_toon_idle", 1.5f) },
+                { 1, ("TrollToon", "troll_toon_idle", 1.7f) },
+                { 2, ("GiantToon", "giant_toon_idle", 1.8f) },
             };
             for (int i = 0; i < Defs.Length && i < RowY.Length * 2; i++)
             {
@@ -593,7 +604,19 @@ namespace WorldEnder.EditorTools
                 if (models.TryGetValue(i, out var m))
                 {
                     var go = SpawnToon(m.folder, m.clip, slot, m.height, feet);
-                    if (go != null) go.transform.localRotation = Quaternion.Euler(0, left ? ToonYaw : -ToonYaw, 0);
+                    // Right column: mirror the same pose so it faces left (rotating showed the model's back).
+                    if (go != null && !left) { var ls = go.transform.localScale; ls.x = -ls.x; go.transform.localScale = ls; }
+                    if (go != null)
+                    {
+                        // Tap target: a box around the troop and its island.
+                        var rs = go.GetComponentsInChildren<Renderer>(true);
+                        var bb = new Bounds(feet + Vector3.up * m.height * 0.5f, new Vector3(1.6f, m.height + 0.6f, 1.5f));
+                        foreach (var r in rs) bb.Encapsulate(r.bounds);
+                        var box = slot.gameObject.AddComponent<BoxCollider>();
+                        box.center = bb.center - slot.position; box.size = bb.size + new Vector3(0.3f, 0.3f, 0f);
+                        var unit = slot.gameObject.AddComponent<TroopUnit>();
+                        unit.troopIndex = i; unit.focusPoint = feet + Vector3.up * (m.height * 0.5f);
+                    }
                 }
                 slot.gameObject.SetActive(false);
                 result.Add(new KeyValuePair<int, List<GameObject>>(i, new List<GameObject> { slot.gameObject }));
@@ -602,15 +625,15 @@ namespace WorldEnder.EditorTools
             // Sköll, always there, in the middle under the sun.
             // CameraZoom keeps the Sköll holder standing on the top edge of the shop panel.
             var skollHolder = new GameObject("Skoll").transform; skollHolder.SetParent(armyRoot, false);
-            var skoll = SpawnToon("SkollToon", "skoll_toon_idle", skollHolder, 1.8f, Vector3.zero);
+            var skoll = SpawnToon("SkollToon", "skoll_toon_idle", skollHolder, 2.6f, Vector3.zero);
             if (skoll != null) skoll.transform.localRotation = Quaternion.Euler(0, 150f, 0);
             var cz = Object.FindAnyObjectByType<CameraZoom>();
             if (cz != null) Set(cz, "bottomAnchor", skollHolder);
             return result;
         }
 
-        const float PlatformW = 1.6f;
-        const float PlatformSquash = 0.65f;
+        const float PlatformW = 2.1f;
+        const float PlatformSquash = 0.75f;
         // Fraction of the platform image, from the top, where the grass surface is.
         const float PlatformTopInset = 0.2f;
 
@@ -630,10 +653,17 @@ namespace WorldEnder.EditorTools
             {
                 var texGuid = AssetDatabase.FindAssets("t:Texture2D", new[] { dir.TrimEnd('/') }).FirstOrDefault();
                 var tex = texGuid != null ? AssetDatabase.LoadAssetAtPath<Texture2D>(AssetDatabase.GUIDToAssetPath(texGuid)) : null;
-                mat = new Material(Shader.Find("Universal Render Pipeline/Unlit"));
+                mat = new Material(Shader.Find("WorldEnder/ToonOutline"));
                 if (tex != null) { mat.SetTexture("_BaseMap", tex); mat.mainTexture = tex; }
                 AssetDatabase.CreateAsset(mat, matPath);
             }
+            var toon = Shader.Find("WorldEnder/ToonOutline");
+            if (toon != null && mat.shader != toon)
+            {
+                var t = mat.GetTexture("_BaseMap");
+                mat.shader = toon; mat.SetTexture("_BaseMap", t);
+            }
+            if (mat.HasProperty("_OutlineWidth")) { mat.SetFloat("_OutlineWidth", 0.03f); mat.SetColor("_OutlineColor", new Color32(38, 20, 8, 255)); EditorUtility.SetDirty(mat); }
             foreach (var r in go.GetComponentsInChildren<Renderer>(true))
             {
                 var mats = new Material[r.sharedMaterials.Length];
@@ -698,7 +728,7 @@ namespace WorldEnder.EditorTools
 
         // ------------------------------------------------------------------ UI
 
-        const float TabBarH = 176, ShopH = 880;
+        const float TabBarH = 176, ShopH = 880, DetailH = 400;
 
         static void BuildUI(TroopRow rowPrefab, Flare gold, Flare wrath, TMP_Text tapPopup, Transform sun)
         {
@@ -757,7 +787,7 @@ namespace WorldEnder.EditorTools
             var hl = tabs.gameObject.AddComponent<HorizontalLayoutGroup>();
             hl.childControlWidth = true; hl.childControlHeight = true; hl.childForceExpandWidth = true; hl.childForceExpandHeight = true;
             hl.padding = new RectOffset(12, 12, 12, 14); hl.spacing = 10;
-            Tab(tabs, "ARMY", icons + "tab_troops.png", true);
+            var armyTab = Tab(tabs, "ARMY", icons + "tab_troops.png", true);
             Tab(tabs, "TALENTS", icons + "tab_talents.png", false);
             Tab(tabs, "ELEMENTS", icons + "tab_elements.png", false);
             Tab(tabs, "SKÖLL", icons + "tab_skoll.png", false);
@@ -782,6 +812,24 @@ namespace WorldEnder.EditorTools
             scroll.viewport = viewport; scroll.content = content;
             var shopComp = content.gameObject.AddComponent<TroopShop>();
             Set(shopComp, "rowPrefab", rowPrefab);
+
+            // ---- Upgrade panel for one troop: opens when you tap that troop, hides when you tap away
+            var detail = UIRect("TroopPanel", root, new Vector2(0, 0), new Vector2(1, 0), new Vector2(0.5f, 0), new Vector2(0, TabBarH - 14), new Vector2(0, DetailH));
+            SpriteImg(detail, bigPanelSprite, Color.white, true, true);
+            var dRowGo = (GameObject)PrefabUtility.InstantiatePrefab(rowPrefab.gameObject, detail);
+            var dRowRt = (RectTransform)dRowGo.transform;
+            dRowRt.anchorMin = new Vector2(0, 1); dRowRt.anchorMax = new Vector2(1, 1); dRowRt.pivot = new Vector2(0.5f, 1);
+            dRowRt.offsetMin = new Vector2(34, -60 - RowH); dRowRt.offsetMax = new Vector2(-34, -60);
+            var flavour = Outline(Txt(UIRect("Flavour", detail, new Vector2(0, 0), new Vector2(1, 0), new Vector2(0.5f, 0), new Vector2(0, 50), new Vector2(-120, 110)), "", 30, TextAlignmentOptions.Center, new Color(1f, 0.9f, 0.75f), false), 0.15f);
+            flavour.textWrappingMode = TextWrappingModes.Normal; flavour.fontStyle = FontStyles.Italic;
+
+            var panels = canvasGo.AddComponent<ArmyPanels>();
+            Set(panels, "shopPanel", shop.gameObject); Set(panels, "detailPanel", detail.gameObject);
+            Set(panels, "detailRow", dRowGo.GetComponent<TroopRow>()); Set(panels, "detailFlavour", flavour);
+            Set(panels, "zoom", Object.FindAnyObjectByType<CameraZoom>());
+            var armyBtn = armyTab.gameObject.AddComponent<Button>(); armyBtn.transition = Selectable.Transition.None;
+            UnityEventTools.AddVoidPersistentListener(armyBtn.onClick, panels.ToggleShop);
+            shop.gameObject.SetActive(false); detail.gameObject.SetActive(false);
 
 
             // ---- Kill flash (on top, never blocks taps)
@@ -810,7 +858,7 @@ namespace WorldEnder.EditorTools
             return t;
         }
 
-        static void Tab(Transform bar, string label, string iconPath, bool active)
+        static RectTransform Tab(Transform bar, string label, string iconPath, bool active)
         {
             var t = UIRect(label, bar, Vector2.zero, Vector2.one, new Vector2(0.5f, 0.5f), Vector2.zero, Vector2.zero);
             var bg = SpriteImg(t, active ? tabOnSprite : tabOffSprite, Color.white, true, true);
@@ -825,6 +873,7 @@ namespace WorldEnder.EditorTools
             {
                 var soon = Outline(Txt(UIRect("Soon", t, new Vector2(1, 1), new Vector2(1, 1), new Vector2(1, 1), new Vector2(-6, -4), new Vector2(80, 24)), "SOON", 16, TextAlignmentOptions.Right, new Color(1f, 0.6f, 0.3f), true), 0.2f);
             }
+            return t;
         }
 
         static GameObject Popup(Transform root, string name, HUD hud, string title, out TextMeshProUGUI text)

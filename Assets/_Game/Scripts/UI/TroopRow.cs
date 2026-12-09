@@ -34,8 +34,9 @@ namespace WorldEnder
             var troop = GameManager.Instance.Troops[troopIndex];
             if (icon != null) { icon.sprite = troop.icon; icon.enabled = troop.icon != null; }
             if (nameText != null) nameText.text = troop.displayName;
-            if (buyButton != null) buyButton.onClick.AddListener(() => GameManager.Instance.Buy(index));
-            if (awakenButton != null) awakenButton.onClick.AddListener(() => GameManager.Instance.Awaken(index));
+            // Setup can run again on the same row (the upgrade panel reuses one row for any troop).
+            if (buyButton != null) { buyButton.onClick.RemoveAllListeners(); buyButton.onClick.AddListener(() => GameManager.Instance.Buy(index)); }
+            if (awakenButton != null) { awakenButton.onClick.RemoveAllListeners(); awakenButton.onClick.AddListener(() => GameManager.Instance.Awaken(index)); }
         }
 
         void Update()
