@@ -54,6 +54,8 @@ namespace WorldEnder
         [SerializeField] int maxStars = 5;
         [Tooltip("Each star multiplies that troop's damage by this.")]
         [SerializeField] double starDamageMultiplier = 10;
+        [Tooltip("Awakening costs this many times the price the next unit would have (Nathan: awaken costs Light).")]
+        [SerializeField] double awakenCostMultiplier = 5;
         [Tooltip("Each star multiplies that troop's prices by this.")]
         [SerializeField] double starCostMultiplier = 1000;
 
@@ -247,12 +249,21 @@ namespace WorldEnder
             return true;
         }
 
-        public bool CanAwaken(int troopIndex) => IsMaxed(troopIndex) && Stars(troopIndex) < maxStars;
+        public double AwakenCost(int troopIndex)
+        {
+            TroopData t = troops[troopIndex];
+            return t.baseCost * Math.Pow(t.costGrowth, awakenAtCount) * Math.Pow(starCostMultiplier, Stars(troopIndex)) * awakenCostMultiplier;
+        }
+
+        public bool AwakenMaxed(int troopIndex) => Stars(troopIndex) >= maxStars;
+
+        public bool CanAwaken(int troopIndex) => IsMaxed(troopIndex) && !AwakenMaxed(troopIndex) && Data.light >= AwakenCost(troopIndex);
 
         /// <summary>Count goes back to 0, the troop gains a star: x10 damage, x1000 prices.</summary>
         public bool Awaken(int troopIndex)
         {
             if (!CanAwaken(troopIndex)) return false;
+            Data.light -= AwakenCost(troopIndex);
             Data.troopCounts[troopIndex] = 0;
             Data.troopStars[troopIndex]++;
             SaveSystem.Save(Data);

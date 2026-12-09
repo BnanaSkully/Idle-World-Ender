@@ -62,10 +62,10 @@ namespace WorldEnder
                     break;
                 case Kind.Awaken:
                     nameText.text = "Awaken";
-                    info = "At 250: x10 damage, count resets";
+                    info = "Needs 250. x10 damage, count resets";
                     level = "Stars " + gm.Stars(troop) + "/5";
                     can = gm.CanAwaken(troop);
-                    cost = "AWAKEN"; showCost = false;
+                    if (gm.AwakenMaxed(troop)) { cost = "MAX"; showCost = false; } else cost = BigNumberFormatter.Format(gm.AwakenCost(troop));
                     break;
                 default:
                     var u = ToUpgrade(kind);
