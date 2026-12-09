@@ -438,6 +438,7 @@ namespace WorldEnder.EditorTools
             var cam = camGo.GetComponent<Camera>();
             cam.orthographic = true; cam.orthographicSize = 9.6f;
             cam.transform.position = new Vector3(0, 0, -20);
+            camGo.AddComponent<CameraZoom>();
             cam.clearFlags = CameraClearFlags.SolidColor; cam.backgroundColor = new Color(0.04f, 0.03f, 0.09f);
             cam.nearClipPlane = 0.1f; cam.farClipPlane = 100f; cam.allowHDR = true;
             var camData = camGo.AddComponent<UniversalAdditionalCameraData>();
@@ -532,17 +533,17 @@ namespace WorldEnder.EditorTools
         {
             var sun = new GameObject("Sun");
             sun.transform.SetParent(world, false);
-            sun.transform.localPosition = new Vector3(0, 5.0f, 45);
+            sun.transform.localPosition = new Vector3(0, SunY, 45);
             var glowHolder = new GameObject("GlowHolder").transform; glowHolder.SetParent(sun.transform, false); glowHolder.localScale = Vector3.one * 16f;
             var glow = SpriteObj("Glow", glowHolder, Art + "/Generated/glow_dot.png", Vector3.zero, -85, glowMat);
-            var ballA = SpriteObj("Ball A", sun.transform, Art + "/UI2/sun_cartoon.png", Vector3.zero, -82);
-            var ballB = SpriteObj("Ball B", sun.transform, Art + "/UI2/sun_cartoon.png", Vector3.zero, -81);
-            var cartoon = (Object)LoadSprite(Art + "/UI2/sun_cartoon.png");
+            var ballA = SpriteObj("Ball A", sun.transform, Art + "/UI2/sun_plain.png", Vector3.zero, -82);
+            var ballB = SpriteObj("Ball B", sun.transform, Art + "/UI2/sun_plain.png", Vector3.zero, -81);
+            var cartoon = (Object)LoadSprite(Art + "/UI2/sun_plain.png");
             var balls = new[] { cartoon, cartoon };
             var sc = sun.AddComponent<SunController>();
             Set(sc, "ballA", ballA); Set(sc, "ballB", ballB); Set(sc, "balls", balls);
             Set(sc, "coronas", new Object[0]);
-            Set(sc, "startScale", 0.36f); Set(sc, "maxScale", 0.6f);
+            Set(sc, "startScale", 0.34f); Set(sc, "maxScale", 0.12f); Set(sc, "glowExtraScale", -0.6f);
             Set(sc, "sunGlow", glow);
             return sc;
         }
@@ -554,36 +555,64 @@ namespace WorldEnder.EditorTools
         const float BackdropY = 0.43f;
         const float ToonYaw = 115f;
 
+        const float SunY = 5.3f;
+        const float ColumnX = 3.2f;
+        // Feet heights of the five rows, top to bottom.
+        static readonly float[] RowY = { 5.8f, 4.7f, 3.6f, 2.5f, 1.4f };
+
         static List<KeyValuePair<int, List<GameObject>>> BuildArmy(Transform world)
         {
             var result = new List<KeyValuePair<int, List<GameObject>>>();
             var armyRoot = new GameObject("Army").transform; armyRoot.SetParent(world, false);
 
-            // Rows: 0 = front (lowest, closest), higher rows stand a little higher and further back.
-            Vector3 Spot(float x, int row) => new Vector3(x, GroundY + row * 0.16f, row * 2f);
-
-            void Squad(int index, string folder, string clip, float height, (float x, int row)[] spots)
+            // One unit per troop: troop 0 left row 1, troop 1 right row 1, troop 2 left row 2, and so on.
+            // Left column faces right, right column faces left, both towards the sun.
+            var models = new Dictionary<int, (string folder, string clip, float height)>
             {
-                var members = new List<GameObject>();
-                var squadRoot = new GameObject(Defs[index].name).transform; squadRoot.SetParent(armyRoot, false);
-                foreach (var sp in spots)
+                { 0, ("WolfToon", "wolf_toon_idle", 1.1f) },
+                { 1, ("TrollToon", "troll_toon_idle", 1.25f) },
+                { 2, ("GiantToon", "giant_toon_idle", 1.3f) },
+            };
+            for (int i = 0; i < Defs.Length && i < RowY.Length * 2; i++)
+            {
+                // No art for this troop yet: no island either. Nothing shows until it has a model.
+                if (!models.ContainsKey(i)) continue;
+                bool left = i % 2 == 0;
+                var feet = new Vector3(left ? -ColumnX : ColumnX, RowY[i / 2], -(i / 2) * 1.5f); // lower rows stand in front
+                var slot = new GameObject(Defs[i].name).transform; slot.SetParent(armyRoot, false);
+                var plat = SpriteObj("Platform", slot, Art + "/UI2/platform.png", Vector3.zero, -50);
+                if (plat.sprite != null)
                 {
-                    var go = SpawnToon(folder, clip, squadRoot, height, Spot(sp.x, sp.row));
-                    if (go == null) break;
-                    go.SetActive(false);
-                    members.Add(go);
+                    float w = plat.sprite.bounds.size.x;
+                    float sc = PlatformW / w;
+                    float scY = sc * PlatformSquash; // flatter island so stacked rows don't collide
+                    plat.transform.localScale = new Vector3(sc, scY, 1f);
+                    // Put the grass surface at the feet.
+                    plat.transform.localPosition = new Vector3(feet.x, feet.y - (plat.sprite.bounds.max.y - PlatformTopInset * plat.sprite.bounds.size.y) * scY, feet.z + 2f);
                 }
-                if (members.Count > 0) result.Add(new KeyValuePair<int, List<GameObject>>(index, members));
+                if (models.TryGetValue(i, out var m))
+                {
+                    var go = SpawnToon(m.folder, m.clip, slot, m.height, feet);
+                    if (go != null) go.transform.localRotation = Quaternion.Euler(0, left ? ToonYaw : -ToonYaw, 0);
+                }
+                slot.gameObject.SetActive(false);
+                result.Add(new KeyValuePair<int, List<GameObject>>(i, new List<GameObject> { slot.gameObject }));
             }
 
-            // Sköll leads, always there.
-            SpawnToon("SkollToon", "skoll_toon_idle", armyRoot, 2.9f, Spot(-2.7f, 1));
-
-            Squad(0, "WolfToon", "wolf_toon_idle", 0.95f, new[] { (-0.9f, 0), (0.6f, 0), (2.1f, 0), (-4.4f, 0), (3.6f, 0), (-0.1f, 1), (4.8f, 0), (1.4f, 1) });
-            Squad(1, "TrollToon", "troll_toon_idle", 1.6f, new[] { (0.0f, 2), (1.8f, 2), (3.6f, 2), (-1.6f, 2) });
-            Squad(2, "GiantToon", "giant_toon_idle", 2.2f, new[] { (2.8f, 3), (0.9f, 3), (4.6f, 3) });
+            // Sköll, always there, in the middle under the sun.
+            // CameraZoom keeps the Sköll holder standing on the top edge of the shop panel.
+            var skollHolder = new GameObject("Skoll").transform; skollHolder.SetParent(armyRoot, false);
+            var skoll = SpawnToon("SkollToon", "skoll_toon_idle", skollHolder, 1.8f, Vector3.zero);
+            if (skoll != null) skoll.transform.localRotation = Quaternion.Euler(0, 150f, 0);
+            var cz = Object.FindAnyObjectByType<CameraZoom>();
+            if (cz != null) Set(cz, "bottomAnchor", skollHolder);
             return result;
         }
+
+        const float PlatformW = 1.6f;
+        const float PlatformSquash = 0.65f;
+        // Fraction of the platform image, from the top, where the grass surface is.
+        const float PlatformTopInset = 0.2f;
 
         static GameObject SpawnToon(string folder, string clipFile, Transform parent, float height, Vector3 pos)
         {
@@ -754,10 +783,6 @@ namespace WorldEnder.EditorTools
             var shopComp = content.gameObject.AddComponent<TroopShop>();
             Set(shopComp, "rowPrefab", rowPrefab);
 
-            // ---- Kill toast: banner just above the panel
-            var toast = UIRect("KillToast", root, new Vector2(0.5f, 0), new Vector2(0.5f, 0), new Vector2(0.5f, 0), new Vector2(0, TabBarH + ShopH + 6), new Vector2(640, 96));
-            SpriteImg(toast, chipSprite, Color.white);
-            var toastT = Outline(TxtChild("Text", toast, "Sun 1 devoured", 36, TextAlignmentOptions.Center, Gold, true));
 
             // ---- Kill flash (on top, never blocks taps)
             var flashRt = Stretch("KillFlash", root);
@@ -766,16 +791,9 @@ namespace WorldEnder.EditorTools
 
             // ---- HUD + popups
             var hud = canvasGo.AddComponent<HUD>();
-            var offline = Popup(root, "OfflinePopup", hud, "WHILE YOU SLEPT", out var offlineT);
-            var great = Popup(root, "GreatSunPopup", hud, "NEW HUNTERS", out var greatT);
-            var chapter = Popup(root, "ChapterPopup", hud, "CHAPTER COMPLETE", out var chapterT);
-            chapterT.text = "Sun 70 devoured.\nThe wolf rests... for now.";
+            // No popups or toasts: Nathan wants the screen clean. HUD skips them when unset.
             Set(hud, "lightText", lightT); Set(hud, "incomeText", incomeT); Set(hud, "embersText", embersT); Set(hud, "elementPointsText", elemT);
             Set(hud, "sunText", sunT); Set(hud, "healthFill", fill); Set(hud, "healthText", healthT);
-            Set(hud, "killToast", toast.gameObject); Set(hud, "killToastText", toastT);
-            Set(hud, "offlinePopup", offline); Set(hud, "offlineText", offlineT);
-            Set(hud, "greatSunPopup", great); Set(hud, "greatSunText", greatT); Set(hud, "chapterPopup", chapter);
-            offline.SetActive(false); great.SetActive(false); chapter.SetActive(false); toast.gameObject.SetActive(false);
 
             var fb = canvasGo.AddComponent<TapFeedback>();
             Set(fb, "popupPrefab", tapPopup); Set(fb, "popupParent", popups); Set(fb, "sun", sun); Set(fb, "killFlash", flash);

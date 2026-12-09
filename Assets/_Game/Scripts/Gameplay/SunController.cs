@@ -54,7 +54,8 @@ namespace WorldEnder
             float eased = p * p; // grows slowly at first, then rushes up as you close in
 
             float pulse = 1f + Mathf.Sin(Time.time * pulseSpeed) * pulseAmount;
-            transform.localScale = Vector3.one * Mathf.Lerp(startScale, maxScale, eased) * pulse;
+            // Starts big and shrinks as its health drops (maxScale is the size at the kill).
+            transform.localScale = Vector3.one * Mathf.Lerp(startScale, maxScale, p) * pulse;
 
             // Which two states we are between, and how far: progress 0..1 spread across the 4 paintings.
             int last = Mathf.Max(1, balls.Length - 1);
