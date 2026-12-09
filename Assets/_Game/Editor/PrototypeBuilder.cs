@@ -688,8 +688,22 @@ namespace WorldEnder.EditorTools
                     var plus = SpriteObj("Plus", slot, Art + "/UI2/ui2_plus.png", feet + Vector3.up * (sp2.height * 0.5f) + Vector3.back * 0.5f, 60);
                     if (plus.sprite != null) plus.transform.localScale = Vector3.one * (0.85f / plus.sprite.bounds.size.x);
                     plus.gameObject.SetActive(false);
+                    // Price tag under the bubble: sun coin + Light cost of the first one.
+                    var price = new GameObject("Price").transform; price.SetParent(slot, false);
+                    price.localPosition = feet + Vector3.up * (sp2.height * 0.5f - 0.75f) + Vector3.back * 0.5f;
+                    var coinSr = SpriteObj("Coin", price, Art + "/UI2/ui2_icon_sun.png", Vector3.zero, 61);
+                    if (coinSr.sprite != null) { coinSr.transform.localScale = Vector3.one * (0.42f / coinSr.sprite.bounds.size.x); coinSr.transform.localPosition = new Vector3(-0.55f, 0, 0); }
+                    var ptGo = new GameObject("Text", typeof(RectTransform)); ptGo.transform.SetParent(price, false);
+                    var pt = ptGo.AddComponent<TextMeshPro>();
+                    pt.text = "0"; pt.fontSize = 4.2f; pt.fontStyle = FontStyles.Bold; pt.alignment = TextAlignmentOptions.Left;
+                    pt.rectTransform.sizeDelta = new Vector2(2.4f, 0.6f); pt.rectTransform.pivot = new Vector2(0, 0.5f);
+                    pt.rectTransform.localPosition = new Vector3(-0.3f, 0, 0);
+                    pt.textWrappingMode = TextWrappingModes.NoWrap;
+                    pt.sortingOrder = 62;
+                    price.gameObject.SetActive(false);
                     var ghost = slot.gameObject.AddComponent<TroopGhost>();
                     Set(ghost, "bodies", new[] { sr }); Set(ghost, "platforms", new[] { plat }); Set(ghost, "plus", plus.gameObject);
+                    Set(ghost, "price", price.gameObject); Set(ghost, "priceText", pt); Set(ghost, "troopIndex", i);
                 }
                 else if (!Use2D && models.TryGetValue(i, out var m))
                 {
@@ -860,7 +874,7 @@ namespace WorldEnder.EditorTools
 
         // ------------------------------------------------------------------ UI
 
-        const float TabBarH = 200, ShopH = 820, DetailH = 290;
+        const float TabBarH = 200, ShopH = 820, DetailH = 700, UpRowH = 96, UpRowStep = 104;
 
         static void BuildUI(TroopRow rowPrefab, Flare gold, Flare wrath, TMP_Text tapPopup, Transform sun)
         {
@@ -951,19 +965,47 @@ namespace WorldEnder.EditorTools
             var shopComp = content.gameObject.AddComponent<TroopShop>();
             Set(shopComp, "rowPrefab", rowPrefab);
 
-            // ---- Upgrade panel for one troop: opens when you tap that troop, hides when you tap away
+            // ---- Troop panel: opens when you tap a troop, hides when you tap away. Header + five upgrades (Nathan, like Space Clicker).
             var detail = UIRect("TroopPanel", root, new Vector2(0, 0), new Vector2(1, 0), new Vector2(0.5f, 0), new Vector2(0, TabBarH + 12), new Vector2(-32, DetailH));
             SpriteImg(detail, cardSprite, Color.white, true, true);
-            var dRowGo = (GameObject)PrefabUtility.InstantiatePrefab(rowPrefab.gameObject, detail);
-            var dRowRt = (RectTransform)dRowGo.transform;
-            dRowRt.anchorMin = new Vector2(0, 1); dRowRt.anchorMax = new Vector2(1, 1); dRowRt.pivot = new Vector2(0.5f, 1);
-            dRowRt.offsetMin = new Vector2(20, -20 - RowH); dRowRt.offsetMax = new Vector2(-20, -20);
-            var flavour = Txt(UIRect("Flavour", detail, new Vector2(0, 0), new Vector2(1, 0), new Vector2(0.5f, 0), new Vector2(0, 24), new Vector2(-80, 90)), "", 30, TextAlignmentOptions.Center, BrownSoft, false);
-            flavour.textWrappingMode = TextWrappingModes.Normal; flavour.fontStyle = FontStyles.Italic;
+            var pRing = UIRect("Portrait", detail, new Vector2(0, 1), new Vector2(0, 1), new Vector2(0, 1), new Vector2(26, -22), new Vector2(120, 120));
+            SpriteImg(pRing, bubbleSprite, Color.white, false);
+            var pIcon = UIRect("Icon", pRing, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(104, 104));
+            var pIconImg = pIcon.gameObject.AddComponent<Image>(); pIconImg.preserveAspect = true; pIconImg.raycastTarget = false;
+            var pName = Txt(UIRect("Name", detail, new Vector2(0, 1), new Vector2(1, 1), new Vector2(0, 1), new Vector2(166, -30), new Vector2(-200, 54)), "Troop", 44, TextAlignmentOptions.TopLeft, Brown, true);
+            var pIncome = Txt(UIRect("Income", detail, new Vector2(0, 1), new Vector2(1, 1), new Vector2(0, 1), new Vector2(166, -88), new Vector2(-200, 44)), "0/s", 34, TextAlignmentOptions.TopLeft, LeafGreen, true);
+            var kinds = new[] { UpgradeRow.Kind.Recruit, UpgradeRow.Kind.Strength, UpgradeRow.Kind.Fury, UpgradeRow.Kind.Sunbite, UpgradeRow.Kind.Awaken };
+            var kIcons = new[] { Art + "/UI2/ui2_plus.png", icons + "tab_skoll.png", icons + "tab_elements.png", icons + "tab_ragnarok.png", icons + "tab_shop.png" };
+            var kTints = new[] { Color.white, new Color(0.85f, 0.25f, 0.2f), new Color(1f, 0.45f, 0.12f), new Color(0.95f, 0.66f, 0.05f), new Color(0.6f, 0.4f, 0.95f) };
+            var upRows = new UpgradeRow[kinds.Length];
+            for (int k = 0; k < kinds.Length; k++)
+            {
+                var ur = UIRect(kinds[k].ToString(), detail, new Vector2(0, 1), new Vector2(1, 1), new Vector2(0.5f, 1), new Vector2(0, -160 - k * UpRowStep), new Vector2(-44, UpRowH));
+                SpriteImg(ur, cardRowSprite, Color.white);
+                var ub = UIRect("IconBubble", ur, new Vector2(0, 0.5f), new Vector2(0, 0.5f), new Vector2(0, 0.5f), new Vector2(10, 0), new Vector2(80, 80));
+                SpriteImg(ub, bubbleSprite, Color.white, false);
+                var ui = UIRect("Icon", ub, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), Vector2.zero, k == 0 ? new Vector2(80, 80) : new Vector2(84, 84));
+                SpriteImg(ui, LoadSprite(kIcons[k]), kTints[k], false);
+                var un = Txt(UIRect("Name", ur, new Vector2(0, 1), new Vector2(1, 1), new Vector2(0, 1), new Vector2(104, -10), new Vector2(-480, 42)), kinds[k].ToString(), 34, TextAlignmentOptions.TopLeft, Brown, true);
+                var uinfo = Txt(UIRect("Info", ur, new Vector2(0, 0), new Vector2(1, 0), new Vector2(0, 0), new Vector2(104, 12), new Vector2(-380, 34)), "", 24, TextAlignmentOptions.BottomLeft, BrownSoft, false);
+                var ulv = Txt(UIRect("Level", ur, new Vector2(1, 1), new Vector2(1, 1), new Vector2(1, 1), new Vector2(-262, -12), new Vector2(130, 36)), "Lv 0", 26, TextAlignmentOptions.TopRight, BrownSoft, true);
+                var ubtn = UIRect("Button", ur, new Vector2(1, 0.5f), new Vector2(1, 0.5f), new Vector2(1, 0.5f), new Vector2(-10, 0), new Vector2(230, 80));
+                var btn = FlatBtn(ubtn, "", 32, FlatGold, out var ucost);
+                var ucoin = UIRect("Coin", ubtn, new Vector2(0, 0.5f), new Vector2(0, 0.5f), new Vector2(0, 0.5f), new Vector2(14, 0), new Vector2(48, 48));
+                SpriteImg(ucoin, sunIconSprite, Color.white, false);
+                ucost.rectTransform.offsetMin = new Vector2(66, 6); ucost.rectTransform.offsetMax = new Vector2(-12, -6);
+                ucost.enableAutoSizing = true; ucost.fontSizeMin = 18; ucost.fontSizeMax = 32;
+                var row = ur.gameObject.AddComponent<UpgradeRow>();
+                Set(row, "kind", (int)kinds[k]); Set(row, "nameText", un); Set(row, "infoText", uinfo); Set(row, "levelText", ulv);
+                Set(row, "costText", ucost); Set(row, "costIcon", ucoin.gameObject); Set(row, "button", btn);
+                upRows[k] = row;
+            }
+            var view = detail.gameObject.AddComponent<TroopPanelView>();
+            Set(view, "icon", pIconImg); Set(view, "nameText", pName); Set(view, "incomeText", pIncome); Set(view, "rows", upRows);
 
             var panels = canvasGo.AddComponent<ArmyPanels>();
             Set(panels, "detailPanel", detail.gameObject);
-            Set(panels, "detailRow", dRowGo.GetComponent<TroopRow>()); Set(panels, "detailFlavour", flavour);
+            Set(panels, "detailView", view);
             Set(panels, "zoom", Object.FindAnyObjectByType<CameraZoom>());
             var armyBtn = armyTab.gameObject.AddComponent<Button>(); armyBtn.transition = Selectable.Transition.None;
             UnityEventTools.AddVoidPersistentListener(armyBtn.onClick, panels.HideAll);

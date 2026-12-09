@@ -15,6 +15,7 @@ namespace WorldEnder
         [SerializeField] GameObject shopPanel;
         [SerializeField] GameObject detailPanel;
         [SerializeField] TroopRow detailRow;
+        [SerializeField] TroopPanelView detailView;
         [SerializeField] TMP_Text detailFlavour;
         [SerializeField] CameraZoom zoom;
 
@@ -41,6 +42,7 @@ namespace WorldEnder
             if (shopPanel != null) shopPanel.SetActive(false);
             if (detailPanel != null) detailPanel.SetActive(true);
             if (detailRow != null) detailRow.Setup(unit.troopIndex);
+            if (detailView != null) detailView.Setup(unit.troopIndex);
             if (detailFlavour != null) detailFlavour.text = gm.Troops[unit.troopIndex].flavourText;
             if (zoom != null) zoom.Focus(unit.focusPoint);
         }

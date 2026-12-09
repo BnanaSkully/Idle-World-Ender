@@ -57,6 +57,16 @@ namespace WorldEnder
         [Tooltip("Each star multiplies that troop's prices by this.")]
         [SerializeField] double starCostMultiplier = 1000;
 
+        [Header("Troop upgrades (tap a troop). Costs are multiples of that troop's first price.")]
+        [SerializeField] double strengthPerLevel = 0.25;
+        [SerializeField] double strengthBaseCost = 10, strengthCostGrowth = 1.9;
+        [SerializeField] int strengthMax = 50;
+        [SerializeField] double furyBaseCost = 500, furyCostGrowth = 40;
+        [SerializeField] int furyMax = 5;
+        [SerializeField] double sunbitePerLevel = 0.005;
+        [SerializeField] double sunbiteBaseCost = 50, sunbiteCostGrowth = 3;
+        [SerializeField] int sunbiteMax = 20;
+
         [Header("Tapping")]
         [SerializeField] double baseTapDamage = 3;
         [Tooltip("Each tap also deals this share of one second of troop damage, so tapping stays useful late.")]
@@ -97,6 +107,9 @@ namespace WorldEnder
             if (Data == null || Data.version < 2) Data = SaveData.NewGame(troops.Length); // old 5-sun saves can't carry over
             if (Data.troopCounts.Length != troops.Length) Array.Resize(ref Data.troopCounts, troops.Length);
             if (Data.troopStars == null || Data.troopStars.Length != troops.Length) Array.Resize(ref Data.troopStars, troops.Length);
+            if (Data.troopStrength == null || Data.troopStrength.Length != troops.Length) Array.Resize(ref Data.troopStrength, troops.Length);
+            if (Data.troopFury == null || Data.troopFury.Length != troops.Length) Array.Resize(ref Data.troopFury, troops.Length);
+            if (Data.troopSunbite == null || Data.troopSunbite.Length != troops.Length) Array.Resize(ref Data.troopSunbite, troops.Length);
             ApplyOfflineEarnings();
         }
 
@@ -180,7 +193,16 @@ namespace WorldEnder
 
         // ---------- Light ----------
 
-        public double TapValue => baseTapDamage * GlobalMultiplier + IncomePerSecond() * tapShareOfIncome;
+        public double TapValue
+        {
+            get
+            {
+                double v = baseTapDamage * GlobalMultiplier + IncomePerSecond() * tapShareOfIncome;
+                for (int i = 0; i < troops.Length; i++)
+                    if (Data.troopSunbite[i] > 0) v += TroopIncome(i) * sunbitePerLevel * Data.troopSunbite[i];
+                return v;
+            }
+        }
 
         public void Tap()
         {
@@ -238,6 +260,42 @@ namespace WorldEnder
             return true;
         }
 
+        // ---------- Troop upgrades ----------
+
+        public enum Upgrade { Strength, Fury, Sunbite }
+
+        int[] Levels(Upgrade u) => u == Upgrade.Strength ? Data.troopStrength : u == Upgrade.Fury ? Data.troopFury : Data.troopSunbite;
+        public int UpgradeLevel(int troopIndex, Upgrade u) => Levels(u)[troopIndex];
+        public int UpgradeMax(Upgrade u) => u == Upgrade.Strength ? strengthMax : u == Upgrade.Fury ? furyMax : sunbiteMax;
+        public double UpgradeEffect(Upgrade u) => u == Upgrade.Strength ? strengthPerLevel : u == Upgrade.Fury ? 2 : sunbitePerLevel;
+
+        public double UpgradeCost(int troopIndex, Upgrade u)
+        {
+            double b = troops[troopIndex].baseCost * Math.Pow(starCostMultiplier, Stars(troopIndex) * 0.5);
+            int l = UpgradeLevel(troopIndex, u);
+            switch (u)
+            {
+                case Upgrade.Strength: return b * strengthBaseCost * Math.Pow(strengthCostGrowth, l);
+                case Upgrade.Fury: return b * furyBaseCost * Math.Pow(furyCostGrowth, l);
+                default: return b * sunbiteBaseCost * Math.Pow(sunbiteCostGrowth, l);
+            }
+        }
+
+        public bool UpgradeMaxed(int troopIndex, Upgrade u) => UpgradeLevel(troopIndex, u) >= UpgradeMax(u);
+
+        /// <summary>Upgrades need at least one of the troop.</summary>
+        public bool CanBuyUpgrade(int troopIndex, Upgrade u) =>
+            Count(troopIndex) > 0 && !UpgradeMaxed(troopIndex, u) && Data.light >= UpgradeCost(troopIndex, u);
+
+        public bool BuyUpgrade(int troopIndex, Upgrade u)
+        {
+            if (!CanBuyUpgrade(troopIndex, u)) return false;
+            Data.light -= UpgradeCost(troopIndex, u);
+            Levels(u)[troopIndex]++;
+            Changed?.Invoke();
+            return true;
+        }
+
         /// <summary>Embers x elements x Forge Elves. Applies to every troop.</summary>
         public double GlobalMultiplier
         {
@@ -266,7 +324,8 @@ namespace WorldEnder
             TroopData t = troops[troopIndex];
             if (t.role == TroopRole.Support) return 0;
             int n = Count(troopIndex);
-            return t.baseProduction * n * MilestoneMultiplier(n) * Math.Pow(starDamageMultiplier, Stars(troopIndex)) * GlobalMultiplier;
+            return t.baseProduction * n * MilestoneMultiplier(n) * Math.Pow(starDamageMultiplier, Stars(troopIndex)) * GlobalMultiplier
+                   * (1 + strengthPerLevel * Data.troopStrength[troopIndex]) * Math.Pow(2, Data.troopFury[troopIndex]);
         }
 
         public double IncomePerSecond()

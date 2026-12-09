@@ -20,6 +20,10 @@ namespace WorldEnder
         // The army (kept forever)
         public int[] troopCounts = new int[0];
         public int[] troopStars = new int[0];   // Awakenings: each star = x10 for that troop
+        // Per-troop upgrades (tap a troop to buy them): see GameManager.Upgrade
+        public int[] troopStrength = new int[0]; // +25% damage per level
+        public int[] troopFury = new int[0];     // x2 damage per level
+        public int[] troopSunbite = new int[0];  // taps deal +0.5% of this troop's damage per level
 
         // Rewards from kills
         public int embers;                  // spendable Embers (talent web)
@@ -38,7 +42,8 @@ namespace WorldEnder
 
         public static SaveData NewGame(int troopTypeCount)
         {
-            return new SaveData { troopCounts = new int[troopTypeCount], troopStars = new int[troopTypeCount] };
+            return new SaveData { troopCounts = new int[troopTypeCount], troopStars = new int[troopTypeCount],
+                troopStrength = new int[troopTypeCount], troopFury = new int[troopTypeCount], troopSunbite = new int[troopTypeCount] };
         }
     }
 }
