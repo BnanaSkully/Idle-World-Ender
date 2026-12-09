@@ -116,6 +116,9 @@ namespace WorldEnder.EditorTools
                 case "ui2_badge.png": return new Vector4(30, 30, 30, 30);
                 case "ui2_round.png": return new Vector4(34, 34, 34, 34);
                 case "ui2_pill.png": return new Vector4(23, 23, 23, 23);
+                case "ui2_card.png": return new Vector4(46, 46, 46, 46);
+                case "ui2_card_row.png": return new Vector4(34, 34, 34, 34);
+                case "ui2_btn_gold.png": return new Vector4(42, 44, 42, 42);
             }
             return Vector4.zero;
         }
@@ -231,7 +234,7 @@ namespace WorldEnder.EditorTools
         // ------------------------------------------------------------------ UI helpers
 
         static Sprite panelSprite, buttonSprite, buttonDimSprite, chipSprite, barFrameSprite, barFillSprite, tabBarSprite;
-        static Sprite roundSprite, pillSprite, bubbleSprite, bubbleOnSprite;
+        static Sprite roundSprite, pillSprite, bubbleSprite, bubbleOnSprite, cardSprite, cardRowSprite, goldBtnSprite;
         static Sprite bigPanelSprite, tabOnSprite, tabOffSprite, coinSprite, sunIconSprite, badgeSprite;
         static readonly Color Ink = new Color32(38, 20, 8, 255);
         static readonly Color Money = new Color(0.55f, 1f, 0.35f);
@@ -244,6 +247,9 @@ namespace WorldEnder.EditorTools
         static readonly Color HudDark = new Color(0.07f, 0.04f, 0.13f, 0.7f);
         static readonly Color PanelDark = new Color(0.06f, 0.04f, 0.11f, 0.94f);
         static readonly Color FlatGold = new Color(1f, 0.78f, 0.25f);
+        static readonly Color Brown = new Color32(58, 34, 16, 255);
+        static readonly Color BrownSoft = new Color32(128, 98, 70, 255);
+        static readonly Color LeafGreen = new Color32(52, 150, 40, 255);
 
         static Image Round(RectTransform rt, Color c, bool raycast = false)
         {
@@ -269,11 +275,11 @@ namespace WorldEnder.EditorTools
 
         static Button FlatBtn(RectTransform rt, string label, float size, Color c, out TextMeshProUGUI labelText)
         {
-            var img = SpriteImg(rt, pillSprite, c, true, true);
+            var img = SpriteImg(rt, goldBtnSprite, c, true, true);
             var b = rt.gameObject.AddComponent<Button>();
             b.targetGraphic = img;
             var cb = b.colors; cb.normalColor = Color.white; cb.highlightedColor = Color.white; cb.pressedColor = new Color(0.85f, 0.85f, 0.85f);
-            cb.disabledColor = new Color(0.45f, 0.42f, 0.5f, 1f); cb.fadeDuration = 0.08f; b.colors = cb;
+            cb.disabledColor = new Color(0.72f, 0.7f, 0.68f, 1f); cb.fadeDuration = 0.08f; b.colors = cb;
             labelText = TxtChild("Label", rt, label, size, TextAlignmentOptions.Center, new Color32(46, 24, 6, 255), true);
             return b;
         }
@@ -298,6 +304,9 @@ namespace WorldEnder.EditorTools
             pillSprite = LoadSprite(ui + "ui2_pill.png");
             bubbleSprite = LoadSprite(ui + "ui2_bubble.png");
             bubbleOnSprite = LoadSprite(ui + "ui2_bubble_on.png");
+            cardSprite = LoadSprite(ui + "ui2_card.png");
+            cardRowSprite = LoadSprite(ui + "ui2_card_row.png");
+            goldBtnSprite = LoadSprite(ui + "ui2_btn_gold.png");
         }
 
         static RectTransform UIRect(string name, Transform parent, Vector2 aMin, Vector2 aMax, Vector2 pivot, Vector2 pos, Vector2 size)
@@ -400,24 +409,24 @@ namespace WorldEnder.EditorTools
         static TroopRow MakeTroopRowPrefab()
         {
             var root = UIRect("TroopRow", null, new Vector2(0, 1), new Vector2(1, 1), new Vector2(0.5f, 1), Vector2.zero, new Vector2(0, RowH));
-            Round(root, new Color(1, 1, 1, 0.07f));
+            SpriteImg(root, cardRowSprite, Color.white);
             var group = root.gameObject.AddComponent<CanvasGroup>();
             var le = root.gameObject.AddComponent<LayoutElement>(); le.preferredHeight = RowH; le.minHeight = RowH;
 
             // Portrait on a soft round
             var ring = UIRect("Ring", root, new Vector2(0, 0.5f), new Vector2(0, 0.5f), new Vector2(0, 0.5f), new Vector2(14, 0), new Vector2(122, 122));
-            SpriteImg(ring, pillSprite, new Color(1, 1, 1, 0.1f));
+            SpriteImg(ring, bubbleSprite, Color.white, false);
             var icon = UIRect("Icon", ring, new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), new Vector2(0.5f, 0.5f), Vector2.zero, new Vector2(110, 110));
             var iconImg = icon.gameObject.AddComponent<Image>(); iconImg.preserveAspect = true; iconImg.raycastTarget = false;
-            var starsT = Txt(UIRect("Stars", root, new Vector2(0, 0), new Vector2(0, 0), new Vector2(0, 0), new Vector2(14, 2), new Vector2(122, 34)), "★2", 26, TextAlignmentOptions.Center, FlatGold, true);
+            var starsT = Txt(UIRect("Stars", root, new Vector2(0, 0), new Vector2(0, 0), new Vector2(0, 0), new Vector2(14, 2), new Vector2(122, 34)), "★2", 26, TextAlignmentOptions.Center, new Color32(230, 150, 10, 255), true);
 
-            var nameT = Txt(UIRect("Name", root, new Vector2(0, 1), new Vector2(1, 1), new Vector2(0, 1), new Vector2(156, -24), new Vector2(-470, 48)), "Troop", 38, TextAlignmentOptions.TopLeft, Color.white, true);
-            var incomeT = Txt(UIRect("Income", root, new Vector2(0, 0), new Vector2(1, 0), new Vector2(0, 0), new Vector2(156, 24), new Vector2(-470, 42)), "0/s", 30, TextAlignmentOptions.BottomLeft, Money, true);
+            var nameT = Txt(UIRect("Name", root, new Vector2(0, 1), new Vector2(1, 1), new Vector2(0, 1), new Vector2(156, -24), new Vector2(-470, 48)), "Troop", 38, TextAlignmentOptions.TopLeft, Brown, true);
+            var incomeT = Txt(UIRect("Income", root, new Vector2(0, 0), new Vector2(1, 0), new Vector2(0, 0), new Vector2(156, 24), new Vector2(-470, 42)), "0/s", 30, TextAlignmentOptions.BottomLeft, LeafGreen, true);
 
             // Count, plain text
             var cnt = UIRect("CountPill", root, new Vector2(1, 0.5f), new Vector2(1, 0.5f), new Vector2(1, 0.5f), new Vector2(-292, 0), new Vector2(140, 56));
-            SpriteImg(cnt, pillSprite, new Color(1, 1, 1, 0.1f));
-            var countT = TxtChild("Count", cnt, "0/250", 26, TextAlignmentOptions.Center, new Color(0.86f, 0.82f, 0.96f), true);
+            SpriteImg(cnt, pillSprite, new Color32(238, 226, 204, 255));
+            var countT = TxtChild("Count", cnt, "0/250", 26, TextAlignmentOptions.Center, BrownSoft, true);
 
             // Flat gold buy pill with the cost
             var buy = UIRect("BuyButton", root, new Vector2(1, 0.5f), new Vector2(1, 0.5f), new Vector2(1, 0.5f), new Vector2(-14, 0), new Vector2(264, 96));
@@ -432,8 +441,8 @@ namespace WorldEnder.EditorTools
             var awakenB = FlatBtn(awaken, "AWAKEN", 26, new Color(0.75f, 0.58f, 1f), out _);
 
             var cover = Stretch("LockedCover", root);
-            Round(cover, new Color(0.09f, 0.07f, 0.13f, 0.95f), true);
-            var lockedT = TxtChild("LockedText", cover, "Locked", 30, TextAlignmentOptions.Center, new Color(0.7f, 0.66f, 0.78f), true);
+            SpriteImg(cover, cardRowSprite, new Color(0.86f, 0.83f, 0.8f), true, true);
+            var lockedT = TxtChild("LockedText", cover, "Locked", 30, TextAlignmentOptions.Center, BrownSoft, true);
 
             var row = root.gameObject.AddComponent<TroopRow>();
             Set(row, "icon", iconImg); Set(row, "nameText", nameT); Set(row, "countText", countT); Set(row, "costText", costT);
@@ -845,7 +854,7 @@ namespace WorldEnder.EditorTools
 
         // ------------------------------------------------------------------ UI
 
-        const float TabBarH = 200, ShopH = 880, DetailH = 290;
+        const float TabBarH = 200, ShopH = 820, DetailH = 290;
 
         static void BuildUI(TroopRow rowPrefab, Flare gold, Flare wrath, TMP_Text tapPopup, Transform sun)
         {
@@ -918,10 +927,10 @@ namespace WorldEnder.EditorTools
 
             // ---- Army list above the tab bar: the same dark glass
             var shop = UIRect("ShopPanel", root, new Vector2(0, 0), new Vector2(1, 0), new Vector2(0.5f, 0), new Vector2(0, TabBarH + 12), new Vector2(-32, ShopH));
-            Round(shop, PanelDark, true);
-            var title = Txt(UIRect("Title", shop, new Vector2(0.5f, 1), new Vector2(0.5f, 1), new Vector2(0.5f, 1), new Vector2(0, -20), new Vector2(420, 60)), "ARMY", 40, TextAlignmentOptions.Center, Color.white, true);
+            SpriteImg(shop, cardSprite, Color.white, true, true);
+            var title = Txt(UIRect("Title", shop, new Vector2(0.5f, 1), new Vector2(0.5f, 1), new Vector2(0.5f, 1), new Vector2(0, -20), new Vector2(420, 60)), "ARMY", 42, TextAlignmentOptions.Center, Brown, true);
             title.characterSpacing = 6;
-            var scrollRt = Stretch("Scroll", shop, 20, 20, 96, 20);
+            var scrollRt = Stretch("Scroll", shop, 22, 22, 92, 30);
             var scroll = scrollRt.gameObject.AddComponent<ScrollRect>();
             scroll.horizontal = false; scroll.movementType = ScrollRect.MovementType.Clamped; scroll.scrollSensitivity = 30;
             var viewport = Stretch("Viewport", scrollRt);
@@ -938,12 +947,12 @@ namespace WorldEnder.EditorTools
 
             // ---- Upgrade panel for one troop: opens when you tap that troop, hides when you tap away
             var detail = UIRect("TroopPanel", root, new Vector2(0, 0), new Vector2(1, 0), new Vector2(0.5f, 0), new Vector2(0, TabBarH + 12), new Vector2(-32, DetailH));
-            Round(detail, PanelDark, true);
+            SpriteImg(detail, cardSprite, Color.white, true, true);
             var dRowGo = (GameObject)PrefabUtility.InstantiatePrefab(rowPrefab.gameObject, detail);
             var dRowRt = (RectTransform)dRowGo.transform;
             dRowRt.anchorMin = new Vector2(0, 1); dRowRt.anchorMax = new Vector2(1, 1); dRowRt.pivot = new Vector2(0.5f, 1);
             dRowRt.offsetMin = new Vector2(20, -20 - RowH); dRowRt.offsetMax = new Vector2(-20, -20);
-            var flavour = Txt(UIRect("Flavour", detail, new Vector2(0, 0), new Vector2(1, 0), new Vector2(0.5f, 0), new Vector2(0, 24), new Vector2(-80, 90)), "", 30, TextAlignmentOptions.Center, new Color(0.86f, 0.82f, 0.96f), false);
+            var flavour = Txt(UIRect("Flavour", detail, new Vector2(0, 0), new Vector2(1, 0), new Vector2(0.5f, 0), new Vector2(0, 24), new Vector2(-80, 90)), "", 30, TextAlignmentOptions.Center, BrownSoft, false);
             flavour.textWrappingMode = TextWrappingModes.Normal; flavour.fontStyle = FontStyles.Italic;
 
             var panels = canvasGo.AddComponent<ArmyPanels>();
