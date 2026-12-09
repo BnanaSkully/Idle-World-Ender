@@ -684,6 +684,12 @@ namespace WorldEnder.EditorTools
                         unit.troopIndex = i; unit.focusPoint = feet + Vector3.up * (sp2.height * 0.5f);
                     }
                     holder.gameObject.AddComponent<IdleBob>();
+                    // Ghost look for "next troop to buy": silhouette + a bobbing "+" bubble over its head.
+                    var plus = SpriteObj("Plus", slot, Art + "/UI2/ui2_plus.png", feet + Vector3.up * (sp2.height * 0.5f) + Vector3.back * 0.5f, 60);
+                    if (plus.sprite != null) plus.transform.localScale = Vector3.one * (0.85f / plus.sprite.bounds.size.x);
+                    plus.gameObject.SetActive(false);
+                    var ghost = slot.gameObject.AddComponent<TroopGhost>();
+                    Set(ghost, "bodies", new[] { sr }); Set(ghost, "platforms", new[] { plat }); Set(ghost, "plus", plus.gameObject);
                 }
                 else if (!Use2D && models.TryGetValue(i, out var m))
                 {
@@ -956,12 +962,12 @@ namespace WorldEnder.EditorTools
             flavour.textWrappingMode = TextWrappingModes.Normal; flavour.fontStyle = FontStyles.Italic;
 
             var panels = canvasGo.AddComponent<ArmyPanels>();
-            Set(panels, "shopPanel", shop.gameObject); Set(panels, "detailPanel", detail.gameObject);
+            Set(panels, "detailPanel", detail.gameObject);
             Set(panels, "detailRow", dRowGo.GetComponent<TroopRow>()); Set(panels, "detailFlavour", flavour);
             Set(panels, "zoom", Object.FindAnyObjectByType<CameraZoom>());
             var armyBtn = armyTab.gameObject.AddComponent<Button>(); armyBtn.transition = Selectable.Transition.None;
-            UnityEventTools.AddVoidPersistentListener(armyBtn.onClick, panels.ToggleShop);
-            shop.gameObject.SetActive(false); detail.gameObject.SetActive(false);
+            UnityEventTools.AddVoidPersistentListener(armyBtn.onClick, panels.HideAll);
+            Object.DestroyImmediate(shop.gameObject); detail.gameObject.SetActive(false); // no list: tap each unit (Nathan, like Space Clicker)
 
 
             // ---- Kill flash (on top, never blocks taps)
