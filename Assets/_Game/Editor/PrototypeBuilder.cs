@@ -609,7 +609,7 @@ namespace WorldEnder.EditorTools
             var sc = sun.AddComponent<SunController>();
             Set(sc, "ballA", ballA); Set(sc, "ballB", ballB); Set(sc, "balls", balls);
             Set(sc, "coronas", new Object[0]);
-            Set(sc, "startScale", 0.52f); Set(sc, "maxScale", 0.2f); Set(sc, "glowExtraScale", -0.6f);
+            Set(sc, "startScale", 0.4f); Set(sc, "maxScale", 0.17f); Set(sc, "glowExtraScale", -0.6f);
             Set(sc, "sunGlow", glow);
             return sc;
         }
@@ -623,7 +623,7 @@ namespace WorldEnder.EditorTools
 
         const bool Use2D = true;
         const float SunY = 3.8f;
-        const float ColumnX = 3.0f;
+        const float ColumnX = 3.3f; // wider so the full-size sun sits between the columns (Nathan)
         // Feet heights of the five rows, top to bottom.
         static readonly float[] RowY = { 4.6f, 1.5f, -1.0f, -3.5f, -6.0f };
 

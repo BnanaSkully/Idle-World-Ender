@@ -10,7 +10,7 @@ namespace WorldEnder
     [RequireComponent(typeof(Camera))]
     public class CameraZoom : MonoBehaviour
     {
-        [SerializeField] float minSize = 7.4f;
+        [SerializeField] float minSize = 7.9f;
         [SerializeField] float maxSize = 9.6f;
         [Tooltip("World height that stays pinned to the top of the play area.")]
         [SerializeField] float topY = 7.07f;
@@ -29,7 +29,7 @@ namespace WorldEnder
         [SerializeField] float focusSize = 4.6f;
         [Tooltip("Height on screen (0 bottom, 1 top) where the focused troop sits, above the upgrade panel.")]
         [SerializeField] float focusScreenY = 0.64f;
-        [SerializeField] float worldHalfWidth = 5.4f;
+        [SerializeField] float worldHalfWidth = 5.7f;
         [SerializeField] float focusSmooth = 6f;
 
         [Header("Screen shapes")]
