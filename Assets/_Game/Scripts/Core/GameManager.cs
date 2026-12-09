@@ -22,11 +22,11 @@ namespace WorldEnder
         [Header("Sun health")]
         [Tooltip("Health of sun L = exp(a*L^3 + b*L^2 + c*L + d - earlyDip*exp(-(L-1)/earlyLength)). Fitted by the balance sim " +
                  "for a ~9 day chapter with kills only while playing and the idle talents bought along the way " +
-                 "(sun 1 = 10.6k, sun 7 = 864k, sun 14 = 53M, sun 35 = 500B, sun 70 = 1.4e17).")]
+                 "(9 Dec refit with troop upgrades: sun 1 = 10.6k, sun 7 = 917k, sun 14 = 60M, sun 35 = 703B, sun 70 = 2.8e17).")]
         [SerializeField] double healthA = 4.73023927e-05;
         [SerializeField] double healthB = -6.93035572e-03;
-        [SerializeField] double healthC = 6.80093440e-01;
-        [SerializeField] double healthD = 9.59983924e+00;
+        [SerializeField] double healthC = 6.90093440e-01; // +0.01 (9 Dec rebalance for troop upgrades: sun 70 x2 health)
+        [SerializeField] double healthD = 9.58983924e+00; // -0.01 so sun 1 is unchanged
         [Tooltip("Makes the first few suns softer so the first kill comes at about 2 minutes.")]
         [SerializeField] double healthEarlyDip = 1.0;
         [SerializeField] double healthEarlyLength = 6;
@@ -59,14 +59,14 @@ namespace WorldEnder
         [Tooltip("Each star multiplies that troop's prices by this.")]
         [SerializeField] double starCostMultiplier = 1000;
 
-        [Header("Troop upgrades (tap a troop). Costs are multiples of that troop's first price.")]
+        [Header("Troop upgrades (tap a troop). Costs are multiples of that troop's NEXT unit price, so they stay relevant.")]
         [SerializeField] double strengthPerLevel = 0.25;
-        [SerializeField] double strengthBaseCost = 10, strengthCostGrowth = 1.9;
+        [SerializeField] double strengthBaseCost = 8, strengthCostGrowth = 1.6;
         [SerializeField] int strengthMax = 50;
-        [SerializeField] double furyBaseCost = 500, furyCostGrowth = 40;
+        [SerializeField] double furyBaseCost = 200, furyCostGrowth = 20;
         [SerializeField] int furyMax = 5;
         [SerializeField] double sunbitePerLevel = 0.005;
-        [SerializeField] double sunbiteBaseCost = 50, sunbiteCostGrowth = 3;
+        [SerializeField] double sunbiteBaseCost = 30, sunbiteCostGrowth = 2.5;
         [SerializeField] int sunbiteMax = 20;
 
         [Header("Tapping")]
@@ -283,7 +283,7 @@ namespace WorldEnder
 
         public double UpgradeCost(int troopIndex, Upgrade u)
         {
-            double b = troops[troopIndex].baseCost * Math.Pow(starCostMultiplier, Stars(troopIndex) * 0.5);
+            double b = Cost(troopIndex); // the next unit's price (balance sim, 9 Dec)
             int l = UpgradeLevel(troopIndex, u);
             switch (u)
             {
