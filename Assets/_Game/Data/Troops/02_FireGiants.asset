@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WorldEnder.TroopData
   displayName: Fire Giants
   flavourText: Muspelheim sends its sons.
-  icon: {fileID: 21300000, guid: 9c784890f5e523742a5171c1c52fe59e, type: 3}
+  icon: {fileID: 21300000, guid: 359a216368dc054418961e178999d4f8, type: 3}
   element: 2
   role: 0
   unlockAfterSuns: 7

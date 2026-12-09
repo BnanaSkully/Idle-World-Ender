@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WorldEnder.TroopData
   displayName: Dark Valkyries
   flavourText: They choose the sun.
-  icon: {fileID: 21300000, guid: 6c858ddc40d89d649ae15951995492bd, type: 3}
+  icon: {fileID: 21300000, guid: 5adfd13f24793a84b811168245c5a923, type: 3}
   element: 0
   role: 0
   unlockAfterSuns: 56

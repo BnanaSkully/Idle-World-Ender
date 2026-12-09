@@ -64,7 +64,7 @@ namespace WorldEnder
                     ? "+" + Mathf.RoundToInt((float)(troop.supportBonusPerUnit * 100)) + "% to all"
                     : BigNumberFormatter.Format(gm.TroopIncome(index)) + "/s";
             if (buyButton != null) buyButton.interactable = affordable;
-            if (canvasGroup != null) canvasGroup.alpha = affordable ? 1f : 0.55f;
+            if (canvasGroup != null) canvasGroup.alpha = (!unlocked || affordable) ? 1f : 0.6f;
         }
     }
 }

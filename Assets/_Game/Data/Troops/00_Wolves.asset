@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WorldEnder.TroopData
   displayName: The Pack
   flavourText: Born in the Ironwood, raised on ash.
-  icon: {fileID: 21300000, guid: 9f2a58e8ea5688341a479577c410b0df, type: 3}
+  icon: {fileID: 21300000, guid: 0c615ba43cb08cb46a4116d0541dd789, type: 3}
   element: 3
   role: 0
   unlockAfterSuns: 0
