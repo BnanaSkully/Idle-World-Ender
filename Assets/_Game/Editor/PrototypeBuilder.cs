@@ -566,6 +566,7 @@ namespace WorldEnder.EditorTools
         const float BackdropY = 0.43f;
         const float ToonYaw = 115f;
 
+        const bool Use2D = true;
         const float SunY = 4.4f;
         const float ColumnX = 3.25f;
         // Feet heights of the five rows, top to bottom.
@@ -578,6 +579,13 @@ namespace WorldEnder.EditorTools
 
             // One unit per troop: troop 0 left row 1, troop 1 right row 1, troop 2 left row 2, and so on.
             // Left column faces right, right column faces left, both towards the sun.
+            // 2D (drawn) troops match the painted world; set false to go back to the 3D Meshy models.
+            var sprites = new Dictionary<int, (string file, float height)>
+            {
+                { 0, ("char_wolf", 1.3f) },
+                { 1, ("char_troll", 1.8f) },
+                { 2, ("char_fire_giant", 1.85f) },
+            };
             var models = new Dictionary<int, (string folder, string clip, float height)>
             {
                 { 0, ("WolfToon", "wolf_toon_idle", 1.5f) },
@@ -587,11 +595,12 @@ namespace WorldEnder.EditorTools
             for (int i = 0; i < Defs.Length && i < RowY.Length * 2; i++)
             {
                 // No art for this troop yet: no island either. Nothing shows until it has a model.
-                if (!models.ContainsKey(i)) continue;
+                if (Use2D ? !sprites.ContainsKey(i) : !models.ContainsKey(i)) continue;
                 bool left = i % 2 == 0;
                 var feet = new Vector3(left ? -ColumnX : ColumnX, RowY[i / 2], -(i / 2) * 1.5f); // lower rows stand in front
                 var slot = new GameObject(Defs[i].name).transform; slot.SetParent(armyRoot, false);
-                var plat = SpriteObj("Platform", slot, Art + "/UI2/platform.png", Vector3.zero, -50);
+                int row = i / 2;
+                var plat = SpriteObj("Platform", slot, Art + "/UI2/platform.png", Vector3.zero, 9 + row * 2);
                 if (plat.sprite != null)
                 {
                     float w = plat.sprite.bounds.size.x;
@@ -601,7 +610,26 @@ namespace WorldEnder.EditorTools
                     // Put the grass surface at the feet.
                     plat.transform.localPosition = new Vector3(feet.x, feet.y - (plat.sprite.bounds.max.y - PlatformTopInset * plat.sprite.bounds.size.y) * scY, feet.z + 2f);
                 }
-                if (models.TryGetValue(i, out var m))
+                if (Use2D && sprites.TryGetValue(i, out var sp2))
+                {
+                    var holder = new GameObject("Body").transform; holder.SetParent(slot, false);
+                    holder.localPosition = feet;
+                    var sr = SpriteObj(sp2.file, holder, Art + "/UI2/" + sp2.file + ".png", Vector3.zero, 10 + row * 2);
+                    if (sr.sprite != null)
+                    {
+                        float k = sp2.height / sr.sprite.bounds.size.y;
+                        sr.transform.localScale = Vector3.one * k;
+                        sr.transform.localPosition = new Vector3(0, -sr.sprite.bounds.min.y * k, 0);
+                        sr.flipX = !left; // art faces right; the right column faces left, towards the sun
+                        float w = sr.sprite.bounds.size.x * k;
+                        var box = slot.gameObject.AddComponent<BoxCollider>();
+                        box.center = feet + Vector3.up * (sp2.height * 0.4f); box.size = new Vector3(Mathf.Max(w, PlatformW), sp2.height + 0.7f, 1f);
+                        var unit = slot.gameObject.AddComponent<TroopUnit>();
+                        unit.troopIndex = i; unit.focusPoint = feet + Vector3.up * (sp2.height * 0.5f);
+                    }
+                    holder.gameObject.AddComponent<IdleBob>();
+                }
+                else if (!Use2D && models.TryGetValue(i, out var m))
                 {
                     var go = SpawnToon(m.folder, m.clip, slot, m.height, feet);
                     // Right column: mirror the same pose so it faces left (rotating showed the model's back).
@@ -625,8 +653,23 @@ namespace WorldEnder.EditorTools
             // Sköll, always there, in the middle under the sun.
             // CameraZoom keeps the Sköll holder standing on the top edge of the shop panel.
             var skollHolder = new GameObject("Skoll").transform; skollHolder.SetParent(armyRoot, false);
-            var skoll = SpawnToon("SkollToon", "skoll_toon_idle", skollHolder, 2.6f, Vector3.zero);
-            if (skoll != null) skoll.transform.localRotation = Quaternion.Euler(0, 150f, 0);
+            if (Use2D)
+            {
+                var body = new GameObject("Body").transform; body.SetParent(skollHolder, false);
+                var sr = SpriteObj("char_skoll", body, Art + "/UI2/char_skoll.png", Vector3.zero, 30);
+                if (sr.sprite != null)
+                {
+                    float k = 2.3f / sr.sprite.bounds.size.y;
+                    sr.transform.localScale = Vector3.one * k;
+                    sr.transform.localPosition = new Vector3(0, -sr.sprite.bounds.min.y * k, 0);
+                }
+                body.gameObject.AddComponent<IdleBob>();
+            }
+            else
+            {
+                var skoll = SpawnToon("SkollToon", "skoll_toon_idle", skollHolder, 2.6f, Vector3.zero);
+                if (skoll != null) skoll.transform.localRotation = Quaternion.Euler(0, 150f, 0);
+            }
             var cz = Object.FindAnyObjectByType<CameraZoom>();
             if (cz != null) Set(cz, "bottomAnchor", skollHolder);
             return result;
