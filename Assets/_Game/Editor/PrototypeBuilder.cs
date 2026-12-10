@@ -623,16 +623,20 @@ namespace WorldEnder.EditorTools
 
         const bool Use2D = true;
         const float SunY = 3.7f; // the sun owns the top of the screen; troops stand in rows below it (Nathan)
-        const float ColumnX = 3.3f; // wider so the full-size sun sits between the columns (Nathan)
-        // Feet heights of the five rows, top to bottom.
-        static readonly float[] RowY = { -0.8f, -3.4f, -6.0f, -8.6f, -11.2f };
+        const float ColumnX = 3.25f; // three columns (Nathan): -ColumnX, 0, +ColumnX
+        const int Columns = 3;
+        // Feet heights of the four rows, top to bottom. Row 1 sits low enough that the centre unit clears the sun.
+        static readonly float[] RowY = { -1.8f, -4.4f, -7.0f, -9.6f };
+        // Troop i: column i % 3, row i / 3. A lone troop on the last row stands in the centre.
+        static int ColOf(int i) => (i / Columns == (Defs.Length - 1) / Columns && Defs.Length % Columns == 1) ? 1 : i % Columns;
+        static float ColX(int i) => (ColOf(i) - 1) * ColumnX;
 
         static List<KeyValuePair<int, List<GameObject>>> BuildArmy(Transform world)
         {
             var result = new List<KeyValuePair<int, List<GameObject>>>();
             var armyRoot = new GameObject("Army").transform; armyRoot.SetParent(world, false);
 
-            // One unit per troop: troop 0 left row 1, troop 1 right row 1, troop 2 left row 2, and so on.
+            // One unit per troop, three columns: troops 0-2 on row 1, 3-5 on row 2, and so on.
             // Left column faces right, right column faces left, both towards the sun.
             // 2D (drawn) troops match the painted world; set false to go back to the 3D Meshy models.
             var sprites = new Dictionary<int, (string file, float height)>
@@ -654,15 +658,15 @@ namespace WorldEnder.EditorTools
                 { 1, ("TrollToon", "troll_toon_idle", 1.7f) },
                 { 2, ("GiantToon", "giant_toon_idle", 1.8f) },
             };
-            for (int i = 0; i < Defs.Length && i < RowY.Length * 2; i++)
+            for (int i = 0; i < Defs.Length && i < RowY.Length * Columns; i++)
             {
                 // No art for this troop yet: no island either. Nothing shows until it has a model.
                 if (Use2D && i == 0) continue; // The Pack lives on Sköll's island, built below.
                 if (Use2D ? !sprites.ContainsKey(i) : !models.ContainsKey(i)) continue;
-                bool left = i % 2 == 0;
-                var feet = new Vector3(left ? -ColumnX : ColumnX, RowY[i / 2], -(i / 2) * 1.5f); // lower rows stand in front
+                bool left = ColOf(i) < 2; // left and centre face right, right column faces left (towards the sun)
+                var feet = new Vector3(ColX(i), RowY[i / Columns], -(i / Columns) * 1.5f); // lower rows stand in front
                 var slot = new GameObject(Defs[i].name).transform; slot.SetParent(armyRoot, false);
-                int row = i / 2;
+                int row = i / Columns;
                 var plat = SpriteObj("Platform", slot, Art + "/UI2/platform.png", Vector3.zero, 9 + row * 2);
                 if (plat.sprite != null)
                 {
@@ -737,7 +741,7 @@ namespace WorldEnder.EditorTools
             {
                 // Sköll's island: top-left, always there. The Pack (troop 0) gathers around him as you buy it:
                 // one wolf behind him, then one in front.
-                var feet = new Vector3(-ColumnX, RowY[0], 0);
+                var feet = new Vector3(ColX(0), RowY[0], 0);
                 var isle = new GameObject("Skoll Island").transform; isle.SetParent(armyRoot, false);
                 var plat = SpriteObj("Platform", isle, Art + "/UI2/platform.png", Vector3.zero, 9);
                 if (plat.sprite != null)

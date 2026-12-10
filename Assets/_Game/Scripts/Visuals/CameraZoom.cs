@@ -10,7 +10,7 @@ namespace WorldEnder
     [RequireComponent(typeof(Camera))]
     public class CameraZoom : MonoBehaviour
     {
-        [SerializeField] float minSize = 7.9f;
+        [SerializeField] float minSize = 9.0f; // wide enough for all three columns at the start
         [SerializeField] float maxSize = 12.6f;
         [Tooltip("World height that stays pinned to the top of the play area.")]
         [SerializeField] float topY = 7.07f;
